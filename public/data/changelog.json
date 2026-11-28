@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-11-28T19:10:54.308Z",
+    "totalEvents": 19,
+    "added": [],
+    "removed": [
+      "Fluminense vs Cruzeiro (Campeonato Brasileiro Série A) — Fri 27 Nov, 20:00"
+    ],
+    "channelsChanged": [
+      "Atlas vs Toluca (Liga MX) — Sat 28 Nov, 19:00: [Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
+      "Coritiba vs Flamengo (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00: [Fanatiz (Míralo en vivo), Flow Sports, Globo Internacional]",
+      "Corinthians vs Grêmio (Campeonato Brasileiro Série A) — Sun 29 Nov, 18:30: [Azteca Deportes App, Azteca Deportes Network, Fanatiz (Míralo en vivo), Fanatiz YouTube]"
+    ]
+  },
+  {
     "timestamp": "2026-11-27T20:21:25.609Z",
     "totalEvents": 20,
     "added": [
@@ -69,32 +82,5 @@
       "América vs Monterrey (Liga MX) — Sat 28 Nov, 21:10: [Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
       "Cruz Azul vs Club León (Liga MX) — Sun 29 Nov, 21:00: [Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]"
     ]
-  },
-  {
-    "timestamp": "2026-11-23T22:57:57.005Z",
-    "totalEvents": 17,
-    "added": [
-      "Toluca vs Atlas (Liga MX) — Wed 25 Nov, 19:00",
-      "Monterrey vs América (Liga MX) — Wed 25 Nov, 21:10",
-      "Pachuca vs Chivas Guadalajara (Liga MX) — Thu 26 Nov, 19:00",
-      "Club León vs Cruz Azul (Liga MX) — Thu 26 Nov, 21:10",
-      "Atlas vs Toluca (Liga MX) — Sat 28 Nov, 19:00",
-      "América vs Monterrey (Liga MX) — Sat 28 Nov, 21:10",
-      "Chivas Guadalajara vs Pachuca (Liga MX) — Sun 29 Nov, 19:07",
-      "Cruz Azul vs Club León (Liga MX) — Sun 29 Nov, 21:00"
-    ],
-    "removed": [
-      "Athletico Paranaense vs Remo (Campeonato Brasileiro Série A) — Sun 22 Nov, 16:00",
-      "Rosario Central vs Gimnasia y Esgrima de Mendoza (Liga Profesional de Fútbol) — Sun 22 Nov, 16:00",
-      "Fluminense vs Mirassol (Campeonato Brasileiro Série A) — Sun 22 Nov, 18:30",
-      "River Plate vs Lanús (Liga Profesional de Fútbol) — Sun 22 Nov, 19:00",
-      "Red Bull Bragantino vs Vasco da Gama (Campeonato Brasileiro Série A) — Sun 22 Nov, 19:30",
-      "Chivas Guadalajara vs Cruz Azul (Liga MX) — Sun 22 Nov, 17:07",
-      "Instituto (Córdoba) vs Huracán (Liga Profesional de Fútbol) — Sun 22 Nov, 22:00",
-      "Querétaro vs Necaxa (Liga MX) — Sun 22 Nov, 19:10",
-      "Gimnasia y Esgrima La Plata vs Newell's Old Boys (Liga Profesional de Fútbol) — Mon 23 Nov, 17:00",
-      "Internacional vs Vitória (Campeonato Brasileiro Série A) — Mon 23 Nov, 19:30"
-    ],
-    "channelsChanged": []
   }
 ]

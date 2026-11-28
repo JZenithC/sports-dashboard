@@ -1,121 +1,6 @@
 {
-  "generatedAt": "2026-11-27T20:23:51.760Z",
+  "generatedAt": "2026-11-28T19:12:16.509Z",
   "upcoming": [
-    {
-      "org": "MMA",
-      "eventName": "One Friday Fights 180",
-      "eventTag": "One Friday Fights 180 · Lumpinee Boxing Stadium, Bangkok, Thailand",
-      "homeTeam": "Alistair Fitzharris",
-      "awayTeam": "Bhupen Mutum",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Norika Ryu v Aarti Khatri",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-11-27T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-11-27",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-One-Championship-One-Friday-Fights-180-115394",
-        "name": "One Friday Fights 180",
-        "dateUTC": null,
-        "dateOnly": "2026-11-27",
-        "venue": "Lumpinee Boxing Stadium",
-        "city": "Bangkok, Thailand",
-        "href": "/events/One-Championship-One-Friday-Fights-180-115394",
-        "mainEventFighters": [
-          "Alistair Fitzharris",
-          "Bhupen Mutum"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Norika Ryu",
-            "b": "Aarti Khatri"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Alistair Fitzharris|Bhupen Mutum|2026-11-27"
-    },
-    {
-      "org": "Boxing",
-      "eventName": "Agit Kabayel-Nelson Hysa ",
-      "eventTag": "Boxing · Merkur Spiel-Arena, Düsseldorf, Germany",
-      "homeTeam": "Agit Kabayel",
-      "awayTeam": "Nelson Hysa",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": {
-        "src": "/logos/posters/8323ba2ad899da289444.jpg",
-        "attribution": "DAZN"
-      },
-      "kickoffUTC": "2026-11-28T17:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sat 28 Nov, 17:00",
-      "localDate": "2026-11-28",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "DAZN",
-              "url": "https://www.dazn.com/en-GB/",
-              "logo": "/logos/channels/dazn.com.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "agit-kabayel-nelson-hysa",
-        "name": "Agit Kabayel-Nelson Hysa ",
-        "dateUTC": "2026-11-28T17:00:00.000Z",
-        "dateOnly": "2026-11-28",
-        "venue": "Merkur Spiel-Arena",
-        "city": "Düsseldorf, Germany",
-        "posterUrl": "https://photo.boxingscene.com/thumbnails/300x225/AgitKabayelNelsonHysa.jpg",
-        "posterAttribution": "DAZN",
-        "mainEventFighters": [
-          "Agit Kabayel",
-          "Nelson Hysa"
-        ],
-        "bouts": [
-          {
-            "a": "Agit Kabayel",
-            "b": "Nelson Hysa"
-          }
-        ],
-        "broadcasts": [
-          "DAZN"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "UK",
-            "name": "DAZN",
-            "url": "https://www.dazn.com/en-GB/",
-            "sourceUrl": "https://globalboxingnews.co.uk/events/agit-kabayel-vs-nelson-hysa-2026-11-28"
-          }
-        ],
-        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/agit-kabayel-vs-nelson-hysa-2026-11-28"
-      },
-      "watchKey": "fights:Boxing|Agit Kabayel|Nelson Hysa|2026-11-28"
-    },
     {
       "org": "MMA",
       "eventName": "Professional Shooto 2026 Vol. 7",
@@ -1767,10 +1652,10 @@
     },
     {
       "org": "MMA",
-      "eventName": "ARES 46: Jorand vs. Jendrasik",
+      "eventName": "ARES 46: Barboza vs. Bakhouche-Chareuf",
       "eventTag": "ARES 46 · Adidas Arena, Paris, France",
-      "homeTeam": "Jorand",
-      "awayTeam": "Jendrasik",
+      "homeTeam": "Alexis Nicolas",
+      "awayTeam": "Bilal Bakhouche-Chareuf",
       "cardTitle": null,
       "homeLogo": null,
       "awayLogo": null,
@@ -1778,11 +1663,19 @@
       "orgLogo": null,
       "undercard": [
         {
-          "title": "Alexis Nicolas v Bilal Bakhouche-Chareuf",
+          "title": "Jade Jorand v Kinga Jendrasik",
           "weightClass": null
         },
         {
           "title": "Jean Magny v Kevin Cadoni",
+          "weightClass": null
+        },
+        {
+          "title": "Bogdan Ozdoev v Axel Djarallah",
+          "weightClass": null
+        },
+        {
+          "title": "Assita Ouattara v Ghita Chafik",
           "weightClass": null
         },
         {
@@ -1794,15 +1687,7 @@
           "weightClass": null
         },
         {
-          "title": "Bogdan Ozdoev v Axel Djarallah",
-          "weightClass": null
-        },
-        {
           "title": "Maria Guedez Jr. v Natasa Pazarioti",
-          "weightClass": null
-        },
-        {
-          "title": "Assita Ouattara v Ghita Chafik",
           "weightClass": null
         },
         {
@@ -1819,26 +1704,34 @@
       "broadcastGroups": null,
       "source": {
         "org": "MMA",
-        "slug": "sherdog-ARES-46-Jorand-vs-Jendrasik-114552",
-        "name": "ARES 46: Jorand vs. Jendrasik",
+        "slug": "sherdog-ARES-46-Barboza-vs-BakhoucheChareuf-114552",
+        "name": "ARES 46: Barboza vs. Bakhouche-Chareuf",
         "dateUTC": null,
         "dateOnly": "2026-12-11",
         "venue": "Adidas Arena",
         "city": "Paris, France",
-        "href": "/events/ARES-46-Jorand-vs-Jendrasik-114552",
+        "href": "/events/ARES-46-Barboza-vs-BakhoucheChareuf-114552",
         "mainEventFighters": [
-          "Jorand",
-          "Jendrasik"
+          "Alexis Nicolas",
+          "Bilal Bakhouche-Chareuf"
         ],
         "broadcasts": [],
         "bouts": [
           {
-            "a": "Alexis Nicolas",
-            "b": "Bilal Bakhouche-Chareuf"
+            "a": "Jade Jorand",
+            "b": "Kinga Jendrasik"
           },
           {
             "a": "Jean Magny",
             "b": "Kevin Cadoni"
+          },
+          {
+            "a": "Bogdan Ozdoev",
+            "b": "Axel Djarallah"
+          },
+          {
+            "a": "Assita Ouattara",
+            "b": "Ghita Chafik"
           },
           {
             "a": "Andrii Misiuk",
@@ -1849,16 +1742,8 @@
             "b": "Viktor Jankovic"
           },
           {
-            "a": "Bogdan Ozdoev",
-            "b": "Axel Djarallah"
-          },
-          {
             "a": "Maria Guedez Jr.",
             "b": "Natasa Pazarioti"
-          },
-          {
-            "a": "Assita Ouattara",
-            "b": "Ghita Chafik"
           },
           {
             "a": "Ale Joseph",
@@ -1866,7 +1751,7 @@
           }
         ]
       },
-      "watchKey": "fights:MMA|Jorand|Jendrasik|2026-12-11"
+      "watchKey": "fights:MMA|Alexis Nicolas|Bilal Bakhouche-Chareuf|2026-12-11"
     },
     {
       "org": "MMA",
@@ -4993,6 +4878,121 @@
   ],
   "recent": [
     {
+      "org": "Boxing",
+      "eventName": "Agit Kabayel-Nelson Hysa ",
+      "eventTag": "Boxing · Merkur Spiel-Arena, Düsseldorf, Germany",
+      "homeTeam": "Agit Kabayel",
+      "awayTeam": "Nelson Hysa",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "Boxing",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": {
+        "src": "/logos/posters/8323ba2ad899da289444.jpg",
+        "attribution": "DAZN"
+      },
+      "kickoffUTC": "2026-11-28T17:00:00.000Z",
+      "kickoffLocal": null,
+      "kickoffUK": "Sat 28 Nov, 17:00",
+      "localDate": "2026-11-28",
+      "channels": [],
+      "broadcastGroups": [
+        {
+          "label": "UK",
+          "channels": [
+            {
+              "name": "DAZN",
+              "url": "https://www.dazn.com/en-GB/",
+              "logo": "/logos/channels/dazn.com.png"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "org": "Boxing",
+        "slug": "agit-kabayel-nelson-hysa",
+        "name": "Agit Kabayel-Nelson Hysa ",
+        "dateUTC": "2026-11-28T17:00:00.000Z",
+        "dateOnly": "2026-11-28",
+        "venue": "Merkur Spiel-Arena",
+        "city": "Düsseldorf, Germany",
+        "posterUrl": "https://photo.boxingscene.com/thumbnails/300x225/AgitKabayelNelsonHysa.jpg",
+        "posterAttribution": "DAZN",
+        "mainEventFighters": [
+          "Agit Kabayel",
+          "Nelson Hysa"
+        ],
+        "bouts": [
+          {
+            "a": "Agit Kabayel",
+            "b": "Nelson Hysa"
+          }
+        ],
+        "broadcasts": [
+          "DAZN"
+        ],
+        "broadcastMarkets": [
+          {
+            "market": "UK",
+            "name": "DAZN",
+            "url": "https://www.dazn.com/en-GB/",
+            "sourceUrl": "https://globalboxingnews.co.uk/events/agit-kabayel-vs-nelson-hysa-2026-11-28"
+          }
+        ],
+        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/agit-kabayel-vs-nelson-hysa-2026-11-28"
+      },
+      "watchKey": "fights:Boxing|Agit Kabayel|Nelson Hysa|2026-11-28"
+    },
+    {
+      "org": "MMA",
+      "eventName": "One Friday Fights 180",
+      "eventTag": "One Friday Fights 180 · Lumpinee Boxing Stadium, Bangkok, Thailand",
+      "homeTeam": "Alistair Fitzharris",
+      "awayTeam": "Bhupen Mutum",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Norika Ryu v Aarti Khatri",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-11-27T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-11-27",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-One-Championship-One-Friday-Fights-180-115394",
+        "name": "One Friday Fights 180",
+        "dateUTC": null,
+        "dateOnly": "2026-11-27",
+        "venue": "Lumpinee Boxing Stadium",
+        "city": "Bangkok, Thailand",
+        "href": "/events/One-Championship-One-Friday-Fights-180-115394",
+        "mainEventFighters": [
+          "Alistair Fitzharris",
+          "Bhupen Mutum"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Norika Ryu",
+            "b": "Aarti Khatri"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Alistair Fitzharris|Bhupen Mutum|2026-11-27"
+    },
+    {
       "org": "MMA",
       "eventName": "Deep: Jewels 55",
       "eventTag": "Deep · New Pier Hall, Minato, Tokyo, Japan",
@@ -6960,464 +6960,9 @@
         "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/carlos-adames-vs-gerome-warburton-2026-11-14"
       },
       "watchKey": "fights:Boxing|Carlos Adames|Gerome Warburton|2026-11-14"
-    },
-    {
-      "org": "PFL",
-      "eventName": "PFL Dubai: Nemkov vs. Bilostenniy",
-      "eventTag": "PFL Dubai · Coca-Cola Arena, Dubai · 13-fight card · main card Sat 14 Nov, 18:00 UK",
-      "homeTeam": "Vadim Nemkov",
-      "awayTeam": "Sergei Bilostenniy",
-      "cardTitle": null,
-      "homeLogo": "/logos/flags/rus.png",
-      "awayLogo": "/logos/flags/rus.png",
-      "orgName": "PFL",
-      "orgLogo": "/logos/orgs/pfl.png",
-      "undercard": [
-        {
-          "title": "Jacinta Austin v Aleksandra Savicheva",
-          "weightClass": "W Strawweight"
-        },
-        {
-          "title": "Styve Ngono v Khabib Nabiev",
-          "weightClass": "Light Heavyweight"
-        },
-        {
-          "title": "Rhys McKee v Ernesto Rodriguez",
-          "weightClass": "Welterweight"
-        },
-        {
-          "title": "Denis Goltsov v Maxwell Djantou Nana",
-          "weightClass": "Heavyweight"
-        },
-        {
-          "title": "Adam Borics v Khasan Magomedsharipov",
-          "weightClass": "Featherweight"
-        },
-        {
-          "title": "Alexei Pergande v Akhmed Magomedov",
-          "weightClass": "Lightweight"
-        },
-        {
-          "title": "Saygid Izagakhmaev v David Martinez",
-          "weightClass": "Welterweight"
-        },
-        {
-          "title": "Shem Rock v Connor Hughes",
-          "weightClass": "Lightweight"
-        },
-        {
-          "title": "Nawras Abzakh v Lewis McGrillen",
-          "weightClass": "Bantamweight"
-        },
-        {
-          "title": "Sergio Pettis v Joji Goto",
-          "weightClass": null
-        },
-        {
-          "title": "Oleg Popov v Pouya Rahmani",
-          "weightClass": "Heavyweight"
-        },
-        {
-          "title": "Patrick Habirora v Omar El Dafrawy",
-          "weightClass": "Welterweight"
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-11-14T14:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sat 14 Nov, 14:00",
-      "localDate": "2026-11-14",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "US",
-          "channels": [
-            {
-              "name": "ESPN+",
-              "url": "https://plus.espn.com/",
-              "logo": "/logos/channels/espn.com.png"
-            }
-          ]
-        },
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "DAZN",
-              "url": "https://www.dazn.com/",
-              "logo": "/logos/channels/dazn.com.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "PFL",
-        "espnId": "600061421",
-        "name": "PFL Dubai: Nemkov vs. Bilostenniy",
-        "dateUTC": "2026-11-14T14:00Z",
-        "mainCardUTC": "2026-11-14T18:00Z",
-        "venue": "Coca-Cola Arena",
-        "city": "Dubai",
-        "country": "United Arab Emirates",
-        "mainEventFighters": [
-          "Vadim Nemkov",
-          "Sergei Bilostenniy"
-        ],
-        "mainEventFlagUrls": [
-          "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
-          "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
-        ],
-        "bouts": [
-          {
-            "a": "Jacinta Austin",
-            "b": "Aleksandra Savicheva",
-            "weightClass": "W Strawweight"
-          },
-          {
-            "a": "Styve Ngono",
-            "b": "Khabib Nabiev",
-            "weightClass": "Light Heavyweight"
-          },
-          {
-            "a": "Rhys McKee",
-            "b": "Ernesto Rodriguez",
-            "weightClass": "Welterweight"
-          },
-          {
-            "a": "Denis Goltsov",
-            "b": "Maxwell Djantou Nana",
-            "weightClass": "Heavyweight"
-          },
-          {
-            "a": "Adam Borics",
-            "b": "Khasan Magomedsharipov",
-            "weightClass": "Featherweight"
-          },
-          {
-            "a": "Alexei Pergande",
-            "b": "Akhmed Magomedov",
-            "weightClass": "Lightweight"
-          },
-          {
-            "a": "Saygid Izagakhmaev",
-            "b": "David Martinez",
-            "weightClass": "Welterweight"
-          },
-          {
-            "a": "Shem Rock",
-            "b": "Connor Hughes",
-            "weightClass": "Lightweight"
-          },
-          {
-            "a": "Nawras Abzakh",
-            "b": "Lewis McGrillen",
-            "weightClass": "Bantamweight"
-          },
-          {
-            "a": "Sergio Pettis",
-            "b": "Joji Goto",
-            "weightClass": null
-          },
-          {
-            "a": "Oleg Popov",
-            "b": "Pouya Rahmani",
-            "weightClass": "Heavyweight"
-          },
-          {
-            "a": "Patrick Habirora",
-            "b": "Omar El Dafrawy",
-            "weightClass": "Welterweight"
-          },
-          {
-            "a": "Vadim Nemkov",
-            "b": "Sergei Bilostenniy",
-            "weightClass": "Heavyweight"
-          }
-        ],
-        "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/pfl.png",
-        "boutCount": 13,
-        "broadcasts": [
-          "ESPN+"
-        ]
-      },
-      "watchKey": "fights:PFL|Vadim Nemkov|Sergei Bilostenniy|2026-11-14"
-    },
-    {
-      "org": "Boxing",
-      "eventName": "Bryan Flores-Jose Nunez",
-      "eventTag": "Boxing · El Paso County Coliseum, El Paso, Texas",
-      "homeTeam": "Bryan Flores",
-      "awayTeam": "Jose Nunez",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Tsendbaatar Erdenebat v Muhammadkhuja Yaqubov",
-          "weightClass": null
-        },
-        {
-          "title": "Ruben Aguilar v Guido Schramm",
-          "weightClass": null
-        }
-      ],
-      "poster": {
-        "src": "/logos/posters/8586dae151184689b4a1.webp",
-        "attribution": "ProBoxTV"
-      },
-      "kickoffUTC": "2026-11-14T01:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sat 14 Nov, 01:00",
-      "localDate": "2026-11-14",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "Listed by source",
-          "channels": [
-            {
-              "name": "ProBox TV",
-              "url": "https://www.proboxtv.com/",
-              "logo": "/logos/channels/proboxtv.com.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "bryan-flores-jose-nunez",
-        "name": "Bryan Flores-Jose Nunez",
-        "dateUTC": "2026-11-14T01:00:00.000Z",
-        "dateOnly": "2026-11-13",
-        "venue": "El Paso County Coliseum",
-        "city": "El Paso, Texas",
-        "posterUrl": "https://photo.boxingscene.com/thumbnails/300x225/nov_13-1920x1080.webp",
-        "posterAttribution": "ProBoxTV",
-        "mainEventFighters": [
-          "Bryan Flores",
-          "Jose Nunez"
-        ],
-        "bouts": [
-          {
-            "a": "Bryan Flores",
-            "b": "Jose Nunez"
-          },
-          {
-            "a": "Tsendbaatar Erdenebat",
-            "b": "Muhammadkhuja Yaqubov"
-          },
-          {
-            "a": "Ruben Aguilar",
-            "b": "Guido Schramm"
-          }
-        ],
-        "broadcasts": [
-          "ProBox TV"
-        ]
-      },
-      "watchKey": "fights:Boxing|Bryan Flores|Jose Nunez|2026-11-14"
-    },
-    {
-      "org": "MMA",
-      "eventName": "LFA 246: Alves vs. Vinuto",
-      "eventTag": "LFA 246 · Do Polvilho Gym, Cajamar, Sao Paulo, Brazil",
-      "homeTeam": "Alves",
-      "awayTeam": "Vinuto",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Joao Paulo Silva Santos v Gabriel Vinicius",
-          "weightClass": null
-        },
-        {
-          "title": "Rafael Montouro Ribeiro v Lincon Santos",
-          "weightClass": null
-        },
-        {
-          "title": "Derick Garcia Borges v Fernando Noriega",
-          "weightClass": null
-        },
-        {
-          "title": "Laura Vasconcelos v Taynara Silva",
-          "weightClass": null
-        },
-        {
-          "title": "Lucas Silva v Vagner dos Santos",
-          "weightClass": null
-        },
-        {
-          "title": "Beatriz Consuli Diniz v Ana Carolina Araujo",
-          "weightClass": null
-        },
-        {
-          "title": "Claudio Meireles v Adam Santos",
-          "weightClass": null
-        },
-        {
-          "title": "Laryssa Leila v Isabella Araujo",
-          "weightClass": null
-        },
-        {
-          "title": "Bruno de Jesus v Marllon Santos",
-          "weightClass": null
-        },
-        {
-          "title": "Raycon Matiele Barbosa v Edson Goncalves",
-          "weightClass": null
-        },
-        {
-          "title": "Pedro Henrique Costa v Pedro Henrique Prado",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-11-13T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-11-13",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-LFA-246-Alves-vs-Vinuto-114972",
-        "name": "LFA 246: Alves vs. Vinuto",
-        "dateUTC": null,
-        "dateOnly": "2026-11-13",
-        "venue": "Do Polvilho Gym",
-        "city": "Cajamar, Sao Paulo, Brazil",
-        "href": "/events/LFA-246-Alves-vs-Vinuto-114972",
-        "mainEventFighters": [
-          "Alves",
-          "Vinuto"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Joao Paulo Silva Santos",
-            "b": "Gabriel Vinicius"
-          },
-          {
-            "a": "Rafael Montouro Ribeiro",
-            "b": "Lincon Santos"
-          },
-          {
-            "a": "Derick Garcia Borges",
-            "b": "Fernando Noriega"
-          },
-          {
-            "a": "Laura Vasconcelos",
-            "b": "Taynara Silva"
-          },
-          {
-            "a": "Lucas Silva",
-            "b": "Vagner dos Santos"
-          },
-          {
-            "a": "Beatriz Consuli Diniz",
-            "b": "Ana Carolina Araujo"
-          },
-          {
-            "a": "Claudio Meireles",
-            "b": "Adam Santos"
-          },
-          {
-            "a": "Laryssa Leila",
-            "b": "Isabella Araujo"
-          },
-          {
-            "a": "Bruno de Jesus",
-            "b": "Marllon Santos"
-          },
-          {
-            "a": "Raycon Matiele Barbosa",
-            "b": "Edson Goncalves"
-          },
-          {
-            "a": "Pedro Henrique Costa",
-            "b": "Pedro Henrique Prado"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Alves|Vinuto|2026-11-13"
-    },
-    {
-      "org": "MMA",
-      "eventName": "One Friday Fights 178",
-      "eventTag": "One Friday Fights 178 · Lumpinee Boxing Stadium, Bangkok, Thailand",
-      "homeTeam": "Natakorn  Kasorn",
-      "awayTeam": "Mathew Gesto",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Su Hyun Kim v Takumi Fukamachi",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-11-13T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-11-13",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-One-Championship-One-Friday-Fights-178-114883",
-        "name": "One Friday Fights 178",
-        "dateUTC": null,
-        "dateOnly": "2026-11-13",
-        "venue": "Lumpinee Boxing Stadium",
-        "city": "Bangkok, Thailand",
-        "href": "/events/One-Championship-One-Friday-Fights-178-114883",
-        "mainEventFighters": [
-          "Natakorn  Kasorn",
-          "Mathew Gesto"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Su Hyun Kim",
-            "b": "Takumi Fukamachi"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Natakorn  Kasorn|Mathew Gesto|2026-11-13"
     }
   ],
   "replaySchedule": [
-    {
-      "airTimeUTC": "2026-11-27T18:00:00.000Z",
-      "endsAtUTC": "2026-11-27T22:00:00.000Z",
-      "timeUK": "Fri 27 Nov, 18:00",
-      "channel": {
-        "name": "Sky Sports Mix",
-        "logo": null
-      },
-      "market": "UK",
-      "label": "Oshae Jones v Elia Carranza",
-      "sublabel": "MVP Boxing"
-    },
-    {
-      "airTimeUTC": "2026-11-27T19:00:00.000Z",
-      "endsAtUTC": "2026-11-27T23:00:00.000Z",
-      "timeUK": "Fri 27 Nov, 19:00",
-      "channel": {
-        "name": "Sky Sports Mix",
-        "logo": null
-      },
-      "market": "UK",
-      "label": "Amanda Serrano v Cheyenne Hanson",
-      "sublabel": "MVP Boxing"
-    },
     {
       "airTimeUTC": "2026-11-29T02:00:00.000Z",
       "endsAtUTC": "2026-11-29T03:00:00.000Z",

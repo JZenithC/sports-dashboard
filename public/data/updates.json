@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2026-11-27T20:23:51.761Z",
+  "generatedAt": "2026-11-28T19:12:16.510Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-11-28T19:10:54.308Z",
+        "totalEvents": 19,
+        "added": [],
+        "removed": [
+          "Fluminense vs Cruzeiro (Campeonato Brasileiro Série A) — Fri 27 Nov, 20:00"
+        ],
+        "channelsChanged": [
+          "Atlas vs Toluca (Liga MX) — Sat 28 Nov, 19:00: [Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
+          "Coritiba vs Flamengo (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00: [Fanatiz (Míralo en vivo), Flow Sports, Globo Internacional]",
+          "Corinthians vs Grêmio (Campeonato Brasileiro Série A) — Sun 29 Nov, 18:30: [Azteca Deportes App, Azteca Deportes Network, Fanatiz (Míralo en vivo), Fanatiz YouTube]"
+        ],
+        "total": 19
+      },
       {
         "timestamp": "2026-11-27T20:21:25.609Z",
         "totalEvents": 20,
@@ -354,32 +368,16 @@
         ],
         "channelsChanged": [],
         "total": 2
-      },
-      {
-        "timestamp": "2026-11-08T17:17:31.055Z",
-        "totalEvents": 20,
-        "added": [
-          "Banfield vs Boca Juniors (Copa Argentina) — Sat 14 Nov, 19:00",
-          "Querétaro vs Monterrey (Liga MX) — Sat 14 Nov, 17:00"
-        ],
-        "removed": [
-          "Talleres de Córdoba vs Estudiantes de La Plata (Liga Profesional de Fútbol) — Sat 07 Nov, 15:00",
-          "Gimnasia y Esgrima de Mendoza vs Independiente Rivadavia (Liga Profesional de Fútbol) — Sat 07 Nov, 15:00",
-          "Argentinos Juniors vs Huracán (Liga Profesional de Fútbol) — Sat 07 Nov, 17:30",
-          "Boca Juniors vs Defensa y Justicia (Liga Profesional de Fútbol) — Sat 07 Nov, 17:30",
-          "Rosario Central vs Estudiantes de Río Cuarto (Liga Profesional de Fútbol) — Sat 07 Nov, 17:30",
-          "Atlético Mineiro vs Grêmio (Copa do Brasil) — Sat 07 Nov, 18:00",
-          "Atlas vs Pachuca (Liga MX) — Sat 07 Nov, 17:00",
-          "Tigres UANL vs Cruz Azul (Liga MX) — Sat 07 Nov, 19:00",
-          "Toluca vs Monterrey (Liga MX) — Sat 07 Nov, 19:00",
-          "Instituto (Córdoba) vs Newell's Old Boys (Liga Profesional de Fútbol) — Sat 07 Nov, 22:00",
-          "Pumas UNAM vs América (Liga MX) — Sat 07 Nov, 21:10"
-        ],
-        "channelsChanged": [],
-        "total": 20
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-11-28T19:11:25.061Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-11-27T20:21:55.445Z",
         "total": 0,
@@ -512,16 +510,22 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-08T17:18:03.242Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-11-28T19:12:16.510Z",
+        "total": 52,
+        "added": [
+          "ARES 46: Barboza vs. Bakhouche-Chareuf (2026-12-11)"
+        ],
+        "removed": [
+          "One Friday Fights 180 (2026-11-27)",
+          "Agit Kabayel-Nelson Hysa  (2026-11-28)",
+          "ARES 46: Jorand vs. Jendrasik (2026-12-11)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-11-27T20:23:51.761Z",
         "total": 54,
@@ -778,29 +782,6 @@
         "channelsChanged": [
           "Carlos Adames vs Gerome Warburton (2026-11-14): [Paramount+, Sky Sports Mix]"
         ]
-      },
-      {
-        "timestamp": "2026-11-08T17:19:03.733Z",
-        "total": 56,
-        "added": [
-          "Rizin 55 (2026-11-08)",
-          "One Friday Fights 178 (2026-11-13)",
-          "UFC Fight Night: Adesanya vs Magomedov (2026-12-05)"
-        ],
-        "removed": [
-          "Denzel Bentley-Shane Mosley Jnr (2026-11-07)",
-          "Joshua Buatsi-Willy Hutchinson 2 (2026-11-07)",
-          "Abraham Perez vs Yankiel Rivera (2026-11-07)",
-          "Chris Billam-Smith vs Cheavon Clarke (2026-11-07)",
-          "Joshua Buatsi vs Willy Hutchinson (2026-11-07)",
-          "UFC Fight Night: Cortes Acosta vs. Walker (2026-11-07)",
-          "Oktagon 97: Severino vs. Holzer (2026-11-07)",
-          "RCC: Intro 40 (2026-11-07)",
-          "CFFC: NextGen 5 (2026-11-07)",
-          "Rizin 55 (2026-11-08)",
-          "One Friday Fights 178 (2026-11-13)"
-        ],
-        "channelsChanged": []
       }
     ]
   }
