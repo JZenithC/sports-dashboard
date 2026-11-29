@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-11-29T19:36:13.740Z",
+    "totalEvents": 12,
+    "added": [
+      "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 13:00"
+    ],
+    "removed": [
+      "Palmeiras vs Estudiantes de La Plata (CONMEBOL Libertadores) — Sat 28 Nov, 17:00",
+      "Vélez Sarsfield vs Independiente (Liga Profesional de Fútbol) — Sat 28 Nov, 20:00",
+      "Botafogo vs Bahía (Campeonato Brasileiro Série A) — Sat 28 Nov, 21:00",
+      "Atlas vs Toluca (Liga MX) — Sat 28 Nov, 19:00",
+      "Instituto (Córdoba) vs River Plate (Liga Profesional de Fútbol) — Sat 28 Nov, 22:00",
+      "América vs Monterrey (Liga MX) — Sat 28 Nov, 21:10",
+      "Coritiba vs Flamengo (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00",
+      "Vitória vs Santos (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00"
+    ],
+    "channelsChanged": []
+  },
+  {
     "timestamp": "2026-11-28T19:10:54.308Z",
     "totalEvents": 19,
     "added": [],
@@ -62,25 +80,5 @@
     ],
     "removed": [],
     "channelsChanged": []
-  },
-  {
-    "timestamp": "2026-11-24T21:34:04.550Z",
-    "totalEvents": 15,
-    "added": [
-      "Coritiba vs Flamengo (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00"
-    ],
-    "removed": [
-      "Botafogo vs São Paulo (Campeonato Brasileiro Série A) — Mon 23 Nov, 20:00",
-      "Santos vs Grêmio (Campeonato Brasileiro Série A) — Mon 23 Nov, 21:00",
-      "Chapecoense vs Palmeiras (Campeonato Brasileiro Série A) — Tue 24 Nov, 18:00"
-    ],
-    "channelsChanged": [
-      "Monterrey vs América (Liga MX) — Wed 25 Nov, 21:10: [Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
-      "Pachuca vs Chivas Guadalajara (Liga MX) — Thu 26 Nov, 19:00: [FOX One, FOX+]",
-      "Club León vs Cruz Azul (Liga MX) — Thu 26 Nov, 21:10: [FOX One, FOX+]",
-      "Atlas vs Toluca (Liga MX) — Sat 28 Nov, 19:00: [Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
-      "América vs Monterrey (Liga MX) — Sat 28 Nov, 21:10: [Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
-      "Cruz Azul vs Club León (Liga MX) — Sun 29 Nov, 21:00: [Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]"
-    ]
   }
 ]

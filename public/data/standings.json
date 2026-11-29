@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:10:55.616Z",
+  "generatedAt": "2026-11-29T19:36:15.061Z",
   "tables": [
     {
       "competition": "Campeonato Brasileiro Série A",
@@ -2772,9 +2772,9 @@
                 "estudiantes lp",
                 "palmeiras"
               ],
-              "score": null,
-              "date": "2026-11-28",
-              "winner": null
+              "score": "1-0",
+              "date": null,
+              "winner": "Palmeiras"
             }
           ]
         }

@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T19:12:16.509Z",
+  "generatedAt": "2026-11-29T19:37:32.212Z",
   "upcoming": [
     {
       "org": "MMA",
       "eventName": "Professional Shooto 2026 Vol. 7",
       "eventTag": "Professional Shooto 2026 Vol. 7 · Korakuen Hall, Bunkyo, Tokyo, Japan",
-      "homeTeam": "Marcel de Souza",
-      "awayTeam": "Makoa Cooper",
+      "homeTeam": "Makoa Cooper",
+      "awayTeam": "Marcel de Souza",
       "cardTitle": null,
       "homeLogo": null,
       "awayLogo": null,
@@ -14,7 +14,7 @@
       "orgLogo": null,
       "undercard": [
         {
-          "title": "Koki Naito v Yoshinao Touma",
+          "title": "Yoshinao Touma v Koki Naito",
           "weightClass": null
         },
         {
@@ -22,23 +22,19 @@
           "weightClass": null
         },
         {
-          "title": "Yuuki Takeda v Reo Hitomi",
+          "title": "Eito Shoji v Wycolt Henry",
           "weightClass": null
         },
         {
-          "title": "Takumi Yoshimura v Rui Sekine",
+          "title": "Reo Hitomi v Yuuki Takeda",
           "weightClass": null
         },
         {
-          "title": "Yutoku Umeki v Naoteru Urushida",
+          "title": "Naoteru Urushida v Yutoku Umeki",
           "weightClass": null
         },
         {
-          "title": "Wycolt Henry v Eito Shoji",
-          "weightClass": null
-        },
-        {
-          "title": "Yuji Sawae v Kaisei Matsumura",
+          "title": "Kaisei Matsumura v Yuji Sawae",
           "weightClass": null
         },
         {
@@ -46,15 +42,11 @@
           "weightClass": null
         },
         {
-          "title": "Ryuto Ogawa v Ryo Nakagawa",
+          "title": "Kaito Fukaya v Ryoma Yamada",
           "weightClass": null
         },
         {
-          "title": "Teruo Waki v Yuma Kudo",
-          "weightClass": null
-        },
-        {
-          "title": "Ryoma Yamada v Kaito Fukaya",
+          "title": "Ryo Nakagawa v Ryuto Ogawa",
           "weightClass": null
         }
       ],
@@ -75,58 +67,50 @@
         "city": "Bunkyo, Tokyo, Japan",
         "href": "/events/Shooto-Professional-Shooto-2026-Vol-7-113932",
         "mainEventFighters": [
-          "Marcel de Souza",
-          "Makoa Cooper"
+          "Makoa Cooper",
+          "Marcel de Souza"
         ],
         "broadcasts": [],
         "bouts": [
           {
-            "a": "Koki Naito",
-            "b": "Yoshinao Touma"
+            "a": "Yoshinao Touma",
+            "b": "Koki Naito"
           },
           {
             "a": "Taiga Iwasaki",
             "b": "Sorato Takahashi"
           },
           {
-            "a": "Yuuki Takeda",
-            "b": "Reo Hitomi"
+            "a": "Eito Shoji",
+            "b": "Wycolt Henry"
           },
           {
-            "a": "Takumi Yoshimura",
-            "b": "Rui Sekine"
+            "a": "Reo Hitomi",
+            "b": "Yuuki Takeda"
           },
           {
-            "a": "Yutoku Umeki",
-            "b": "Naoteru Urushida"
+            "a": "Naoteru Urushida",
+            "b": "Yutoku Umeki"
           },
           {
-            "a": "Wycolt Henry",
-            "b": "Eito Shoji"
-          },
-          {
-            "a": "Yuji Sawae",
-            "b": "Kaisei Matsumura"
+            "a": "Kaisei Matsumura",
+            "b": "Yuji Sawae"
           },
           {
             "a": "Rui Otake",
             "b": "Yamato Urushida"
           },
           {
-            "a": "Ryuto Ogawa",
-            "b": "Ryo Nakagawa"
+            "a": "Kaito Fukaya",
+            "b": "Ryoma Yamada"
           },
           {
-            "a": "Teruo Waki",
-            "b": "Yuma Kudo"
-          },
-          {
-            "a": "Ryoma Yamada",
-            "b": "Kaito Fukaya"
+            "a": "Ryo Nakagawa",
+            "b": "Ryuto Ogawa"
           }
         ]
       },
-      "watchKey": "fights:MMA|Marcel de Souza|Makoa Cooper|2026-11-29"
+      "watchKey": "fights:MMA|Makoa Cooper|Marcel de Souza|2026-11-29"
     },
     {
       "org": "MMA",
@@ -583,14 +567,19 @@
       "org": "MMA",
       "eventName": "One Friday Fights 181",
       "eventTag": "One Friday Fights 181 · Lumpinee Boxing Stadium, Bangkok, Thailand",
-      "homeTeam": null,
-      "awayTeam": null,
-      "cardTitle": "One Friday Fights 181",
+      "homeTeam": "Oliver Axelsson",
+      "awayTeam": "Eduard Khubezhov",
+      "cardTitle": null,
       "homeLogo": null,
       "awayLogo": null,
       "orgName": "MMA",
       "orgLogo": null,
-      "undercard": [],
+      "undercard": [
+        {
+          "title": "Oscar Marquez v Julian Mayorga",
+          "weightClass": null
+        }
+      ],
       "poster": null,
       "kickoffUTC": "2026-12-04T23:59:00Z",
       "kickoffLocal": null,
@@ -607,11 +596,19 @@
         "venue": "Lumpinee Boxing Stadium",
         "city": "Bangkok, Thailand",
         "href": "/events/One-Championship-One-Friday-Fights-181-115393",
-        "mainEventFighters": [],
+        "mainEventFighters": [
+          "Oliver Axelsson",
+          "Eduard Khubezhov"
+        ],
         "broadcasts": [],
-        "bouts": []
+        "bouts": [
+          {
+            "a": "Oscar Marquez",
+            "b": "Julian Mayorga"
+          }
+        ]
       },
-      "watchKey": "fights:MMA|null|null|2026-12-04"
+      "watchKey": "fights:MMA|Oliver Axelsson|Eduard Khubezhov|2026-12-04"
     },
     {
       "org": "UFC",
@@ -626,19 +623,11 @@
       "orgLogo": "/logos/orgs/ufc.png",
       "undercard": [
         {
-          "title": "Mateusz Rębecki v Elves Brener",
-          "weightClass": "Lightweight"
+          "title": "Serghei Spivac v Mario Pinto",
+          "weightClass": "Heavyweight"
         },
         {
-          "title": "Gabriel Santos v Luke Riley",
-          "weightClass": "Featherweight"
-        },
-        {
-          "title": "Abdul Hussein v Hecher Sosa",
-          "weightClass": "Bantamweight"
-        },
-        {
-          "title": "Matthieu Letho Duclos v Modestino Rodrigues",
+          "title": "JunYong Park v Marco Tulio",
           "weightClass": "Middleweight"
         },
         {
@@ -646,16 +635,24 @@
           "weightClass": "Bantamweight"
         },
         {
-          "title": "JunYong Park v Marco Tulio",
+          "title": "Bruno Silva v Jafel Filho",
+          "weightClass": "Flyweight"
+        },
+        {
+          "title": "Matthieu Letho Duclos v Modestino Rodrigues",
           "weightClass": "Middleweight"
+        },
+        {
+          "title": "Mateusz Rębecki v Elves Brener",
+          "weightClass": "Lightweight"
+        },
+        {
+          "title": "Abdul Hussein v Hecher Sosa",
+          "weightClass": "Bantamweight"
         },
         {
           "title": "Uran Satybaldiev v Ivan Gnizditskiy",
           "weightClass": "Light Heavyweight"
-        },
-        {
-          "title": "Bruno Silva v Jafel Filho",
-          "weightClass": "Flyweight"
         },
         {
           "title": "Ion Cutelaba v Magomed Tuchalov",
@@ -670,8 +667,8 @@
           "weightClass": "Welterweight"
         },
         {
-          "title": "Serghei Spivac v Mario Pinto",
-          "weightClass": "Heavyweight"
+          "title": "Gabriel Santos v Luke Riley",
+          "weightClass": "Featherweight"
         },
         {
           "title": "Yaroslav Amosov v Ian Machado Garry",
@@ -725,23 +722,13 @@
         ],
         "bouts": [
           {
-            "a": "Mateusz Rębecki",
-            "b": "Elves Brener",
-            "weightClass": "Lightweight"
+            "a": "Serghei Spivac",
+            "b": "Mario Pinto",
+            "weightClass": "Heavyweight"
           },
           {
-            "a": "Gabriel Santos",
-            "b": "Luke Riley",
-            "weightClass": "Featherweight"
-          },
-          {
-            "a": "Abdul Hussein",
-            "b": "Hecher Sosa",
-            "weightClass": "Bantamweight"
-          },
-          {
-            "a": "Matthieu Letho Duclos",
-            "b": "Modestino Rodrigues",
+            "a": "JunYong Park",
+            "b": "Marco Tulio",
             "weightClass": "Middleweight"
           },
           {
@@ -750,19 +737,29 @@
             "weightClass": "Bantamweight"
           },
           {
-            "a": "JunYong Park",
-            "b": "Marco Tulio",
+            "a": "Bruno Silva",
+            "b": "Jafel Filho",
+            "weightClass": "Flyweight"
+          },
+          {
+            "a": "Matthieu Letho Duclos",
+            "b": "Modestino Rodrigues",
             "weightClass": "Middleweight"
+          },
+          {
+            "a": "Mateusz Rębecki",
+            "b": "Elves Brener",
+            "weightClass": "Lightweight"
+          },
+          {
+            "a": "Abdul Hussein",
+            "b": "Hecher Sosa",
+            "weightClass": "Bantamweight"
           },
           {
             "a": "Uran Satybaldiev",
             "b": "Ivan Gnizditskiy",
             "weightClass": "Light Heavyweight"
-          },
-          {
-            "a": "Bruno Silva",
-            "b": "Jafel Filho",
-            "weightClass": "Flyweight"
           },
           {
             "a": "Ion Cutelaba",
@@ -780,9 +777,9 @@
             "weightClass": "Welterweight"
           },
           {
-            "a": "Serghei Spivac",
-            "b": "Mario Pinto",
-            "weightClass": "Heavyweight"
+            "a": "Gabriel Santos",
+            "b": "Luke Riley",
+            "weightClass": "Featherweight"
           },
           {
             "a": "Yaroslav Amosov",
@@ -948,27 +945,7 @@
           "weightClass": null
         },
         {
-          "title": "Matej Penaz v Jonathan Figueroa",
-          "weightClass": null
-        },
-        {
           "title": "Patrick Vespaziani v Nicolaj Wagner",
-          "weightClass": null
-        },
-        {
-          "title": "Marc Doussis v Adam Palasz",
-          "weightClass": null
-        },
-        {
-          "title": "Ali Gunduz v Abdullah Sultani",
-          "weightClass": null
-        },
-        {
-          "title": "Emir-Can Al v Adam Havran",
-          "weightClass": null
-        },
-        {
-          "title": "Murat Tuysuz v Jan Stanovsky",
           "weightClass": null
         },
         {
@@ -976,11 +953,23 @@
           "weightClass": null
         },
         {
+          "title": "Ali Gunduz v Abdullah Sultani",
+          "weightClass": null
+        },
+        {
+          "title": "Matej Penaz v Jonathan Figueroa",
+          "weightClass": null
+        },
+        {
           "title": "Iwan Tagner v Bedirhan Kabak",
           "weightClass": null
         },
         {
-          "title": "Mohamed Eter v Tomas Holecek",
+          "title": "Murat Tuysuz v Jan Stanovsky",
+          "weightClass": null
+        },
+        {
+          "title": "Emir-Can Al v Adam Havran",
           "weightClass": null
         },
         {
@@ -989,6 +978,10 @@
         },
         {
           "title": "Harun Uzun v Aleksandar Stefanovic",
+          "weightClass": null
+        },
+        {
+          "title": "Mohamed Eter v Tomas Holecek",
           "weightClass": null
         },
         {
@@ -1023,40 +1016,32 @@
             "b": "Joao Pedro Saldanha"
           },
           {
-            "a": "Matej Penaz",
-            "b": "Jonathan Figueroa"
-          },
-          {
             "a": "Patrick Vespaziani",
             "b": "Nicolaj Wagner"
-          },
-          {
-            "a": "Marc Doussis",
-            "b": "Adam Palasz"
-          },
-          {
-            "a": "Ali Gunduz",
-            "b": "Abdullah Sultani"
-          },
-          {
-            "a": "Emir-Can Al",
-            "b": "Adam Havran"
-          },
-          {
-            "a": "Murat Tuysuz",
-            "b": "Jan Stanovsky"
           },
           {
             "a": "Altin Zenuni",
             "b": "Tomas Ciganik"
           },
           {
+            "a": "Ali Gunduz",
+            "b": "Abdullah Sultani"
+          },
+          {
+            "a": "Matej Penaz",
+            "b": "Jonathan Figueroa"
+          },
+          {
             "a": "Iwan Tagner",
             "b": "Bedirhan Kabak"
           },
           {
-            "a": "Mohamed Eter",
-            "b": "Tomas Holecek"
+            "a": "Murat Tuysuz",
+            "b": "Jan Stanovsky"
+          },
+          {
+            "a": "Emir-Can Al",
+            "b": "Adam Havran"
           },
           {
             "a": "Ahmad Chikh Mousa",
@@ -1065,6 +1050,10 @@
           {
             "a": "Harun Uzun",
             "b": "Aleksandar Stefanovic"
+          },
+          {
+            "a": "Mohamed Eter",
+            "b": "Tomas Holecek"
           },
           {
             "a": "Furkan Ugur",
@@ -1095,7 +1084,7 @@
           "weightClass": null
         },
         {
-          "title": "Altynbek Mamashov v Ibragim Magomedov",
+          "title": "Vinicius Cruz v Khalid Satuev",
           "weightClass": null
         },
         {
@@ -1103,11 +1092,23 @@
           "weightClass": null
         },
         {
+          "title": "Altynbek Mamashov v Ibragim Magomedov",
+          "weightClass": null
+        },
+        {
+          "title": "Kairat Akhmetov v Ruslan Kasymaly Uulu",
+          "weightClass": null
+        },
+        {
+          "title": "Abdul-Rakhman Temirov v Alexander Matmuratov",
+          "weightClass": null
+        },
+        {
           "title": "Nemat Abdrashitov v Olzhas Eskaraev",
           "weightClass": null
         },
         {
-          "title": "Azatbek Kochorov v Aivaz Aidinov",
+          "title": "Grigor Matevosyan v Maxim Grishin",
           "weightClass": null
         },
         {
@@ -1115,11 +1116,27 @@
           "weightClass": null
         },
         {
+          "title": "Azatbek Kochorov v Aivaz Aidinov",
+          "weightClass": null
+        },
+        {
+          "title": "Chris Honeycutt v Vladislav Yankovsky",
+          "weightClass": null
+        },
+        {
+          "title": "Fabio Aguiar v Vladimir Vasilyev",
+          "weightClass": null
+        },
+        {
           "title": "Kazakbai Tilenov v Turpal Gediev",
           "weightClass": null
         },
         {
-          "title": "Kairat Akhmetov v Ruslan Kasymaly Uulu",
+          "title": "Viktor Makarenko v Rustam Asuev",
+          "weightClass": null
+        },
+        {
+          "title": "Serik Razgaliev v Michel Silva",
           "weightClass": null
         }
       ],
@@ -1154,32 +1171,60 @@
             "b": "Ruslan Shamilov"
           },
           {
-            "a": "Altynbek Mamashov",
-            "b": "Ibragim Magomedov"
+            "a": "Vinicius Cruz",
+            "b": "Khalid Satuev"
           },
           {
             "a": "Asylzhan Bakhytzhanuly",
             "b": "Aleksei Butorin"
           },
           {
+            "a": "Altynbek Mamashov",
+            "b": "Ibragim Magomedov"
+          },
+          {
+            "a": "Kairat Akhmetov",
+            "b": "Ruslan Kasymaly Uulu"
+          },
+          {
+            "a": "Abdul-Rakhman Temirov",
+            "b": "Alexander Matmuratov"
+          },
+          {
             "a": "Nemat Abdrashitov",
             "b": "Olzhas Eskaraev"
           },
           {
-            "a": "Azatbek Kochorov",
-            "b": "Aivaz Aidinov"
+            "a": "Grigor Matevosyan",
+            "b": "Maxim Grishin"
           },
           {
             "a": "Shergazy Kenjebaev",
             "b": "Dzhaddal Alibekov"
           },
           {
+            "a": "Azatbek Kochorov",
+            "b": "Aivaz Aidinov"
+          },
+          {
+            "a": "Chris Honeycutt",
+            "b": "Vladislav Yankovsky"
+          },
+          {
+            "a": "Fabio Aguiar",
+            "b": "Vladimir Vasilyev"
+          },
+          {
             "a": "Kazakbai Tilenov",
             "b": "Turpal Gediev"
           },
           {
-            "a": "Kairat Akhmetov",
-            "b": "Ruslan Kasymaly Uulu"
+            "a": "Viktor Makarenko",
+            "b": "Rustam Asuev"
+          },
+          {
+            "a": "Serik Razgaliev",
+            "b": "Michel Silva"
           }
         ]
       },
@@ -1199,6 +1244,30 @@
       "undercard": [
         {
           "title": "Khaibula Musalov v Valery Myasnikov",
+          "weightClass": null
+        },
+        {
+          "title": "Lucas Nascimento Nogueira v Timur Nagibin",
+          "weightClass": null
+        },
+        {
+          "title": "Romero Reis v Khalim Nazruloev",
+          "weightClass": null
+        },
+        {
+          "title": "Samuil Shelest v Anatoliy Boyko",
+          "weightClass": null
+        },
+        {
+          "title": "Ivan Arkhipov v Artur Arutyunyan",
+          "weightClass": null
+        },
+        {
+          "title": "Khabib Bulachov v Roman Bogatov",
+          "weightClass": null
+        },
+        {
+          "title": "Artem Sheshokin v Alexander Nilov",
           "weightClass": null
         }
       ],
@@ -1227,6 +1296,30 @@
           {
             "a": "Khaibula Musalov",
             "b": "Valery Myasnikov"
+          },
+          {
+            "a": "Lucas Nascimento Nogueira",
+            "b": "Timur Nagibin"
+          },
+          {
+            "a": "Romero Reis",
+            "b": "Khalim Nazruloev"
+          },
+          {
+            "a": "Samuil Shelest",
+            "b": "Anatoliy Boyko"
+          },
+          {
+            "a": "Ivan Arkhipov",
+            "b": "Artur Arutyunyan"
+          },
+          {
+            "a": "Khabib Bulachov",
+            "b": "Roman Bogatov"
+          },
+          {
+            "a": "Artem Sheshokin",
+            "b": "Alexander Nilov"
           }
         ]
       },
@@ -1333,6 +1426,10 @@
           "weightClass": null
         },
         {
+          "title": "Issa Moroishi v Mamiya Matsuura",
+          "weightClass": null
+        },
+        {
           "title": "Kyohei Kurose v Hitoshi Okamoto",
           "weightClass": null
         },
@@ -1358,6 +1455,14 @@
         },
         {
           "title": "Kohei Akagi v Yuya Tokunaga",
+          "weightClass": null
+        },
+        {
+          "title": "Shuto Mori v Ryuki Shibata",
+          "weightClass": null
+        },
+        {
+          "title": "Jyotaro Koyama v Taichi Oumi",
           "weightClass": null
         }
       ],
@@ -1392,6 +1497,10 @@
             "b": "Nobuhiro Katayama"
           },
           {
+            "a": "Issa Moroishi",
+            "b": "Mamiya Matsuura"
+          },
+          {
             "a": "Kyohei Kurose",
             "b": "Hitoshi Okamoto"
           },
@@ -1418,6 +1527,14 @@
           {
             "a": "Kohei Akagi",
             "b": "Yuya Tokunaga"
+          },
+          {
+            "a": "Shuto Mori",
+            "b": "Ryuki Shibata"
+          },
+          {
+            "a": "Jyotaro Koyama",
+            "b": "Taichi Oumi"
           }
         ]
       },
@@ -1757,14 +1874,27 @@
       "org": "MMA",
       "eventName": "One Friday Fights 182",
       "eventTag": "One Friday Fights 182 · Lumpinee Boxing Stadium, Bangkok, Thailand",
-      "homeTeam": null,
-      "awayTeam": null,
-      "cardTitle": "One Friday Fights 182",
+      "homeTeam": "Kai Tang",
+      "awayTeam": "Enkh-Orgil Baatarkhuu",
+      "cardTitle": null,
       "homeLogo": null,
       "awayLogo": null,
       "orgName": "MMA",
       "orgLogo": null,
-      "undercard": [],
+      "undercard": [
+        {
+          "title": "Ben Tynan v Marlon Godoy",
+          "weightClass": null
+        },
+        {
+          "title": "Lipeng Zhang v Chase Mann",
+          "weightClass": null
+        },
+        {
+          "title": "Karen Ghazaryan v Gilbert Nakatani",
+          "weightClass": null
+        }
+      ],
       "poster": null,
       "kickoffUTC": "2026-12-11T23:59:00Z",
       "kickoffLocal": null,
@@ -1781,11 +1911,27 @@
         "venue": "Lumpinee Boxing Stadium",
         "city": "Bangkok, Thailand",
         "href": "/events/One-Championship-One-Friday-Fights-182-115392",
-        "mainEventFighters": [],
+        "mainEventFighters": [
+          "Kai Tang",
+          "Enkh-Orgil Baatarkhuu"
+        ],
         "broadcasts": [],
-        "bouts": []
+        "bouts": [
+          {
+            "a": "Ben Tynan",
+            "b": "Marlon Godoy"
+          },
+          {
+            "a": "Lipeng Zhang",
+            "b": "Chase Mann"
+          },
+          {
+            "a": "Karen Ghazaryan",
+            "b": "Gilbert Nakatani"
+          }
+        ]
       },
-      "watchKey": "fights:MMA|null|null|2026-12-11"
+      "watchKey": "fights:MMA|Kai Tang|Enkh-Orgil Baatarkhuu|2026-12-11"
     },
     {
       "org": "Boxing",
@@ -1916,12 +2062,12 @@
       "orgLogo": "/logos/orgs/ufc.png",
       "undercard": [
         {
-          "title": "Jacqueline Cavalcanti v Michelle Montague",
-          "weightClass": "W Bantamweight"
-        },
-        {
           "title": "Roque Conceição v Nilson Rojas",
           "weightClass": "Flyweight"
+        },
+        {
+          "title": "Jacqueline Cavalcanti v Michelle Montague",
+          "weightClass": "W Bantamweight"
         },
         {
           "title": "Junior Tafa v Quentin Pasley",
@@ -1991,14 +2137,14 @@
         ],
         "bouts": [
           {
-            "a": "Jacqueline Cavalcanti",
-            "b": "Michelle Montague",
-            "weightClass": "W Bantamweight"
-          },
-          {
             "a": "Roque Conceição",
             "b": "Nilson Rojas",
             "weightClass": "Flyweight"
+          },
+          {
+            "a": "Jacqueline Cavalcanti",
+            "b": "Michelle Montague",
+            "weightClass": "W Bantamweight"
           },
           {
             "a": "Junior Tafa",
@@ -2097,69 +2243,6 @@
         ]
       },
       "watchKey": "fights:Boxing|Dmitry Bivol|Callum Smith|2026-12-12"
-    },
-    {
-      "org": "MMA",
-      "eventName": "One 174: Shanghai",
-      "eventTag": "One 174 · Shanghai Indoor Stadium, Shanghai, China",
-      "homeTeam": "Kai Tang",
-      "awayTeam": "Enkh-Orgil Baatarkhuu",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Ben Tynan v Marlon Godoy",
-          "weightClass": null
-        },
-        {
-          "title": "Lipeng Zhang v Chase Mann",
-          "weightClass": null
-        },
-        {
-          "title": "Karen Ghazaryan v Gilbert Nakatani",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-12T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-12",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-One-Championship-One-174-Shanghai-115450",
-        "name": "One 174: Shanghai",
-        "dateUTC": null,
-        "dateOnly": "2026-12-12",
-        "venue": "Shanghai Indoor Stadium",
-        "city": "Shanghai, China",
-        "href": "/events/One-Championship-One-174-Shanghai-115450",
-        "mainEventFighters": [
-          "Kai Tang",
-          "Enkh-Orgil Baatarkhuu"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Ben Tynan",
-            "b": "Marlon Godoy"
-          },
-          {
-            "a": "Lipeng Zhang",
-            "b": "Chase Mann"
-          },
-          {
-            "a": "Karen Ghazaryan",
-            "b": "Gilbert Nakatani"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Kai Tang|Enkh-Orgil Baatarkhuu|2026-12-12"
     },
     {
       "org": "MMA",
@@ -3500,39 +3583,7 @@
           "weightClass": null
         },
         {
-          "title": "Azamat Pshukov v Saygid Abdulaev",
-          "weightClass": null
-        },
-        {
-          "title": "Mekhroch Mamadshoev v Enrique Barzola",
-          "weightClass": null
-        },
-        {
-          "title": "Pavel Gordeev v Mohammad Heibati",
-          "weightClass": null
-        },
-        {
-          "title": "Vener Galiev v Davi Ramos",
-          "weightClass": null
-        },
-        {
-          "title": "Alexander Grozin v Saifullah Dzhabrailov",
-          "weightClass": null
-        },
-        {
-          "title": "Mehdi Baydulaev v Gleb Khabibullin",
-          "weightClass": null
-        },
-        {
           "title": "Eduard Vartanyan v Alexey Shurkevich",
-          "weightClass": null
-        },
-        {
-          "title": "Mansur Khatuev v Oleg Borisov",
-          "weightClass": null
-        },
-        {
-          "title": "Magomed Sardalov v Francisco Figueiredo",
           "weightClass": null
         },
         {
@@ -3544,7 +3595,35 @@
           "weightClass": null
         },
         {
-          "title": "Dauren Ermekov v Nikola Dipchikov",
+          "title": "Alexander Grozin v Saifullah Dzhabrailov",
+          "weightClass": null
+        },
+        {
+          "title": "Magomed Sardalov v Francisco Figueiredo",
+          "weightClass": null
+        },
+        {
+          "title": "Mansur Khatuev v Oleg Borisov",
+          "weightClass": null
+        },
+        {
+          "title": "Vener Galiev v Davi Ramos",
+          "weightClass": null
+        },
+        {
+          "title": "Mehdi Baydulaev v Gleb Khabibullin",
+          "weightClass": null
+        },
+        {
+          "title": "Azamat Pshukov v Saygid Abdulaev",
+          "weightClass": null
+        },
+        {
+          "title": "Mekhroch Mamadshoev v Enrique Barzola",
+          "weightClass": null
+        },
+        {
+          "title": "Pavel Gordeev v Mohammad Heibati",
           "weightClass": null
         }
       ],
@@ -3579,40 +3658,8 @@
             "b": "Zaur Gadzhiev"
           },
           {
-            "a": "Azamat Pshukov",
-            "b": "Saygid Abdulaev"
-          },
-          {
-            "a": "Mekhroch Mamadshoev",
-            "b": "Enrique Barzola"
-          },
-          {
-            "a": "Pavel Gordeev",
-            "b": "Mohammad Heibati"
-          },
-          {
-            "a": "Vener Galiev",
-            "b": "Davi Ramos"
-          },
-          {
-            "a": "Alexander Grozin",
-            "b": "Saifullah Dzhabrailov"
-          },
-          {
-            "a": "Mehdi Baydulaev",
-            "b": "Gleb Khabibullin"
-          },
-          {
             "a": "Eduard Vartanyan",
             "b": "Alexey Shurkevich"
-          },
-          {
-            "a": "Mansur Khatuev",
-            "b": "Oleg Borisov"
-          },
-          {
-            "a": "Magomed Sardalov",
-            "b": "Francisco Figueiredo"
           },
           {
             "a": "Kirill Kornilov",
@@ -3623,8 +3670,36 @@
             "b": "Vitaly Bigdash"
           },
           {
-            "a": "Dauren Ermekov",
-            "b": "Nikola Dipchikov"
+            "a": "Alexander Grozin",
+            "b": "Saifullah Dzhabrailov"
+          },
+          {
+            "a": "Magomed Sardalov",
+            "b": "Francisco Figueiredo"
+          },
+          {
+            "a": "Mansur Khatuev",
+            "b": "Oleg Borisov"
+          },
+          {
+            "a": "Vener Galiev",
+            "b": "Davi Ramos"
+          },
+          {
+            "a": "Mehdi Baydulaev",
+            "b": "Gleb Khabibullin"
+          },
+          {
+            "a": "Azamat Pshukov",
+            "b": "Saygid Abdulaev"
+          },
+          {
+            "a": "Mekhroch Mamadshoev",
+            "b": "Enrique Barzola"
+          },
+          {
+            "a": "Pavel Gordeev",
+            "b": "Mohammad Heibati"
           }
         ]
       },
@@ -3869,6 +3944,69 @@
       "watchKey": "fights:MMA|Kiichi Kunimoto|Amiru Mano|2026-12-26"
     },
     {
+      "org": "MMA",
+      "eventName": "Oktagon 100",
+      "eventTag": "Oktagon 100 · O2 Arena, Prague, Czech Republic",
+      "homeTeam": "Krzysztof Jotko",
+      "awayTeam": "Makhmud Muradov",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Karlos Vemola v Tomasz Narkun",
+          "weightClass": null
+        },
+        {
+          "title": "Will Fleury v Daniel Skvor",
+          "weightClass": null
+        },
+        {
+          "title": "Marco Novak v Firas Daud",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-29T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-29",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Oktagon-MMA-Oktagon-100-114300",
+        "name": "Oktagon 100",
+        "dateUTC": null,
+        "dateOnly": "2026-12-29",
+        "venue": "O2 Arena",
+        "city": "Prague, Czech Republic",
+        "href": "/events/Oktagon-MMA-Oktagon-100-114300",
+        "mainEventFighters": [
+          "Krzysztof Jotko",
+          "Makhmud Muradov"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Karlos Vemola",
+            "b": "Tomasz Narkun"
+          },
+          {
+            "a": "Will Fleury",
+            "b": "Daniel Skvor"
+          },
+          {
+            "a": "Marco Novak",
+            "b": "Firas Daud"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Krzysztof Jotko|Makhmud Muradov|2026-12-29"
+    },
+    {
       "org": "Boxing",
       "eventName": "Ryan Garner vs James Dickens",
       "eventTag": "Boxing · Bournemouth",
@@ -4046,9 +4184,9 @@
         }
       ],
       "poster": null,
-      "kickoffUTC": "2027-01-16T23:00Z",
+      "kickoffUTC": "2027-01-16T22:00Z",
       "kickoffLocal": null,
-      "kickoffUK": "Sat 16 Jan, 23:00",
+      "kickoffUK": "Sat 16 Jan, 22:00",
       "localDate": "2027-01-16",
       "channels": [],
       "broadcastGroups": [
@@ -4077,7 +4215,7 @@
         "org": "UFC",
         "espnId": "600062421",
         "name": "UFC Fight Night: Rodriguez vs. Garcia",
-        "dateUTC": "2027-01-16T23:00Z",
+        "dateUTC": "2027-01-16T22:00Z",
         "mainCardUTC": "2027-01-17T01:00Z",
         "venue": "American Airlines Center",
         "city": "Dallas",
@@ -4225,7 +4363,7 @@
     },
     {
       "org": "UFC",
-      "eventName": "UFC Fight Night: Bonfim vs. Brady",
+      "eventName": "UFC Fight Night: Brady vs. Bonfim",
       "eventTag": "UFC Fight Night · Meta APEX, Las Vegas · 2-fight card · main card Sun 24 Jan, 01:00 UK",
       "homeTeam": "Sean Brady",
       "awayTeam": "Gabriel Bonfim",
@@ -4241,9 +4379,9 @@
         }
       ],
       "poster": null,
-      "kickoffUTC": "2027-01-23T23:00Z",
+      "kickoffUTC": "2027-01-23T22:00Z",
       "kickoffLocal": null,
-      "kickoffUK": "Sat 23 Jan, 23:00",
+      "kickoffUK": "Sat 23 Jan, 22:00",
       "localDate": "2027-01-23",
       "channels": [],
       "broadcastGroups": [
@@ -4271,8 +4409,8 @@
       "source": {
         "org": "UFC",
         "espnId": "600062900",
-        "name": "UFC Fight Night: Bonfim vs. Brady",
-        "dateUTC": "2027-01-23T23:00Z",
+        "name": "UFC Fight Night: Brady vs. Bonfim",
+        "dateUTC": "2027-01-23T22:00Z",
         "mainCardUTC": "2027-01-24T01:00Z",
         "venue": "Meta APEX",
         "city": "Las Vegas",
@@ -4656,7 +4794,7 @@
     {
       "org": "UFC",
       "eventName": "UFC Fight Night: Pyfer vs. Nickal",
-      "eventTag": "UFC Fight Night · Rocket Arena, Cleveland · 2-fight card · main card Sun 14 Feb, 01:00 UK",
+      "eventTag": "UFC Fight Night · Rocket Arena, Cleveland · 2-fight card · main card Sat 13 Feb, 22:00 UK",
       "homeTeam": "Joe Pyfer",
       "awayTeam": "Bo Nickal",
       "cardTitle": null,
@@ -4671,9 +4809,9 @@
         }
       ],
       "poster": null,
-      "kickoffUTC": "2027-02-13T23:00Z",
+      "kickoffUTC": "2027-02-13T20:00Z",
       "kickoffLocal": null,
-      "kickoffUK": "Sat 13 Feb, 23:00",
+      "kickoffUK": "Sat 13 Feb, 20:00",
       "localDate": "2027-02-13",
       "channels": [],
       "broadcastGroups": [
@@ -4702,8 +4840,8 @@
         "org": "UFC",
         "espnId": "600062901",
         "name": "UFC Fight Night: Pyfer vs. Nickal",
-        "dateUTC": "2027-02-13T23:00Z",
-        "mainCardUTC": "2027-02-14T01:00Z",
+        "dateUTC": "2027-02-13T20:00Z",
+        "mainCardUTC": "2027-02-13T22:00Z",
         "venue": "Rocket Arena",
         "city": "Cleveland",
         "country": "USA",
@@ -4796,7 +4934,7 @@
     {
       "org": "UFC",
       "eventName": "UFC 337",
-      "eventTag": "UFC 337 · Kia Center, Orlando · 3-fight card · main card Sun 21 Feb, 03:00 UK",
+      "eventTag": "UFC 337 · Kia Center, Orlando · 3-fight card · main card Sun 21 Feb, 02:00 UK",
       "homeTeam": "TBA",
       "awayTeam": "Opponent TBA",
       "cardTitle": null,
@@ -4806,9 +4944,9 @@
       "orgLogo": "/logos/orgs/ufc.png",
       "undercard": [],
       "poster": null,
-      "kickoffUTC": "2027-02-20T23:00Z",
+      "kickoffUTC": "2027-02-20T22:00Z",
       "kickoffLocal": null,
-      "kickoffUK": "Sat 20 Feb, 23:00",
+      "kickoffUK": "Sat 20 Feb, 22:00",
       "localDate": "2027-02-20",
       "channels": [],
       "broadcastGroups": [
@@ -4837,8 +4975,8 @@
         "org": "UFC",
         "espnId": "600062902",
         "name": "UFC 337",
-        "dateUTC": "2027-02-20T23:00Z",
-        "mainCardUTC": "2027-02-21T03:00Z",
+        "dateUTC": "2027-02-20T22:00Z",
+        "mainCardUTC": "2027-02-21T02:00Z",
         "venue": "Kia Center",
         "city": "Orlando",
         "country": "USA",
@@ -6631,342 +6769,13 @@
         "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/teremoana-teremoana-vs-hemi-ahio-2026-11-18"
       },
       "watchKey": "fights:Boxing|Teremoana Teremoana|Hemi Ahio|2026-11-18"
-    },
-    {
-      "org": "Boxing",
-      "eventName": "Diego Pacheco-Darius Fulghum",
-      "eventTag": "Boxing · Dignity Health Sports Park, Carson, California",
-      "homeTeam": "Diego Pacheco",
-      "awayTeam": "Darius Fulghum",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": {
-        "src": "/logos/posters/9cd38992d10c5cd21eed.webp",
-        "attribution": "DAZN"
-      },
-      "kickoffUTC": "2026-11-15T01:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sun 15 Nov, 01:00",
-      "localDate": "2026-11-15",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "TNT Sports",
-              "url": "https://www.tntsports.co.uk/boxing/",
-              "logo": "/logos/channels/tntsports.co.uk.png"
-            },
-            {
-              "name": "DAZN",
-              "url": "https://www.dazn.com/en-GB/",
-              "logo": "/logos/channels/dazn.com.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "diego-pacheco-darius-fulghum",
-        "name": "Diego Pacheco-Darius Fulghum",
-        "dateUTC": "2026-11-15T01:00:00.000Z",
-        "dateOnly": "2026-11-14",
-        "venue": "Dignity Health Sports Park",
-        "city": "Carson, California",
-        "posterUrl": "https://photo.boxingscene.com/thumbnails/300x225/diegopachecodariusfulghumposter.webp",
-        "posterAttribution": "DAZN",
-        "mainEventFighters": [
-          "Diego Pacheco",
-          "Darius Fulghum"
-        ],
-        "bouts": [
-          {
-            "a": "Diego Pacheco",
-            "b": "Darius Fulghum"
-          }
-        ],
-        "broadcasts": [
-          "DAZN",
-          "TNT Sports"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "UK",
-            "name": "TNT Sports",
-            "url": "https://www.tntsports.co.uk/boxing/",
-            "sourceUrl": "https://globalboxingnews.co.uk/events/diego-pacheco-vs-darius-fulghum-2026-11-14"
-          },
-          {
-            "market": "UK",
-            "name": "DAZN",
-            "url": "https://www.dazn.com/en-GB/",
-            "sourceUrl": "https://globalboxingnews.co.uk/events/diego-pacheco-vs-darius-fulghum-2026-11-14"
-          }
-        ],
-        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/diego-pacheco-vs-darius-fulghum-2026-11-14"
-      },
-      "watchKey": "fights:Boxing|Diego Pacheco|Darius Fulghum|2026-11-15"
-    },
-    {
-      "org": "UFC",
-      "eventName": "UFC 334: Gane vs. Hokit",
-      "eventTag": "UFC 334 · Madison Square Garden, New York · 13-fight card · main card Sun 15 Nov, 02:00 UK",
-      "homeTeam": "Josh Hokit",
-      "awayTeam": "Ciryl Gane",
-      "cardTitle": null,
-      "homeLogo": "/logos/flags/usa.png",
-      "awayLogo": "/logos/flags/fra.png",
-      "orgName": "UFC",
-      "orgLogo": "/logos/orgs/ufc.png",
-      "undercard": [
-        {
-          "title": "Evan Elder v Samuel Sanches",
-          "weightClass": "Lightweight"
-        },
-        {
-          "title": "Alatengheili v Juan Diaz",
-          "weightClass": "Bantamweight"
-        },
-        {
-          "title": "Macy Chiasson v Bia Mesquita",
-          "weightClass": "W Bantamweight"
-        },
-        {
-          "title": "Jared Gordon v Melquizael Costa",
-          "weightClass": "Lightweight"
-        },
-        {
-          "title": "Cesar Almeida v Donte Johnson",
-          "weightClass": "Catch Weight"
-        },
-        {
-          "title": "Jim Miller v Terrance McKinney",
-          "weightClass": "Lightweight"
-        },
-        {
-          "title": "Drew Dober v Chris Duncan",
-          "weightClass": "Lightweight"
-        },
-        {
-          "title": "Stephen Thompson v Charles Radtke",
-          "weightClass": "Welterweight"
-        },
-        {
-          "title": "Luis Gurule v Bilal Hasan",
-          "weightClass": "Flyweight"
-        },
-        {
-          "title": "Kevin Holland v Uroš Medić",
-          "weightClass": "Welterweight"
-        },
-        {
-          "title": "Caio Borralho v Yousri Belgaroui",
-          "weightClass": "Middleweight"
-        },
-        {
-          "title": "Amanda Nunes v Kayla Harrison",
-          "weightClass": "W Bantamweight"
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-11-14T22:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sat 14 Nov, 22:00",
-      "localDate": "2026-11-14",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "US",
-          "channels": [
-            {
-              "name": "Paramount+",
-              "url": "https://www.paramountplus.com/",
-              "logo": "/logos/channels/paramountplus.com.png"
-            }
-          ]
-        },
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "TNT Sports",
-              "url": "https://www.tntsports.co.uk/boxing/",
-              "logo": "/logos/channels/tntsports.co.uk.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "UFC",
-        "espnId": "600061400",
-        "name": "UFC 334: Gane vs. Hokit",
-        "dateUTC": "2026-11-14T22:00Z",
-        "mainCardUTC": "2026-11-15T02:00Z",
-        "venue": "Madison Square Garden",
-        "city": "New York",
-        "country": "USA",
-        "mainEventFighters": [
-          "Josh Hokit",
-          "Ciryl Gane"
-        ],
-        "mainEventFlagUrls": [
-          "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-          "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
-        ],
-        "bouts": [
-          {
-            "a": "Evan Elder",
-            "b": "Samuel Sanches",
-            "weightClass": "Lightweight"
-          },
-          {
-            "a": "Alatengheili",
-            "b": "Juan Diaz",
-            "weightClass": "Bantamweight"
-          },
-          {
-            "a": "Macy Chiasson",
-            "b": "Bia Mesquita",
-            "weightClass": "W Bantamweight"
-          },
-          {
-            "a": "Jared Gordon",
-            "b": "Melquizael Costa",
-            "weightClass": "Lightweight"
-          },
-          {
-            "a": "Cesar Almeida",
-            "b": "Donte Johnson",
-            "weightClass": "Catch Weight"
-          },
-          {
-            "a": "Jim Miller",
-            "b": "Terrance McKinney",
-            "weightClass": "Lightweight"
-          },
-          {
-            "a": "Drew Dober",
-            "b": "Chris Duncan",
-            "weightClass": "Lightweight"
-          },
-          {
-            "a": "Stephen Thompson",
-            "b": "Charles Radtke",
-            "weightClass": "Welterweight"
-          },
-          {
-            "a": "Luis Gurule",
-            "b": "Bilal Hasan",
-            "weightClass": "Flyweight"
-          },
-          {
-            "a": "Kevin Holland",
-            "b": "Uroš Medić",
-            "weightClass": "Welterweight"
-          },
-          {
-            "a": "Caio Borralho",
-            "b": "Yousri Belgaroui",
-            "weightClass": "Middleweight"
-          },
-          {
-            "a": "Amanda Nunes",
-            "b": "Kayla Harrison",
-            "weightClass": "W Bantamweight"
-          },
-          {
-            "a": "Josh Hokit",
-            "b": "Ciryl Gane",
-            "weightClass": "Heavyweight"
-          }
-        ],
-        "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
-        "boutCount": 13,
-        "broadcasts": [
-          "Paramount+"
-        ]
-      },
-      "watchKey": "fights:UFC|Josh Hokit|Ciryl Gane|2026-11-14"
-    },
-    {
-      "org": "Boxing",
-      "eventName": "Carlos Adames vs Gerome Warburton",
-      "eventTag": "Boxing · Riyadh",
-      "homeTeam": "Carlos Adames",
-      "awayTeam": "Gerome Warburton",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2026-11-14T20:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sat 14 Nov, 20:00",
-      "localDate": "2026-11-14",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "Paramount+",
-              "url": "https://www.paramountplus.com/",
-              "logo": "/logos/channels/paramountplus.com.png"
-            },
-            {
-              "name": "Sky Sports Mix",
-              "url": null,
-              "logo": null
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "gbn-carlos-adames-vs-gerome-warburton-2026-11-14",
-        "name": "Carlos Adames vs Gerome Warburton",
-        "dateUTC": "2026-11-14T20:00:00.000Z",
-        "dateOnly": "2026-11-14",
-        "venue": null,
-        "city": "Riyadh",
-        "mainEventFighters": [
-          "Carlos Adames",
-          "Gerome Warburton"
-        ],
-        "bouts": [],
-        "broadcasts": [
-          "Paramount+",
-          "Sky Sports Mix"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "UK",
-            "name": "Paramount+",
-            "url": "https://www.paramountplus.com/",
-            "sourceUrl": "https://globalboxingnews.co.uk/events/carlos-adames-vs-gerome-warburton-2026-11-14"
-          },
-          {
-            "market": "UK",
-            "name": "Sky Sports Mix"
-          }
-        ],
-        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/carlos-adames-vs-gerome-warburton-2026-11-14"
-      },
-      "watchKey": "fights:Boxing|Carlos Adames|Gerome Warburton|2026-11-14"
     }
   ],
   "replaySchedule": [
     {
-      "airTimeUTC": "2026-11-29T02:00:00.000Z",
-      "endsAtUTC": "2026-11-29T03:00:00.000Z",
-      "timeUK": "Sun 29 Nov, 02:00",
+      "airTimeUTC": "2026-12-01T05:00:00.000Z",
+      "endsAtUTC": "2026-12-01T06:00:00.000Z",
+      "timeUK": "Tue 01 Dec, 05:00",
       "channel": {
         "name": "Fight Network",
         "logo": "/logos/channels/fightnetwork.com.jpg"
@@ -6976,9 +6785,9 @@
       "sublabel": "BKFC Fight Night Myrtle Beach: Richardso"
     },
     {
-      "airTimeUTC": "2026-11-29T03:00:00.000Z",
-      "endsAtUTC": "2026-11-29T06:00:00.000Z",
-      "timeUK": "Sun 29 Nov, 03:00",
+      "airTimeUTC": "2026-12-01T06:00:00.000Z",
+      "endsAtUTC": "2026-12-01T09:00:00.000Z",
+      "timeUK": "Tue 01 Dec, 06:00",
       "channel": {
         "name": "Fight Network",
         "logo": "/logos/channels/fightnetwork.com.jpg"
@@ -6986,30 +6795,6 @@
       "market": "Canada",
       "label": "Richardson v Oxendine",
       "sublabel": "BKFC Fight Night Myrtle Beach: Richardso"
-    },
-    {
-      "airTimeUTC": "2026-11-29T07:00:00.000Z",
-      "endsAtUTC": "2026-11-29T08:00:00.000Z",
-      "timeUK": "Sun 29 Nov, 07:00",
-      "channel": {
-        "name": "Fight Network",
-        "logo": "/logos/channels/fightnetwork.com.jpg"
-      },
-      "market": "Canada",
-      "label": "Reber v Street, Prelims",
-      "sublabel": "BKFC Fight Night Clearwater: Reber vs. S"
-    },
-    {
-      "airTimeUTC": "2026-11-29T08:00:00.000Z",
-      "endsAtUTC": "2026-11-29T10:30:00.000Z",
-      "timeUK": "Sun 29 Nov, 08:00",
-      "channel": {
-        "name": "Fight Network",
-        "logo": "/logos/channels/fightnetwork.com.jpg"
-      },
-      "market": "Canada",
-      "label": "Reber v Street",
-      "sublabel": "BKFC Fight Night Clearwater: Reber vs. S"
     }
   ]
 }

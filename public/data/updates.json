@@ -1,7 +1,26 @@
 {
-  "generatedAt": "2026-11-28T19:12:16.510Z",
+  "generatedAt": "2026-11-29T19:37:32.213Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-11-29T19:36:13.740Z",
+        "totalEvents": 12,
+        "added": [
+          "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 13:00"
+        ],
+        "removed": [
+          "Palmeiras vs Estudiantes de La Plata (CONMEBOL Libertadores) — Sat 28 Nov, 17:00",
+          "Vélez Sarsfield vs Independiente (Liga Profesional de Fútbol) — Sat 28 Nov, 20:00",
+          "Botafogo vs Bahía (Campeonato Brasileiro Série A) — Sat 28 Nov, 21:00",
+          "Atlas vs Toluca (Liga MX) — Sat 28 Nov, 19:00",
+          "Instituto (Córdoba) vs River Plate (Liga Profesional de Fútbol) — Sat 28 Nov, 22:00",
+          "América vs Monterrey (Liga MX) — Sat 28 Nov, 21:10",
+          "Coritiba vs Flamengo (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00",
+          "Vitória vs Santos (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00"
+        ],
+        "channelsChanged": [],
+        "total": 12
+      },
       {
         "timestamp": "2026-11-28T19:10:54.308Z",
         "totalEvents": 19,
@@ -341,36 +360,16 @@
         "removed": [],
         "channelsChanged": [],
         "total": 2
-      },
-      {
-        "timestamp": "2026-11-09T21:40:57.064Z",
-        "totalEvents": 2,
-        "added": [],
-        "removed": [
-          "Vasco da Gama vs Palmeiras (Copa do Brasil) — Sun 08 Nov, 17:00",
-          "Argentinos Juniors vs Huracán (Liga Profesional de Fútbol) — Sun 08 Nov, 18:00",
-          "Boca Juniors vs Defensa y Justicia (Liga Profesional de Fútbol) — Sun 08 Nov, 18:00",
-          "Independiente vs Deportivo Riestra (Liga Profesional de Fútbol) — Sun 08 Nov, 18:00",
-          "San Lorenzo vs Platense (Liga Profesional de Fútbol) — Sun 08 Nov, 18:00",
-          "Tigre vs Sarmiento de Junín (Liga Profesional de Fútbol) — Sun 08 Nov, 18:00",
-          "Unión Santa Fe vs Vélez Sarsfield (Liga Profesional de Fútbol) — Sun 08 Nov, 18:00",
-          "Gimnasia y Esgrima La Plata vs Belgrano (Córdoba) (Liga Profesional de Fútbol) — Sun 08 Nov, 18:00",
-          "Rosario Central vs Estudiantes de Río Cuarto (Liga Profesional de Fútbol) — Sun 08 Nov, 18:00",
-          "Banfield vs Atlético Tucumán (Liga Profesional de Fútbol) — Sun 08 Nov, 18:00",
-          "Instituto (Córdoba) vs Newell's Old Boys (Liga Profesional de Fútbol) — Sun 08 Nov, 18:00",
-          "Talleres de Córdoba vs Estudiantes de La Plata (Liga Profesional de Fútbol) — Sun 08 Nov, 18:00",
-          "Aldosivi vs River Plate (Liga Profesional de Fútbol) — Sun 08 Nov, 18:00",
-          "Gimnasia y Esgrima de Mendoza vs Independiente Rivadavia (Liga Profesional de Fútbol) — Sun 08 Nov, 18:00",
-          "Barracas Central vs Racing Club (Liga Profesional de Fútbol) — Sun 08 Nov, 18:00",
-          "Central Córdoba (Santiago del Estero) vs Lanús (Liga Profesional de Fútbol) — Sun 08 Nov, 19:30",
-          "Querétaro vs Puebla (Liga MX) — Sun 08 Nov, 18:00",
-          "Club León vs Chivas Guadalajara (Liga MX) — Sun 08 Nov, 20:10"
-        ],
-        "channelsChanged": [],
-        "total": 2
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-11-29T19:36:44.139Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-11-28T19:11:25.061Z",
         "total": 0,
@@ -503,16 +502,26 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-09T21:41:28.316Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-11-29T19:37:32.212Z",
+        "total": 52,
+        "added": [
+          "Professional Shooto 2026 Vol. 7 (2026-11-29)",
+          "One Friday Fights 181 (2026-12-04)",
+          "One Friday Fights 182 (2026-12-11)",
+          "Oktagon 100 (2026-12-29)"
+        ],
+        "removed": [
+          "Professional Shooto 2026 Vol. 7 (2026-11-29)",
+          "One Friday Fights 181 (2026-12-04)",
+          "One Friday Fights 182 (2026-12-11)",
+          "One 174: Shanghai (2026-12-12)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-11-28T19:12:16.510Z",
         "total": 52,
@@ -761,27 +770,6 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-09T21:42:34.916Z",
-        "total": 52,
-        "added": [
-          "Oktagon: Cage Game 2 (2026-11-11)",
-          "Fury Fighting Championship 126 (2026-12-06)",
-          "UFC Fight Night: Salkilld vs. Saint Denis (2027-02-06)"
-        ],
-        "removed": [
-          "Shooto Brazil 141: Teixeira vs. Carvalho (2026-11-08)",
-          "Rizin 55 (2026-11-08)",
-          "Fury FC: Challenger Series 17 (2026-11-08)",
-          "Lemino Shooto Vol. 10 (2026-11-08)",
-          "Pancrase: 368 (2026-11-08)",
-          "Elif Nur Turhan-Alycia Baumgardner (2026-11-09)",
-          "Fury Fighting Championship 126 (2026-12-06)"
-        ],
-        "channelsChanged": [
-          "Carlos Adames vs Gerome Warburton (2026-11-14): [Paramount+, Sky Sports Mix]"
-        ]
       }
     ]
   }
