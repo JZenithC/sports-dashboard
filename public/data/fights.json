@@ -1,151 +1,6 @@
 {
-  "generatedAt": "2026-11-29T19:37:32.212Z",
+  "generatedAt": "2026-12-01T00:26:47.501Z",
   "upcoming": [
-    {
-      "org": "MMA",
-      "eventName": "Professional Shooto 2026 Vol. 7",
-      "eventTag": "Professional Shooto 2026 Vol. 7 · Korakuen Hall, Bunkyo, Tokyo, Japan",
-      "homeTeam": "Makoa Cooper",
-      "awayTeam": "Marcel de Souza",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Yoshinao Touma v Koki Naito",
-          "weightClass": null
-        },
-        {
-          "title": "Taiga Iwasaki v Sorato Takahashi",
-          "weightClass": null
-        },
-        {
-          "title": "Eito Shoji v Wycolt Henry",
-          "weightClass": null
-        },
-        {
-          "title": "Reo Hitomi v Yuuki Takeda",
-          "weightClass": null
-        },
-        {
-          "title": "Naoteru Urushida v Yutoku Umeki",
-          "weightClass": null
-        },
-        {
-          "title": "Kaisei Matsumura v Yuji Sawae",
-          "weightClass": null
-        },
-        {
-          "title": "Rui Otake v Yamato Urushida",
-          "weightClass": null
-        },
-        {
-          "title": "Kaito Fukaya v Ryoma Yamada",
-          "weightClass": null
-        },
-        {
-          "title": "Ryo Nakagawa v Ryuto Ogawa",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-11-29T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-11-29",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-Shooto-Professional-Shooto-2026-Vol-7-113932",
-        "name": "Professional Shooto 2026 Vol. 7",
-        "dateUTC": null,
-        "dateOnly": "2026-11-29",
-        "venue": "Korakuen Hall",
-        "city": "Bunkyo, Tokyo, Japan",
-        "href": "/events/Shooto-Professional-Shooto-2026-Vol-7-113932",
-        "mainEventFighters": [
-          "Makoa Cooper",
-          "Marcel de Souza"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Yoshinao Touma",
-            "b": "Koki Naito"
-          },
-          {
-            "a": "Taiga Iwasaki",
-            "b": "Sorato Takahashi"
-          },
-          {
-            "a": "Eito Shoji",
-            "b": "Wycolt Henry"
-          },
-          {
-            "a": "Reo Hitomi",
-            "b": "Yuuki Takeda"
-          },
-          {
-            "a": "Naoteru Urushida",
-            "b": "Yutoku Umeki"
-          },
-          {
-            "a": "Kaisei Matsumura",
-            "b": "Yuji Sawae"
-          },
-          {
-            "a": "Rui Otake",
-            "b": "Yamato Urushida"
-          },
-          {
-            "a": "Kaito Fukaya",
-            "b": "Ryoma Yamada"
-          },
-          {
-            "a": "Ryo Nakagawa",
-            "b": "Ryuto Ogawa"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Makoa Cooper|Marcel de Souza|2026-11-29"
-    },
-    {
-      "org": "MMA",
-      "eventName": "Cage Warriors: Amateur Academy 2",
-      "eventTag": "Cage Warriors · BEC Arena, Manchester, Greater Manchester, England",
-      "homeTeam": null,
-      "awayTeam": null,
-      "cardTitle": "Cage Warriors: Amateur Academy 2",
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2026-11-29T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-11-29",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-Cage-Warriors-Amateur-Academy-2-115247",
-        "name": "Cage Warriors: Amateur Academy 2",
-        "dateUTC": null,
-        "dateOnly": "2026-11-29",
-        "venue": "BEC Arena",
-        "city": "Manchester, Greater Manchester, England",
-        "href": "/events/Cage-Warriors-Amateur-Academy-2-115247",
-        "mainEventFighters": [],
-        "broadcasts": [],
-        "bouts": []
-      },
-      "watchKey": "fights:MMA|null|null|2026-11-29"
-    },
     {
       "org": "MMA",
       "eventName": "ONE Samurai 6",
@@ -322,23 +177,11 @@
       "orgLogo": null,
       "undercard": [
         {
-          "title": "Leonardo Carvalho v Unknown Fighter",
-          "weightClass": null
-        },
-        {
-          "title": "Leandro Antunez v Carlos Veras",
-          "weightClass": null
-        },
-        {
           "title": "Ivan Santos v Reidney de Oliveira Campos",
           "weightClass": null
         },
         {
           "title": "Gabriel Roque v Lucas Caldas",
-          "weightClass": null
-        },
-        {
-          "title": "Cristian Torres v Danilo de Souza Martins",
           "weightClass": null
         },
         {
@@ -350,7 +193,7 @@
           "weightClass": null
         },
         {
-          "title": "Jonathan Caetano v Thiago Fernandes de Almeida",
+          "title": "Cristian Ferreira de Azevedo v Vinicius Ramires",
           "weightClass": null
         },
         {
@@ -358,11 +201,11 @@
           "weightClass": null
         },
         {
-          "title": "Atila Lourenco v Jorge Lucas",
+          "title": "Jonathan Caetano v Thiago Fernandes de Almeida",
           "weightClass": null
         },
         {
-          "title": "Jomy Salvador Nganga v Samuel Batista",
+          "title": "Atila Lourenco v Jorge Lucas",
           "weightClass": null
         },
         {
@@ -370,11 +213,15 @@
           "weightClass": null
         },
         {
-          "title": "Cristian Ferreira de Azevedo v Vinicius Ramires",
+          "title": "Jomy Salvador Nganga v Samuel Batista",
           "weightClass": null
         },
         {
           "title": "Lucas Oliveira de Carvalho v Nathan Alves",
+          "weightClass": null
+        },
+        {
+          "title": "Cristian Torres v Danilo de Souza Martins",
           "weightClass": null
         }
       ],
@@ -401,24 +248,12 @@
         "broadcasts": [],
         "bouts": [
           {
-            "a": "Leonardo Carvalho",
-            "b": "Unknown Fighter"
-          },
-          {
-            "a": "Leandro Antunez",
-            "b": "Carlos Veras"
-          },
-          {
             "a": "Ivan Santos",
             "b": "Reidney de Oliveira Campos"
           },
           {
             "a": "Gabriel Roque",
             "b": "Lucas Caldas"
-          },
-          {
-            "a": "Cristian Torres",
-            "b": "Danilo de Souza Martins"
           },
           {
             "a": "Joao Victor Melo",
@@ -429,32 +264,36 @@
             "b": "Micael Isaias Braga"
           },
           {
-            "a": "Jonathan Caetano",
-            "b": "Thiago Fernandes de Almeida"
+            "a": "Cristian Ferreira de Azevedo",
+            "b": "Vinicius Ramires"
           },
           {
             "a": "Joseph Vieira",
             "b": "Ricardo Amador Da Conceicao"
           },
           {
-            "a": "Atila Lourenco",
-            "b": "Jorge Lucas"
+            "a": "Jonathan Caetano",
+            "b": "Thiago Fernandes de Almeida"
           },
           {
-            "a": "Jomy Salvador Nganga",
-            "b": "Samuel Batista"
+            "a": "Atila Lourenco",
+            "b": "Jorge Lucas"
           },
           {
             "a": "Hyago Vieira Silva",
             "b": "Alison Vicente"
           },
           {
-            "a": "Cristian Ferreira de Azevedo",
-            "b": "Vinicius Ramires"
+            "a": "Jomy Salvador Nganga",
+            "b": "Samuel Batista"
           },
           {
             "a": "Lucas Oliveira de Carvalho",
             "b": "Nathan Alves"
+          },
+          {
+            "a": "Cristian Torres",
+            "b": "Danilo de Souza Martins"
           }
         ]
       },
@@ -623,8 +462,8 @@
       "orgLogo": "/logos/orgs/ufc.png",
       "undercard": [
         {
-          "title": "Serghei Spivac v Mario Pinto",
-          "weightClass": "Heavyweight"
+          "title": "Robert Bryczek v Anvarbek Daniyalbekov",
+          "weightClass": "Middleweight"
         },
         {
           "title": "JunYong Park v Marco Tulio",
@@ -722,9 +561,9 @@
         ],
         "bouts": [
           {
-            "a": "Serghei Spivac",
-            "b": "Mario Pinto",
-            "weightClass": "Heavyweight"
+            "a": "Robert Bryczek",
+            "b": "Anvarbek Daniyalbekov",
+            "weightClass": "Middleweight"
           },
           {
             "a": "JunYong Park",
@@ -1810,6 +1649,10 @@
         {
           "title": "Ale Joseph v Khamzat Akhmadov",
           "weightClass": null
+        },
+        {
+          "title": "Akram Nasri v Alain Ludovic Agoue",
+          "weightClass": null
         }
       ],
       "poster": null,
@@ -1865,6 +1708,10 @@
           {
             "a": "Ale Joseph",
             "b": "Khamzat Akhmadov"
+          },
+          {
+            "a": "Akram Nasri",
+            "b": "Alain Ludovic Agoue"
           }
         ]
       },
@@ -2052,7 +1899,7 @@
     {
       "org": "UFC",
       "eventName": "UFC 335: Oliveira vs. Lopes",
-      "eventTag": "UFC 335 · T-Mobile Arena, Las Vegas · 8-fight card · main card Sun 13 Dec, 02:00 UK",
+      "eventTag": "UFC 335 · T-Mobile Arena, Las Vegas · 10-fight card · main card Sun 13 Dec, 02:00 UK",
       "homeTeam": "Charles Oliveira",
       "awayTeam": "Diego Lopes",
       "cardTitle": null,
@@ -2061,6 +1908,14 @@
       "orgName": "UFC",
       "orgLogo": "/logos/orgs/ufc.png",
       "undercard": [
+        {
+          "title": "Chris Gutierrez v Cody Haddon",
+          "weightClass": "Bantamweight"
+        },
+        {
+          "title": "Chris Padilla v Chase Hooper",
+          "weightClass": "Lightweight"
+        },
         {
           "title": "Roque Conceição v Nilson Rojas",
           "weightClass": "Flyweight"
@@ -2137,6 +1992,16 @@
         ],
         "bouts": [
           {
+            "a": "Chris Gutierrez",
+            "b": "Cody Haddon",
+            "weightClass": "Bantamweight"
+          },
+          {
+            "a": "Chris Padilla",
+            "b": "Chase Hooper",
+            "weightClass": "Lightweight"
+          },
+          {
             "a": "Roque Conceição",
             "b": "Nilson Rojas",
             "weightClass": "Flyweight"
@@ -2178,7 +2043,7 @@
           }
         ],
         "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
-        "boutCount": 8,
+        "boutCount": 10,
         "broadcasts": [
           "Paramount+"
         ]
@@ -4007,6 +3872,181 @@
       "watchKey": "fights:MMA|Krzysztof Jotko|Makhmud Muradov|2026-12-29"
     },
     {
+      "org": "MMA",
+      "eventName": "Super Rizin 6: Shiwasu no Owarinagoya Gekokujo Matsuri",
+      "eventTag": "Super Rizin 6 · Vantelin Dome Nagoya, Nagoya, Aichi, Japan",
+      "homeTeam": "Rajabali Shaidullaev",
+      "awayTeam": "Kyoma Akimoto",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Luiz Gustavo v Mikuru Asakura",
+          "weightClass": null
+        },
+        {
+          "title": "Shinya Aoki v Taisei Sakuraba",
+          "weightClass": null
+        },
+        {
+          "title": "Danny Sabatello v Yrysbek Tilenov",
+          "weightClass": null
+        },
+        {
+          "title": "Chihiro Suzuki v Ren Sugiyama",
+          "weightClass": null
+        },
+        {
+          "title": "Saori Oshima v Natalia Kuziutina",
+          "weightClass": null
+        },
+        {
+          "title": "Seika Izawa v Unknown Fighter",
+          "weightClass": null
+        },
+        {
+          "title": "Kleber Koike Erbst v Hyuma Yasui",
+          "weightClass": null
+        },
+        {
+          "title": "Jose Torres v Enzo Massami Iamazato",
+          "weightClass": null
+        },
+        {
+          "title": "Tsuyoshi Kamiyama v King Edokpolo",
+          "weightClass": null
+        },
+        {
+          "title": "Hiroya Kondo v Joe Hiramoto",
+          "weightClass": null
+        },
+        {
+          "title": "Kyohei Takagi v Tatsuki Shinotsuka",
+          "weightClass": null
+        },
+        {
+          "title": "Yutaro Muramoto v Erson Yamamoto",
+          "weightClass": null
+        },
+        {
+          "title": "Daichi Tomizawa v Ryo Kawabata",
+          "weightClass": null
+        },
+        {
+          "title": "Alan Yamaniha v Arihito Yamamoto",
+          "weightClass": null
+        },
+        {
+          "title": "Souru Hamaguchi v Daisuke Kobayashi",
+          "weightClass": null
+        },
+        {
+          "title": "Masashi Inada v Kousuke Kindaichi",
+          "weightClass": null
+        },
+        {
+          "title": "Christian Akira Matsuo v Sora Kaneko",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-31T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-31",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Rizin-FF-Super-Rizin-6-Shiwasu-no-Owarinagoya-Gekokujo-Matsuri-113795",
+        "name": "Super Rizin 6: Shiwasu no Owarinagoya Gekokujo Matsuri",
+        "dateUTC": null,
+        "dateOnly": "2026-12-31",
+        "venue": "Vantelin Dome Nagoya",
+        "city": "Nagoya, Aichi, Japan",
+        "href": "/events/Rizin-FF-Super-Rizin-6-Shiwasu-no-Owarinagoya-Gekokujo-Matsuri-113795",
+        "mainEventFighters": [
+          "Rajabali Shaidullaev",
+          "Kyoma Akimoto"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Luiz Gustavo",
+            "b": "Mikuru Asakura"
+          },
+          {
+            "a": "Shinya Aoki",
+            "b": "Taisei Sakuraba"
+          },
+          {
+            "a": "Danny Sabatello",
+            "b": "Yrysbek Tilenov"
+          },
+          {
+            "a": "Chihiro Suzuki",
+            "b": "Ren Sugiyama"
+          },
+          {
+            "a": "Saori Oshima",
+            "b": "Natalia Kuziutina"
+          },
+          {
+            "a": "Seika Izawa",
+            "b": "Unknown Fighter"
+          },
+          {
+            "a": "Kleber Koike Erbst",
+            "b": "Hyuma Yasui"
+          },
+          {
+            "a": "Jose Torres",
+            "b": "Enzo Massami Iamazato"
+          },
+          {
+            "a": "Tsuyoshi Kamiyama",
+            "b": "King Edokpolo"
+          },
+          {
+            "a": "Hiroya Kondo",
+            "b": "Joe Hiramoto"
+          },
+          {
+            "a": "Kyohei Takagi",
+            "b": "Tatsuki Shinotsuka"
+          },
+          {
+            "a": "Yutaro Muramoto",
+            "b": "Erson Yamamoto"
+          },
+          {
+            "a": "Daichi Tomizawa",
+            "b": "Ryo Kawabata"
+          },
+          {
+            "a": "Alan Yamaniha",
+            "b": "Arihito Yamamoto"
+          },
+          {
+            "a": "Souru Hamaguchi",
+            "b": "Daisuke Kobayashi"
+          },
+          {
+            "a": "Masashi Inada",
+            "b": "Kousuke Kindaichi"
+          },
+          {
+            "a": "Christian Akira Matsuo",
+            "b": "Sora Kaneko"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Rajabali Shaidullaev|Kyoma Akimoto|2026-12-31"
+    },
+    {
       "org": "Boxing",
       "eventName": "Ryan Garner vs James Dickens",
       "eventTag": "Boxing · Bournemouth",
@@ -4363,8 +4403,8 @@
     },
     {
       "org": "UFC",
-      "eventName": "UFC Fight Night: Brady vs. Bonfim",
-      "eventTag": "UFC Fight Night · Meta APEX, Las Vegas · 2-fight card · main card Sun 24 Jan, 01:00 UK",
+      "eventName": "UFC Fight Night: Bonfim vs. Brady",
+      "eventTag": "UFC Fight Night · Meta APEX, Las Vegas · 11-fight card · main card Sun 24 Jan, 01:00 UK",
       "homeTeam": "Sean Brady",
       "awayTeam": "Gabriel Bonfim",
       "cardTitle": null,
@@ -4374,8 +4414,44 @@
       "orgLogo": "/logos/orgs/ufc.png",
       "undercard": [
         {
-          "title": "TBA v Opponent TBA",
-          "weightClass": null
+          "title": "Melissa Mullins v Smilla Sundell",
+          "weightClass": "W Bantamweight"
+        },
+        {
+          "title": "Ty Miller v Christopher Alvidrez",
+          "weightClass": "Welterweight"
+        },
+        {
+          "title": "Anna Melisano v Marina Spasić",
+          "weightClass": "W Strawweight"
+        },
+        {
+          "title": "Jamall Emmers v Ramiro Jimenez",
+          "weightClass": "Featherweight"
+        },
+        {
+          "title": "Roman Puga v Ramon Taveras",
+          "weightClass": "Featherweight"
+        },
+        {
+          "title": "Nick Klein v Trent Miller",
+          "weightClass": "Middleweight"
+        },
+        {
+          "title": "Yadier del Valle v Ezra Elliott",
+          "weightClass": "Featherweight"
+        },
+        {
+          "title": "Eric McConico v Azamat Bekoev",
+          "weightClass": "Middleweight"
+        },
+        {
+          "title": "Neil Magny v Daniil Donchenko",
+          "weightClass": "Welterweight"
+        },
+        {
+          "title": "Pat Sabatini v Vinicius Oliveira",
+          "weightClass": "Featherweight"
         }
       ],
       "poster": null,
@@ -4409,7 +4485,7 @@
       "source": {
         "org": "UFC",
         "espnId": "600062900",
-        "name": "UFC Fight Night: Brady vs. Bonfim",
+        "name": "UFC Fight Night: Bonfim vs. Brady",
         "dateUTC": "2027-01-23T22:00Z",
         "mainCardUTC": "2027-01-24T01:00Z",
         "venue": "Meta APEX",
@@ -4425,9 +4501,54 @@
         ],
         "bouts": [
           {
-            "a": "TBA",
-            "b": "Opponent TBA",
-            "weightClass": null
+            "a": "Melissa Mullins",
+            "b": "Smilla Sundell",
+            "weightClass": "W Bantamweight"
+          },
+          {
+            "a": "Ty Miller",
+            "b": "Christopher Alvidrez",
+            "weightClass": "Welterweight"
+          },
+          {
+            "a": "Anna Melisano",
+            "b": "Marina Spasić",
+            "weightClass": "W Strawweight"
+          },
+          {
+            "a": "Jamall Emmers",
+            "b": "Ramiro Jimenez",
+            "weightClass": "Featherweight"
+          },
+          {
+            "a": "Roman Puga",
+            "b": "Ramon Taveras",
+            "weightClass": "Featherweight"
+          },
+          {
+            "a": "Nick Klein",
+            "b": "Trent Miller",
+            "weightClass": "Middleweight"
+          },
+          {
+            "a": "Yadier del Valle",
+            "b": "Ezra Elliott",
+            "weightClass": "Featherweight"
+          },
+          {
+            "a": "Eric McConico",
+            "b": "Azamat Bekoev",
+            "weightClass": "Middleweight"
+          },
+          {
+            "a": "Neil Magny",
+            "b": "Daniil Donchenko",
+            "weightClass": "Welterweight"
+          },
+          {
+            "a": "Pat Sabatini",
+            "b": "Vinicius Oliveira",
+            "weightClass": "Featherweight"
           },
           {
             "a": "Sean Brady",
@@ -4436,7 +4557,7 @@
           }
         ],
         "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
-        "boutCount": 2,
+        "boutCount": 11,
         "broadcasts": [
           "Paramount+"
         ]
@@ -5012,9 +5133,224 @@
         ]
       },
       "watchKey": "fights:UFC|TBA|Opponent TBA|2027-02-20"
+    },
+    {
+      "org": "Boxing",
+      "eventName": "Jaron Ennis vs Josh Kelly",
+      "eventTag": "Boxing · Atlanta",
+      "homeTeam": "Jaron Ennis",
+      "awayTeam": "Josh Kelly",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "Boxing",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2027-02-27T20:00:00.000Z",
+      "kickoffLocal": null,
+      "kickoffUK": "Sat 27 Feb, 20:00",
+      "localDate": "2027-02-27",
+      "channels": [],
+      "broadcastGroups": [
+        {
+          "label": "UK",
+          "channels": [
+            {
+              "name": "TNT Sports",
+              "url": "https://www.tntsports.co.uk/boxing/",
+              "logo": "/logos/channels/tntsports.co.uk.png"
+            },
+            {
+              "name": "DAZN",
+              "url": "https://www.dazn.com/en-GB/",
+              "logo": "/logos/channels/dazn.com.png"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "org": "Boxing",
+        "slug": "gbn-jaron-ennis-vs-josh-kelly-2027-02-27",
+        "name": "Jaron Ennis vs Josh Kelly",
+        "dateUTC": "2027-02-27T20:00:00.000Z",
+        "dateOnly": "2027-02-27",
+        "venue": null,
+        "city": "Atlanta",
+        "mainEventFighters": [
+          "Jaron Ennis",
+          "Josh Kelly"
+        ],
+        "bouts": [],
+        "broadcasts": [
+          "TNT Sports",
+          "DAZN"
+        ],
+        "broadcastMarkets": [
+          {
+            "market": "UK",
+            "name": "TNT Sports",
+            "url": "https://www.tntsports.co.uk/boxing/",
+            "sourceUrl": "https://globalboxingnews.co.uk/events/jaron-ennis-vs-josh-kelly-2027-02-27"
+          },
+          {
+            "market": "UK",
+            "name": "DAZN",
+            "url": "https://www.dazn.com/en-GB/",
+            "sourceUrl": "https://globalboxingnews.co.uk/events/jaron-ennis-vs-josh-kelly-2027-02-27"
+          }
+        ],
+        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/jaron-ennis-vs-josh-kelly-2027-02-27"
+      },
+      "watchKey": "fights:Boxing|Jaron Ennis|Josh Kelly|2027-02-27"
     }
   ],
   "recent": [
+    {
+      "org": "MMA",
+      "eventName": "Cage Warriors: Amateur Academy 2",
+      "eventTag": "Cage Warriors · BEC Arena, Manchester, Greater Manchester, England",
+      "homeTeam": null,
+      "awayTeam": null,
+      "cardTitle": "Cage Warriors: Amateur Academy 2",
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2026-11-29T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-11-29",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Cage-Warriors-Amateur-Academy-2-115247",
+        "name": "Cage Warriors: Amateur Academy 2",
+        "dateUTC": null,
+        "dateOnly": "2026-11-29",
+        "venue": "BEC Arena",
+        "city": "Manchester, Greater Manchester, England",
+        "href": "/events/Cage-Warriors-Amateur-Academy-2-115247",
+        "mainEventFighters": [],
+        "broadcasts": [],
+        "bouts": []
+      },
+      "watchKey": "fights:MMA|null|null|2026-11-29"
+    },
+    {
+      "org": "MMA",
+      "eventName": "Professional Shooto 2026 Vol. 7",
+      "eventTag": "Professional Shooto 2026 Vol. 7 · Korakuen Hall, Bunkyo, Tokyo, Japan",
+      "homeTeam": "Makoa Cooper",
+      "awayTeam": "Marcel de Souza",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Yoshinao Touma v Koki Naito",
+          "weightClass": null
+        },
+        {
+          "title": "Taiga Iwasaki v Sorato Takahashi",
+          "weightClass": null
+        },
+        {
+          "title": "Eito Shoji v Wycolt Henry",
+          "weightClass": null
+        },
+        {
+          "title": "Reo Hitomi v Yuuki Takeda",
+          "weightClass": null
+        },
+        {
+          "title": "Naoteru Urushida v Yutoku Umeki",
+          "weightClass": null
+        },
+        {
+          "title": "Kaisei Matsumura v Yuji Sawae",
+          "weightClass": null
+        },
+        {
+          "title": "Rui Otake v Yamato Urushida",
+          "weightClass": null
+        },
+        {
+          "title": "Kaito Fukaya v Ryoma Yamada",
+          "weightClass": null
+        },
+        {
+          "title": "Ryo Nakagawa v Ryuto Ogawa",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-11-29T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-11-29",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Shooto-Professional-Shooto-2026-Vol-7-113932",
+        "name": "Professional Shooto 2026 Vol. 7",
+        "dateUTC": null,
+        "dateOnly": "2026-11-29",
+        "venue": "Korakuen Hall",
+        "city": "Bunkyo, Tokyo, Japan",
+        "href": "/events/Shooto-Professional-Shooto-2026-Vol-7-113932",
+        "mainEventFighters": [
+          "Makoa Cooper",
+          "Marcel de Souza"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Yoshinao Touma",
+            "b": "Koki Naito"
+          },
+          {
+            "a": "Taiga Iwasaki",
+            "b": "Sorato Takahashi"
+          },
+          {
+            "a": "Eito Shoji",
+            "b": "Wycolt Henry"
+          },
+          {
+            "a": "Reo Hitomi",
+            "b": "Yuuki Takeda"
+          },
+          {
+            "a": "Naoteru Urushida",
+            "b": "Yutoku Umeki"
+          },
+          {
+            "a": "Kaisei Matsumura",
+            "b": "Yuji Sawae"
+          },
+          {
+            "a": "Rui Otake",
+            "b": "Yamato Urushida"
+          },
+          {
+            "a": "Kaito Fukaya",
+            "b": "Ryoma Yamada"
+          },
+          {
+            "a": "Ryo Nakagawa",
+            "b": "Ryuto Ogawa"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Makoa Cooper|Marcel de Souza|2026-11-29"
+    },
     {
       "org": "Boxing",
       "eventName": "Agit Kabayel-Nelson Hysa ",
@@ -6773,28 +7109,16 @@
   ],
   "replaySchedule": [
     {
-      "airTimeUTC": "2026-12-01T05:00:00.000Z",
-      "endsAtUTC": "2026-12-01T06:00:00.000Z",
-      "timeUK": "Tue 01 Dec, 05:00",
+      "airTimeUTC": "2026-12-07T03:00:00.000Z",
+      "endsAtUTC": "2026-12-07T07:00:00.000Z",
+      "timeUK": "Mon 07 Dec, 03:00",
       "channel": {
-        "name": "Fight Network",
-        "logo": "/logos/channels/fightnetwork.com.jpg"
+        "name": "TNT Sports 2",
+        "logo": "/logos/channels/tntsports.co.uk.png"
       },
-      "market": "Canada",
-      "label": "Richardson v Oxendine Prelims",
-      "sublabel": "BKFC Fight Night Myrtle Beach: Richardso"
-    },
-    {
-      "airTimeUTC": "2026-12-01T06:00:00.000Z",
-      "endsAtUTC": "2026-12-01T09:00:00.000Z",
-      "timeUK": "Tue 01 Dec, 06:00",
-      "channel": {
-        "name": "Fight Network",
-        "logo": "/logos/channels/fightnetwork.com.jpg"
-      },
-      "market": "Canada",
-      "label": "Richardson v Oxendine",
-      "sublabel": "BKFC Fight Night Myrtle Beach: Richardso"
+      "market": "UK",
+      "label": "Michael Bisping v Dan Henderson at UFC 204 in 2016",
+      "sublabel": "UFC Reloaded"
     }
   ]
 }

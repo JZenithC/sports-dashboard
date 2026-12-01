@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-01T00:25:03.032Z",
+    "totalEvents": 16,
+    "added": [
+      "Bahía vs Atlético Mineiro (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+      "Santos vs Botafogo (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+      "Vasco da Gama vs Vitória (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+      "Palmeiras vs Coritiba (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+      "Red Bull Bragantino vs Fluminense (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+      "Athletico Paranaense vs São Paulo (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+      "Toluca vs Cruz Azul (Liga MX) — Wed 02 Dec, 20:00",
+      "Monterrey vs Chivas Guadalajara (Liga MX) — Thu 03 Dec, 21:00",
+      "Cruz Azul vs Toluca (Liga MX) — Sat 05 Dec, 21:00",
+      "River Plate vs Independiente (Liga Profesional de Fútbol) — Sun 06 Dec, 18:00",
+      "Rosario Central vs Boca Juniors (Liga Profesional de Fútbol) — Sun 06 Dec, 18:00",
+      "Chivas Guadalajara vs Monterrey (Liga MX) — Sun 06 Dec, 20:07"
+    ],
+    "removed": [
+      "Rosario Central vs Barracas Central (Liga Profesional de Fútbol) — Sun 29 Nov, 17:00",
+      "Corinthians vs Grêmio (Campeonato Brasileiro Série A) — Sun 29 Nov, 18:30",
+      "Internacional vs Red Bull Bragantino (Campeonato Brasileiro Série A) — Sun 29 Nov, 18:30",
+      "Mirassol vs Athletico Paranaense (Campeonato Brasileiro Série A) — Sun 29 Nov, 18:30",
+      "Atlético Mineiro vs Vasco da Gama (Campeonato Brasileiro Série A) — Sun 29 Nov, 19:30",
+      "Boca Juniors vs Gimnasia y Esgrima La Plata (Liga Profesional de Fútbol) — Sun 29 Nov, 20:30",
+      "Chivas Guadalajara vs Pachuca (Liga MX) — Sun 29 Nov, 19:07",
+      "Cruz Azul vs Club León (Liga MX) — Sun 29 Nov, 21:00"
+    ],
+    "channelsChanged": [
+      "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 16:00: [DGO, DSports (610/1610), Disney+ Premium, ESPN 2]"
+    ]
+  },
+  {
     "timestamp": "2026-11-29T19:36:13.740Z",
     "totalEvents": 12,
     "added": [
@@ -71,14 +102,5 @@
       "Coritiba vs Flamengo (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00: [Fanatiz (Míralo en vivo), Globo Internacional]",
       "Corinthians vs Grêmio (Campeonato Brasileiro Série A) — Sun 29 Nov, 18:30: [Azteca Deportes App, Azteca Deportes Network, Fanatiz (Míralo en vivo)]"
     ]
-  },
-  {
-    "timestamp": "2026-11-25T20:42:30.631Z",
-    "totalEvents": 16,
-    "added": [
-      "Boca Juniors vs Platense (Copa Argentina) — Tue 01 Dec, 21:00"
-    ],
-    "removed": [],
-    "channelsChanged": []
   }
 ]
