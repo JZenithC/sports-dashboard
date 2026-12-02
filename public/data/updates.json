@@ -1,7 +1,30 @@
 {
-  "generatedAt": "2026-12-01T00:26:47.502Z",
+  "generatedAt": "2026-12-02T09:30:17.919Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-02T09:28:48.562Z",
+        "totalEvents": 17,
+        "added": [
+          "Grêmio vs Mirassol (Campeonato Brasileiro Série A) — Wed 02 Dec, 18:30",
+          "Cruzeiro vs Internacional (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30"
+        ],
+        "removed": [
+          "Boca Juniors vs Platense (Copa Argentina) — Tue 01 Dec, 21:00"
+        ],
+        "channelsChanged": [
+          "Bahía vs Atlético Mineiro (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30: [Fanatiz (Míralo en vivo), Flow Sports 2]",
+          "Santos vs Botafogo (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30: [Fanatiz (Míralo en vivo), Fanatiz YouTube, Globo Internacional]",
+          "Palmeiras vs Coritiba (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30: [Azteca Deportes App, Azteca Deportes Network, Disney+ Premium, Fanatiz (Míralo en vivo)]",
+          "Toluca vs Cruz Azul (Liga MX) — Wed 02 Dec, 20:00: [Azteca 7, Azteca Deportes App, Azteca Deportes Network, Canal 5, Disney+ Premium, FOX One, FOX+, TUDN, ViX Premium, aztecadeportes.com]",
+          "Monterrey vs Chivas Guadalajara (Liga MX) — Thu 03 Dec, 21:00: [Azteca Deportes App, Azteca Deportes Network, Canal 5, Disney+ Premium, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
+          "Cruz Azul vs Toluca (Liga MX) — Sat 05 Dec, 21:00: [Azteca Deportes App, Azteca Deportes Network, Canal 5, Disney+ Premium, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
+          "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 16:00: [Amazon Prime Video (Ver en vivo), DGO, DSports (610/1610), Disney+ Premium, ESPN 2, Paramount+]",
+          "River Plate vs Independiente (Liga Profesional de Fútbol) — Sun 06 Dec, 19:00: [Disney+ Premium, ESPN Premium, Fanatiz (Míralo en vivo), TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]",
+          "Rosario Central vs Boca Juniors (Liga Profesional de Fútbol) — Sun 06 Dec, 22:00: [Disney+ Premium, ESPN Premium, Fanatiz (Míralo en vivo), TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]"
+        ],
+        "total": 17
+      },
       {
         "timestamp": "2026-12-01T00:25:03.032Z",
         "totalEvents": 16,
@@ -373,20 +396,16 @@
         "removed": [],
         "channelsChanged": [],
         "total": 5
-      },
-      {
-        "timestamp": "2026-11-11T18:56:18.161Z",
-        "totalEvents": 4,
-        "added": [
-          "Mirassol vs Atlético Mineiro (Campeonato Brasileiro Série A) — Sat 14 Nov, 18:30",
-          "Chapecoense vs Vasco da Gama (Campeonato Brasileiro Série A) — Sat 14 Nov, 20:30"
-        ],
-        "removed": [],
-        "channelsChanged": [],
-        "total": 4
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-02T09:29:21.100Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-01T00:25:35.937Z",
         "total": 0,
@@ -519,16 +538,24 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-11T18:56:48.722Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-02T09:30:17.919Z",
+        "total": 54,
+        "added": [
+          "ACA 210: Abdykarov vs. Karginov (2026-12-05)",
+          "Braveheart 4 (2026-12-05)",
+          "ACA 211: Tumenov vs. Vartanyan (2026-12-25)",
+          "CFFC: BJJ 18 (2026-12-29)"
+        ],
+        "removed": [
+          "ACA 210: Myrzabekov vs. Tumenov (2026-12-05)",
+          "ACA 211: Shlemenko vs. Emeev (2026-12-25)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-01T00:26:47.502Z",
         "total": 52,
@@ -790,15 +817,6 @@
         "removed": [
           "Oktagon: Cage Game 2 (2026-11-11)"
         ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-11T18:57:41.983Z",
-        "total": 53,
-        "added": [
-          "ARES 46: Jorand vs. Jendrasik (2026-12-11)"
-        ],
-        "removed": [],
         "channelsChanged": []
       }
     ]
