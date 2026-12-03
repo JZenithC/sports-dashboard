@@ -1,53 +1,6 @@
 {
-  "generatedAt": "2026-12-02T09:30:17.918Z",
+  "generatedAt": "2026-12-03T13:55:17.002Z",
   "upcoming": [
-    {
-      "org": "MMA",
-      "eventName": "ONE Samurai 6",
-      "eventTag": "ONE Samurai 6 · Yokohama Buntai, Yokohama, Kanagawa, Japan",
-      "homeTeam": "Koha Minowa",
-      "awayTeam": "Fabio Henrique Dourado",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Taiga Orii v Ryo Hirayama",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-02T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-02",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-One-Championship-ONE-Samurai-6-114889",
-        "name": "ONE Samurai 6",
-        "dateUTC": null,
-        "dateOnly": "2026-12-02",
-        "venue": "Yokohama Buntai",
-        "city": "Yokohama, Kanagawa, Japan",
-        "href": "/events/One-Championship-ONE-Samurai-6-114889",
-        "mainEventFighters": [
-          "Koha Minowa",
-          "Fabio Henrique Dourado"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Taiga Orii",
-            "b": "Ryo Hirayama"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Koha Minowa|Fabio Henrique Dourado|2026-12-02"
-    },
     {
       "org": "Boxing",
       "eventName": "Adam Azim vs Gabriel Gollaz Valenzuela",
@@ -132,6 +85,11 @@
               "name": "Paramount+",
               "url": "https://www.paramountplus.com/",
               "logo": "/logos/channels/paramountplus.com.png"
+            },
+            {
+              "name": "Sky Sports Main Event",
+              "url": "https://www.skysports.com/",
+              "logo": "/logos/channels/skysports.com.png"
             }
           ]
         }
@@ -150,7 +108,8 @@
         ],
         "bouts": [],
         "broadcasts": [
-          "Paramount+"
+          "Paramount+",
+          "Sky Sports Main Event"
         ],
         "broadcastMarkets": [
           {
@@ -158,6 +117,10 @@
             "name": "Paramount+",
             "url": "https://www.paramountplus.com/",
             "sourceUrl": "https://globalboxingnews.co.uk/events/aaron-mckenna-vs-jevgenijs-aleksejevs-2026-12-04"
+          },
+          {
+            "market": "UK",
+            "name": "Sky Sports Main Event"
           }
         ],
         "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/aaron-mckenna-vs-jevgenijs-aleksejevs-2026-12-04"
@@ -440,6 +403,60 @@
         ]
       },
       "watchKey": "fights:MMA|Oliver Axelsson|Eduard Khubezhov|2026-12-04"
+    },
+    {
+      "org": "Boxing",
+      "eventName": "BKFC Fight Night Hershey: Pague vs Richman Prelims",
+      "eventTag": "Boxing",
+      "homeTeam": "BKFC Fight Night Hershey: Pague",
+      "awayTeam": "Richman Prelims",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "Boxing",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2026-12-05T01:00:00.000Z",
+      "kickoffLocal": null,
+      "kickoffUK": "Sat 05 Dec, 01:00",
+      "localDate": "2026-12-05",
+      "channels": [],
+      "broadcastGroups": [
+        {
+          "label": "Canada",
+          "channels": [
+            {
+              "name": "Fight Network",
+              "url": "https://www.fightnetwork.com/",
+              "logo": "/logos/channels/fightnetwork.com.jpg"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "org": "Boxing",
+        "slug": "epg-pague|prelims-2026-12-05",
+        "name": "BKFC Fight Night Hershey: Pague vs Richman Prelims",
+        "dateUTC": "2026-12-05T01:00:00.000Z",
+        "dateOnly": "2026-12-05",
+        "venue": null,
+        "city": null,
+        "mainEventFighters": [
+          "BKFC Fight Night Hershey: Pague",
+          "Richman Prelims"
+        ],
+        "broadcasts": [
+          "Fight Network"
+        ],
+        "broadcastMarkets": [
+          {
+            "market": "Canada",
+            "name": "Fight Network"
+          }
+        ]
+      },
+      "watchKey": "fights:Boxing|BKFC Fight Night Hershey: Pague|Richman Prelims|2026-12-05"
     },
     {
       "org": "UFC",
@@ -896,20 +913,16 @@
     },
     {
       "org": "MMA",
-      "eventName": "ACA 210: Abdykarov vs. Karginov",
+      "eventName": "ACA 210: Bishkek",
       "eventTag": "ACA 210 · Zhashtyk Arena, Bishkek, Kyrgyzstan",
-      "homeTeam": "Abdykarov",
-      "awayTeam": "Karginov",
+      "homeTeam": "Edil Esengulov",
+      "awayTeam": "Ruslan Shamilov",
       "cardTitle": null,
       "homeLogo": null,
       "awayLogo": null,
       "orgName": "MMA",
       "orgLogo": null,
       "undercard": [
-        {
-          "title": "Edil Esengulov v Ruslan Shamilov",
-          "weightClass": null
-        },
         {
           "title": "Vinicius Cruz v Khalid Satuev",
           "weightClass": null
@@ -939,15 +952,11 @@
           "weightClass": null
         },
         {
-          "title": "Shergazy Kenjebaev v Dzhaddal Alibekov",
-          "weightClass": null
-        },
-        {
           "title": "Chris Honeycutt v Vladislav Yankovsky",
           "weightClass": null
         },
         {
-          "title": "Fabio Aguiar v Vladimir Vasilyev",
+          "title": "Viktor Makarenko v Rustam Asuev",
           "weightClass": null
         },
         {
@@ -955,7 +964,7 @@
           "weightClass": null
         },
         {
-          "title": "Viktor Makarenko v Rustam Asuev",
+          "title": "Fabio Aguiar v Vladimir Vasilyev",
           "weightClass": null
         },
         {
@@ -972,23 +981,19 @@
       "broadcastGroups": null,
       "source": {
         "org": "MMA",
-        "slug": "sherdog-ACA-210-Abdykarov-vs-Karginov-114579",
-        "name": "ACA 210: Abdykarov vs. Karginov",
+        "slug": "sherdog-ACA-210-Bishkek-114579",
+        "name": "ACA 210: Bishkek",
         "dateUTC": null,
         "dateOnly": "2026-12-05",
         "venue": "Zhashtyk Arena",
         "city": "Bishkek, Kyrgyzstan",
-        "href": "/events/ACA-210-Abdykarov-vs-Karginov-114579",
+        "href": "/events/ACA-210-Bishkek-114579",
         "mainEventFighters": [
-          "Abdykarov",
-          "Karginov"
+          "Edil Esengulov",
+          "Ruslan Shamilov"
         ],
         "broadcasts": [],
         "bouts": [
-          {
-            "a": "Edil Esengulov",
-            "b": "Ruslan Shamilov"
-          },
           {
             "a": "Vinicius Cruz",
             "b": "Khalid Satuev"
@@ -1018,24 +1023,20 @@
             "b": "Maxim Grishin"
           },
           {
-            "a": "Shergazy Kenjebaev",
-            "b": "Dzhaddal Alibekov"
-          },
-          {
             "a": "Chris Honeycutt",
             "b": "Vladislav Yankovsky"
           },
           {
-            "a": "Fabio Aguiar",
-            "b": "Vladimir Vasilyev"
+            "a": "Viktor Makarenko",
+            "b": "Rustam Asuev"
           },
           {
             "a": "Kazakbai Tilenov",
             "b": "Turpal Gediev"
           },
           {
-            "a": "Viktor Makarenko",
-            "b": "Rustam Asuev"
+            "a": "Fabio Aguiar",
+            "b": "Vladimir Vasilyev"
           },
           {
             "a": "Serik Razgaliev",
@@ -1043,14 +1044,14 @@
           }
         ]
       },
-      "watchKey": "fights:MMA|Abdykarov|Karginov|2026-12-05"
+      "watchKey": "fights:MMA|Edil Esengulov|Ruslan Shamilov|2026-12-05"
     },
     {
       "org": "MMA",
       "eventName": "RCC: Intro 41",
       "eventTag": "RCC · RMK Martial Arts Academy, Yekaterinburg, Russia",
-      "homeTeam": "Abdulmalik Mugidinov",
-      "awayTeam": "Nicholas Hwende",
+      "homeTeam": "Khaibula Musalov",
+      "awayTeam": "Valery Myasnikov",
       "cardTitle": null,
       "homeLogo": null,
       "awayLogo": null,
@@ -1058,11 +1059,11 @@
       "orgLogo": null,
       "undercard": [
         {
-          "title": "Khaibula Musalov v Valery Myasnikov",
+          "title": "Lucas Nascimento Nogueira v Timur Nagibin",
           "weightClass": null
         },
         {
-          "title": "Lucas Nascimento Nogueira v Timur Nagibin",
+          "title": "Abdulmalik Mugidinov v Nicholas Hwende",
           "weightClass": null
         },
         {
@@ -1074,15 +1075,27 @@
           "weightClass": null
         },
         {
-          "title": "Ivan Arkhipov v Artur Arutyunyan",
-          "weightClass": null
-        },
-        {
           "title": "Khabib Bulachov v Roman Bogatov",
           "weightClass": null
         },
         {
+          "title": "Ivan Arkhipov v Artur Arutyunyan",
+          "weightClass": null
+        },
+        {
+          "title": "Rashid Khazbulatov v Nikita Salmin",
+          "weightClass": null
+        },
+        {
           "title": "Artem Sheshokin v Alexander Nilov",
+          "weightClass": null
+        },
+        {
+          "title": "Dmitriy Malygin v Asan Kalandarov",
+          "weightClass": null
+        },
+        {
+          "title": "Sergey Balandin v Hurshed Mirzoyev",
           "weightClass": null
         }
       ],
@@ -1103,18 +1116,18 @@
         "city": "Yekaterinburg, Russia",
         "href": "/events/RCC-Intro-41-115544",
         "mainEventFighters": [
-          "Abdulmalik Mugidinov",
-          "Nicholas Hwende"
+          "Khaibula Musalov",
+          "Valery Myasnikov"
         ],
         "broadcasts": [],
         "bouts": [
           {
-            "a": "Khaibula Musalov",
-            "b": "Valery Myasnikov"
-          },
-          {
             "a": "Lucas Nascimento Nogueira",
             "b": "Timur Nagibin"
+          },
+          {
+            "a": "Abdulmalik Mugidinov",
+            "b": "Nicholas Hwende"
           },
           {
             "a": "Romero Reis",
@@ -1125,20 +1138,32 @@
             "b": "Anatoliy Boyko"
           },
           {
-            "a": "Ivan Arkhipov",
-            "b": "Artur Arutyunyan"
-          },
-          {
             "a": "Khabib Bulachov",
             "b": "Roman Bogatov"
           },
           {
+            "a": "Ivan Arkhipov",
+            "b": "Artur Arutyunyan"
+          },
+          {
+            "a": "Rashid Khazbulatov",
+            "b": "Nikita Salmin"
+          },
+          {
             "a": "Artem Sheshokin",
             "b": "Alexander Nilov"
+          },
+          {
+            "a": "Dmitriy Malygin",
+            "b": "Asan Kalandarov"
+          },
+          {
+            "a": "Sergey Balandin",
+            "b": "Hurshed Mirzoyev"
           }
         ]
       },
-      "watchKey": "fights:MMA|Abdulmalik Mugidinov|Nicholas Hwende|2026-12-05"
+      "watchKey": "fights:MMA|Khaibula Musalov|Valery Myasnikov|2026-12-05"
     },
     {
       "org": "MMA",
@@ -1633,10 +1658,6 @@
           "weightClass": null
         },
         {
-          "title": "Jean Magny v Kevin Cadoni",
-          "weightClass": null
-        },
-        {
           "title": "Bogdan Ozdoev v Axel Djarallah",
           "weightClass": null
         },
@@ -1690,10 +1711,6 @@
           {
             "a": "Jade Jorand",
             "b": "Kinga Jendrasik"
-          },
-          {
-            "a": "Jean Magny",
-            "b": "Kevin Cadoni"
           },
           {
             "a": "Bogdan Ozdoev",
@@ -3828,10 +3845,10 @@
     },
     {
       "org": "MMA",
-      "eventName": "Oktagon 100",
+      "eventName": "Oktagon 100: Jotko vs. Muradov",
       "eventTag": "Oktagon 100 · O2 Arena, Prague, Czech Republic",
-      "homeTeam": "Krzysztof Jotko",
-      "awayTeam": "Makhmud Muradov",
+      "homeTeam": "Jotko",
+      "awayTeam": "Muradov",
       "cardTitle": null,
       "homeLogo": null,
       "awayLogo": null,
@@ -3849,6 +3866,14 @@
         {
           "title": "Marco Novak v Firas Daud",
           "weightClass": null
+        },
+        {
+          "title": "Marc Doussis v Pawel Biernat",
+          "weightClass": null
+        },
+        {
+          "title": "Robin Chaloupka v Jan Holzer",
+          "weightClass": null
         }
       ],
       "poster": null,
@@ -3860,16 +3885,16 @@
       "broadcastGroups": null,
       "source": {
         "org": "MMA",
-        "slug": "sherdog-Oktagon-MMA-Oktagon-100-114300",
-        "name": "Oktagon 100",
+        "slug": "sherdog-Oktagon-MMA-Oktagon-100-Jotko-vs-Muradov-114300",
+        "name": "Oktagon 100: Jotko vs. Muradov",
         "dateUTC": null,
         "dateOnly": "2026-12-29",
         "venue": "O2 Arena",
         "city": "Prague, Czech Republic",
-        "href": "/events/Oktagon-MMA-Oktagon-100-114300",
+        "href": "/events/Oktagon-MMA-Oktagon-100-Jotko-vs-Muradov-114300",
         "mainEventFighters": [
-          "Krzysztof Jotko",
-          "Makhmud Muradov"
+          "Jotko",
+          "Muradov"
         ],
         "broadcasts": [],
         "bouts": [
@@ -3884,10 +3909,18 @@
           {
             "a": "Marco Novak",
             "b": "Firas Daud"
+          },
+          {
+            "a": "Marc Doussis",
+            "b": "Pawel Biernat"
+          },
+          {
+            "a": "Robin Chaloupka",
+            "b": "Jan Holzer"
           }
         ]
       },
-      "watchKey": "fights:MMA|Krzysztof Jotko|Makhmud Muradov|2026-12-29"
+      "watchKey": "fights:MMA|Jotko|Muradov|2026-12-29"
     },
     {
       "org": "MMA",
@@ -5258,6 +5291,53 @@
     }
   ],
   "recent": [
+    {
+      "org": "MMA",
+      "eventName": "ONE Samurai 6",
+      "eventTag": "ONE Samurai 6 · Yokohama Buntai, Yokohama, Kanagawa, Japan",
+      "homeTeam": "Koha Minowa",
+      "awayTeam": "Fabio Henrique Dourado",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Taiga Orii v Ryo Hirayama",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-02T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-02",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-One-Championship-ONE-Samurai-6-114889",
+        "name": "ONE Samurai 6",
+        "dateUTC": null,
+        "dateOnly": "2026-12-02",
+        "venue": "Yokohama Buntai",
+        "city": "Yokohama, Kanagawa, Japan",
+        "href": "/events/One-Championship-ONE-Samurai-6-114889",
+        "mainEventFighters": [
+          "Koha Minowa",
+          "Fabio Henrique Dourado"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Taiga Orii",
+            "b": "Ryo Hirayama"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Koha Minowa|Fabio Henrique Dourado|2026-12-02"
+    },
     {
       "org": "MMA",
       "eventName": "Cage Warriors: Amateur Academy 2",
@@ -7036,166 +7116,9 @@
         ]
       },
       "watchKey": "fights:MMA|Bashir Alisultanov|Malik Abdurakhmanov|2026-11-19"
-    },
-    {
-      "org": "MMA",
-      "eventName": "ONE Samurai 5",
-      "eventTag": "ONE Samurai 5 · Ebara Wave Arena Ota, Ota, Tokyo, Japan",
-      "homeTeam": "Joshua Pacio",
-      "awayTeam": "Keito Yamakita",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Tatsumitsu Wada v Jarred Brooks",
-          "weightClass": null
-        },
-        {
-          "title": "Ryugo Takeuchi v Brandon Hashimoto",
-          "weightClass": null
-        },
-        {
-          "title": "Shosuke Kinoshita v Takuya Shibamura",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-11-18T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-11-18",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-One-Championship-ONE-Samurai-5-114378",
-        "name": "ONE Samurai 5",
-        "dateUTC": null,
-        "dateOnly": "2026-11-18",
-        "venue": "Ebara Wave Arena Ota",
-        "city": "Ota, Tokyo, Japan",
-        "href": "/events/One-Championship-ONE-Samurai-5-114378",
-        "mainEventFighters": [
-          "Joshua Pacio",
-          "Keito Yamakita"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Tatsumitsu Wada",
-            "b": "Jarred Brooks"
-          },
-          {
-            "a": "Ryugo Takeuchi",
-            "b": "Brandon Hashimoto"
-          },
-          {
-            "a": "Shosuke Kinoshita",
-            "b": "Takuya Shibamura"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Joshua Pacio|Keito Yamakita|2026-11-18"
-    },
-    {
-      "org": "Boxing",
-      "eventName": "Teremoana Teremoana vs Hemi Ahio",
-      "eventTag": "Boxing · Melbourne",
-      "homeTeam": "Teremoana Teremoana",
-      "awayTeam": "Hemi Ahio",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2026-11-18T20:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Wed 18 Nov, 20:00",
-      "localDate": "2026-11-18",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "DAZN",
-              "url": "https://www.dazn.com/en-GB/",
-              "logo": "/logos/channels/dazn.com.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "gbn-teremoana-teremoana-vs-hemi-ahio-2026-11-18",
-        "name": "Teremoana Teremoana vs Hemi Ahio",
-        "dateUTC": "2026-11-18T20:00:00.000Z",
-        "dateOnly": "2026-11-18",
-        "venue": null,
-        "city": "Melbourne",
-        "mainEventFighters": [
-          "Teremoana Teremoana",
-          "Hemi Ahio"
-        ],
-        "bouts": [],
-        "broadcasts": [
-          "DAZN"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "UK",
-            "name": "DAZN",
-            "url": "https://www.dazn.com/en-GB/",
-            "sourceUrl": "https://globalboxingnews.co.uk/events/teremoana-teremoana-vs-hemi-ahio-2026-11-18"
-          }
-        ],
-        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/teremoana-teremoana-vs-hemi-ahio-2026-11-18"
-      },
-      "watchKey": "fights:Boxing|Teremoana Teremoana|Hemi Ahio|2026-11-18"
     }
   ],
   "replaySchedule": [
-    {
-      "airTimeUTC": "2026-12-03T06:00:00.000Z",
-      "endsAtUTC": "2026-12-03T09:00:00.000Z",
-      "timeUK": "Thu 03 Dec, 06:00",
-      "channel": {
-        "name": "CBS Sports Network",
-        "logo": "/logos/channels/cbssports.com.png"
-      },
-      "market": "United States",
-      "label": "UFC 323: Dvalishvili v Yan 2",
-      "sublabel": "UFC Reloaded"
-    },
-    {
-      "airTimeUTC": "2026-12-03T09:00:00.000Z",
-      "endsAtUTC": "2026-12-03T10:00:00.000Z",
-      "timeUK": "Thu 03 Dec, 09:00",
-      "channel": {
-        "name": "CBS Sports Network",
-        "logo": "/logos/channels/cbssports.com.png"
-      },
-      "market": "United States",
-      "label": "Volkanovski v Holloway 3",
-      "sublabel": "UFC Main Events"
-    },
-    {
-      "airTimeUTC": "2026-12-03T10:00:00.000Z",
-      "endsAtUTC": "2026-12-03T11:00:00.000Z",
-      "timeUK": "Thu 03 Dec, 10:00",
-      "channel": {
-        "name": "CBS Sports Network",
-        "logo": "/logos/channels/cbssports.com.png"
-      },
-      "market": "United States",
-      "label": "Namajunas v Zhang 2",
-      "sublabel": "UFC Main Events"
-    },
     {
       "airTimeUTC": "2026-12-04T02:00:00.000Z",
       "endsAtUTC": "2026-12-04T03:00:00.000Z",

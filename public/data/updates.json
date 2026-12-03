@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-02T09:30:17.919Z",
+  "generatedAt": "2026-12-03T13:55:17.003Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-03T13:54:04.289Z",
+        "totalEvents": 6,
+        "added": [],
+        "removed": [
+          "Grêmio vs Mirassol (Campeonato Brasileiro Série A) — Wed 02 Dec, 18:30",
+          "Boca Juniors vs Platense (Copa Argentina) — Wed 02 Dec, 20:00",
+          "Flamengo vs Chapecoense (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+          "Bahía vs Atlético Mineiro (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+          "Santos vs Botafogo (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+          "Vasco da Gama vs Vitória (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+          "Palmeiras vs Coritiba (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+          "Red Bull Bragantino vs Fluminense (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+          "Athletico Paranaense vs São Paulo (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+          "Cruzeiro vs Internacional (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+          "Toluca vs Cruz Azul (Liga MX) — Wed 02 Dec, 20:00"
+        ],
+        "channelsChanged": [],
+        "total": 6
+      },
       {
         "timestamp": "2026-12-02T09:28:48.562Z",
         "totalEvents": 17,
@@ -386,19 +406,16 @@
         "removed": [],
         "channelsChanged": [],
         "total": 5
-      },
-      {
-        "timestamp": "2026-11-12T19:11:54.933Z",
-        "totalEvents": 5,
-        "added": [
-          "Flamengo vs Athletico Paranaense (Campeonato Brasileiro Série A) — Wed 18 Nov, 20:30"
-        ],
-        "removed": [],
-        "channelsChanged": [],
-        "total": 5
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-03T13:54:33.304Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-02T09:29:21.100Z",
         "total": 0,
@@ -531,16 +548,28 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-12T19:12:25.979Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-03T13:55:17.002Z",
+        "total": 54,
+        "added": [
+          "BKFC Fight Night Hershey: Pague vs Richman Prelims (2026-12-05)",
+          "ACA 210: Bishkek (2026-12-05)",
+          "RCC: Intro 41 (2026-12-05)",
+          "Oktagon 100: Jotko vs. Muradov (2026-12-29)"
+        ],
+        "removed": [
+          "ONE Samurai 6 (2026-12-02)",
+          "ACA 210: Abdykarov vs. Karginov (2026-12-05)",
+          "RCC: Intro 41 (2026-12-05)",
+          "Oktagon 100 (2026-12-29)"
+        ],
+        "channelsChanged": [
+          "Aaron McKenna vs Jevgenijs Aleksejevs (2026-12-04): [Paramount+, Sky Sports Main Event]"
+        ]
+      },
       {
         "timestamp": "2026-12-02T09:30:17.919Z",
         "total": 54,
@@ -804,18 +833,6 @@
         "removed": [
           "Steven Butler vs Erik Bazinyan (2026-11-12)",
           "KSW 123: Bartosinski vs. Lopaczyk (2026-11-21)"
-        ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-12T19:14:08.498Z",
-        "total": 54,
-        "added": [
-          "Jarrell Miller vs Tony Yoka (2026-12-20)",
-          "Arnold Barboza Jr. vs Oscar Duarte (2027-01-23)"
-        ],
-        "removed": [
-          "Oktagon: Cage Game 2 (2026-11-11)"
         ],
         "channelsChanged": []
       }

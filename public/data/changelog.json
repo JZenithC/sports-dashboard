@@ -1,5 +1,24 @@
 [
   {
+    "timestamp": "2026-12-03T13:54:04.289Z",
+    "totalEvents": 6,
+    "added": [],
+    "removed": [
+      "Grêmio vs Mirassol (Campeonato Brasileiro Série A) — Wed 02 Dec, 18:30",
+      "Boca Juniors vs Platense (Copa Argentina) — Wed 02 Dec, 20:00",
+      "Flamengo vs Chapecoense (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+      "Bahía vs Atlético Mineiro (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+      "Santos vs Botafogo (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+      "Vasco da Gama vs Vitória (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+      "Palmeiras vs Coritiba (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+      "Red Bull Bragantino vs Fluminense (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+      "Athletico Paranaense vs São Paulo (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+      "Cruzeiro vs Internacional (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
+      "Toluca vs Cruz Azul (Liga MX) — Wed 02 Dec, 20:00"
+    ],
+    "channelsChanged": []
+  },
+  {
     "timestamp": "2026-12-02T09:28:48.562Z",
     "totalEvents": 17,
     "added": [
@@ -81,24 +100,6 @@
       "Atlas vs Toluca (Liga MX) — Sat 28 Nov, 19:00: [Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
       "Coritiba vs Flamengo (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00: [Fanatiz (Míralo en vivo), Flow Sports, Globo Internacional]",
       "Corinthians vs Grêmio (Campeonato Brasileiro Série A) — Sun 29 Nov, 18:30: [Azteca Deportes App, Azteca Deportes Network, Fanatiz (Míralo en vivo), Fanatiz YouTube]"
-    ]
-  },
-  {
-    "timestamp": "2026-11-27T20:21:25.609Z",
-    "totalEvents": 20,
-    "added": [
-      "Vélez Sarsfield vs Independiente (Liga Profesional de Fútbol) — Sat 28 Nov, 20:00",
-      "Instituto (Córdoba) vs River Plate (Liga Profesional de Fútbol) — Sat 28 Nov, 22:00",
-      "Rosario Central vs Barracas Central (Liga Profesional de Fútbol) — Sun 29 Nov, 17:00",
-      "Boca Juniors vs Gimnasia y Esgrima La Plata (Liga Profesional de Fútbol) — Sun 29 Nov, 20:30"
-    ],
-    "removed": [
-      "São Paulo vs Remo (Campeonato Brasileiro Série A) — Thu 26 Nov, 20:00",
-      "Pachuca vs Chivas Guadalajara (Liga MX) — Thu 26 Nov, 19:00",
-      "Club León vs Cruz Azul (Liga MX) — Thu 26 Nov, 21:10"
-    ],
-    "channelsChanged": [
-      "Atlas vs Toluca (Liga MX) — Sat 28 Nov, 19:00: [Azteca 7, Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]"
     ]
   }
 ]

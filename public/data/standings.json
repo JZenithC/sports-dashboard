@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:28:50.560Z",
+  "generatedAt": "2026-12-03T13:54:05.726Z",
   "tables": [
     {
       "competition": "Campeonato Brasileiro Série A",
@@ -2553,9 +2553,9 @@
                 "boca juniors",
                 "platense"
               ],
-              "score": null,
-              "date": "2026-12-02",
-              "winner": null
+              "score": "3-0",
+              "date": null,
+              "winner": "Boca Juniors"
             }
           ]
         }
