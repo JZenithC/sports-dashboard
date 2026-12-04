@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-04T19:56:56.384Z",
+    "totalEvents": 5,
+    "added": [],
+    "removed": [
+      "Monterrey vs Chivas Guadalajara (Liga MX) — Thu 03 Dec, 21:00"
+    ],
+    "channelsChanged": [
+      "Cruz Azul vs Toluca (Liga MX) — Sat 05 Dec, 21:00: [Azteca 7, Azteca Deportes App, Azteca Deportes Network, Canal 5, Disney+ Premium, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
+      "River Plate vs Independiente (Liga Profesional de Fútbol) — Sun 06 Dec, 19:00: [Disney+ Premium, ESPN 3, ESPN Premium, Fanatiz (Míralo en vivo), TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]",
+      "Rosario Central vs Boca Juniors (Liga Profesional de Fútbol) — Sun 06 Dec, 22:00: [Disney+ Premium, ESPN 3, ESPN Premium, Fanatiz (Míralo en vivo), TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]",
+      "Chivas Guadalajara vs Monterrey (Liga MX) — Sun 06 Dec, 20:07: [Amazon Prime Video (Míralo en vivo), FOX, FOX One]"
+    ]
+  },
+  {
     "timestamp": "2026-12-03T13:54:04.289Z",
     "totalEvents": 6,
     "added": [],
@@ -88,18 +102,5 @@
       "Vitória vs Santos (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00"
     ],
     "channelsChanged": []
-  },
-  {
-    "timestamp": "2026-11-28T19:10:54.308Z",
-    "totalEvents": 19,
-    "added": [],
-    "removed": [
-      "Fluminense vs Cruzeiro (Campeonato Brasileiro Série A) — Fri 27 Nov, 20:00"
-    ],
-    "channelsChanged": [
-      "Atlas vs Toluca (Liga MX) — Sat 28 Nov, 19:00: [Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
-      "Coritiba vs Flamengo (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00: [Fanatiz (Míralo en vivo), Flow Sports, Globo Internacional]",
-      "Corinthians vs Grêmio (Campeonato Brasileiro Série A) — Sun 29 Nov, 18:30: [Azteca Deportes App, Azteca Deportes Network, Fanatiz (Míralo en vivo), Fanatiz YouTube]"
-    ]
   }
 ]

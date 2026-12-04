@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:55:17.002Z",
+  "generatedAt": "2026-12-04T19:58:35.553Z",
   "upcoming": [
     {
       "org": "Boxing",
@@ -156,11 +156,11 @@
           "weightClass": null
         },
         {
-          "title": "Cristian Ferreira de Azevedo v Vinicius Ramires",
+          "title": "Joseph Vieira v Ricardo Amador Da Conceicao",
           "weightClass": null
         },
         {
-          "title": "Joseph Vieira v Ricardo Amador Da Conceicao",
+          "title": "Lucas Oliveira de Carvalho v Nathan Alves",
           "weightClass": null
         },
         {
@@ -177,10 +177,6 @@
         },
         {
           "title": "Jomy Salvador Nganga v Samuel Batista",
-          "weightClass": null
-        },
-        {
-          "title": "Lucas Oliveira de Carvalho v Nathan Alves",
           "weightClass": null
         }
       ],
@@ -223,12 +219,12 @@
             "b": "Micael Isaias Braga"
           },
           {
-            "a": "Cristian Ferreira de Azevedo",
-            "b": "Vinicius Ramires"
-          },
-          {
             "a": "Joseph Vieira",
             "b": "Ricardo Amador Da Conceicao"
+          },
+          {
+            "a": "Lucas Oliveira de Carvalho",
+            "b": "Nathan Alves"
           },
           {
             "a": "Jonathan Caetano",
@@ -245,14 +241,137 @@
           {
             "a": "Jomy Salvador Nganga",
             "b": "Samuel Batista"
-          },
-          {
-            "a": "Lucas Oliveira de Carvalho",
-            "b": "Nathan Alves"
           }
         ]
       },
       "watchKey": "fights:MMA|Guersone|Castro|2026-12-04"
+    },
+    {
+      "org": "MMA",
+      "eventName": "ACA 210: Bishkek",
+      "eventTag": "ACA 210 · Zhashtyk Arena, Bishkek, Kyrgyzstan",
+      "homeTeam": "Edil Esengulov",
+      "awayTeam": "Ruslan Shamilov",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Khalid Satuev v Vinicius Cruz",
+          "weightClass": null
+        },
+        {
+          "title": "Asylzhan Bakhytzhanuly v Aleksei Butorin",
+          "weightClass": null
+        },
+        {
+          "title": "Altynbek Mamashov v Ibragim Magomedov",
+          "weightClass": null
+        },
+        {
+          "title": "Ruslan Kasymaly uulu v Kairat Akhmetov",
+          "weightClass": null
+        },
+        {
+          "title": "Abdul-Rakhman Temirov v Alexander Matmuratov",
+          "weightClass": null
+        },
+        {
+          "title": "Grigor Matevosyan v Maxim Grishin",
+          "weightClass": null
+        },
+        {
+          "title": "Vladislav Yankovsky v Chris Honeycutt",
+          "weightClass": null
+        },
+        {
+          "title": "Viktor Makarenko v Rustam Asuev",
+          "weightClass": null
+        },
+        {
+          "title": "Turpal Gediev v Kazakbai Tilenov",
+          "weightClass": null
+        },
+        {
+          "title": "Vladimir Vasilyev v Fabio Aguiar",
+          "weightClass": null
+        },
+        {
+          "title": "Michel Silva v Serik Razgaliev",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-04T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-04",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-ACA-210-Bishkek-114579",
+        "name": "ACA 210: Bishkek",
+        "dateUTC": null,
+        "dateOnly": "2026-12-04",
+        "venue": "Zhashtyk Arena",
+        "city": "Bishkek, Kyrgyzstan",
+        "href": "/events/ACA-210-Bishkek-114579",
+        "mainEventFighters": [
+          "Edil Esengulov",
+          "Ruslan Shamilov"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Khalid Satuev",
+            "b": "Vinicius Cruz"
+          },
+          {
+            "a": "Asylzhan Bakhytzhanuly",
+            "b": "Aleksei Butorin"
+          },
+          {
+            "a": "Altynbek Mamashov",
+            "b": "Ibragim Magomedov"
+          },
+          {
+            "a": "Ruslan Kasymaly uulu",
+            "b": "Kairat Akhmetov"
+          },
+          {
+            "a": "Abdul-Rakhman Temirov",
+            "b": "Alexander Matmuratov"
+          },
+          {
+            "a": "Grigor Matevosyan",
+            "b": "Maxim Grishin"
+          },
+          {
+            "a": "Vladislav Yankovsky",
+            "b": "Chris Honeycutt"
+          },
+          {
+            "a": "Viktor Makarenko",
+            "b": "Rustam Asuev"
+          },
+          {
+            "a": "Turpal Gediev",
+            "b": "Kazakbai Tilenov"
+          },
+          {
+            "a": "Vladimir Vasilyev",
+            "b": "Fabio Aguiar"
+          },
+          {
+            "a": "Michel Silva",
+            "b": "Serik Razgaliev"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Edil Esengulov|Ruslan Shamilov|2026-12-04"
     },
     {
       "org": "MMA",
@@ -361,8 +480,8 @@
       "org": "MMA",
       "eventName": "One Friday Fights 181",
       "eventTag": "One Friday Fights 181 · Lumpinee Boxing Stadium, Bangkok, Thailand",
-      "homeTeam": "Oliver Axelsson",
-      "awayTeam": "Eduard Khubezhov",
+      "homeTeam": "Eduard Khubezhov",
+      "awayTeam": "Oliver Axelsson",
       "cardTitle": null,
       "homeLogo": null,
       "awayLogo": null,
@@ -391,8 +510,8 @@
         "city": "Bangkok, Thailand",
         "href": "/events/One-Championship-One-Friday-Fights-181-115393",
         "mainEventFighters": [
-          "Oliver Axelsson",
-          "Eduard Khubezhov"
+          "Eduard Khubezhov",
+          "Oliver Axelsson"
         ],
         "broadcasts": [],
         "bouts": [
@@ -402,7 +521,7 @@
           }
         ]
       },
-      "watchKey": "fights:MMA|Oliver Axelsson|Eduard Khubezhov|2026-12-04"
+      "watchKey": "fights:MMA|Eduard Khubezhov|Oliver Axelsson|2026-12-04"
     },
     {
       "org": "Boxing",
@@ -460,10 +579,10 @@
     },
     {
       "org": "UFC",
-      "eventName": "UFC Fight Night: Adesanya vs Magomedov",
+      "eventName": "UFC Fight Night: Adesanya vs Kopylov",
       "eventTag": "UFC Fight Night · ANB Arena, Riyadh · 14-fight card · main card Sat 05 Dec, 18:00 UK",
       "homeTeam": "Israel Adesanya",
-      "awayTeam": "Shara Magomedov",
+      "awayTeam": "Roman Kopylov",
       "cardTitle": null,
       "homeLogo": "/logos/flags/ngr.png",
       "awayLogo": "/logos/flags/rus.png",
@@ -554,7 +673,7 @@
       "source": {
         "org": "UFC",
         "espnId": "600062700",
-        "name": "UFC Fight Night: Adesanya vs Magomedov",
+        "name": "UFC Fight Night: Adesanya vs Kopylov",
         "dateUTC": "2026-12-05T15:00Z",
         "mainCardUTC": "2026-12-05T18:00Z",
         "venue": "ANB Arena",
@@ -562,7 +681,7 @@
         "country": "Saudi Arabia",
         "mainEventFighters": [
           "Israel Adesanya",
-          "Shara Magomedov"
+          "Roman Kopylov"
         ],
         "mainEventFlagUrls": [
           "https://a.espncdn.com/i/teamlogos/countries/500/ngr.png",
@@ -636,7 +755,7 @@
           },
           {
             "a": "Israel Adesanya",
-            "b": "Shara Magomedov",
+            "b": "Roman Kopylov",
             "weightClass": "Middleweight"
           }
         ],
@@ -646,7 +765,7 @@
           "Paramount+"
         ]
       },
-      "watchKey": "fights:UFC|Israel Adesanya|Shara Magomedov|2026-12-05"
+      "watchKey": "fights:UFC|Israel Adesanya|Roman Kopylov|2026-12-05"
     },
     {
       "org": "Boxing",
@@ -910,141 +1029,6 @@
         ]
       },
       "watchKey": "fights:MMA|Aras|Flores|2026-12-05"
-    },
-    {
-      "org": "MMA",
-      "eventName": "ACA 210: Bishkek",
-      "eventTag": "ACA 210 · Zhashtyk Arena, Bishkek, Kyrgyzstan",
-      "homeTeam": "Edil Esengulov",
-      "awayTeam": "Ruslan Shamilov",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Vinicius Cruz v Khalid Satuev",
-          "weightClass": null
-        },
-        {
-          "title": "Asylzhan Bakhytzhanuly v Aleksei Butorin",
-          "weightClass": null
-        },
-        {
-          "title": "Altynbek Mamashov v Ibragim Magomedov",
-          "weightClass": null
-        },
-        {
-          "title": "Kairat Akhmetov v Ruslan Kasymaly uulu",
-          "weightClass": null
-        },
-        {
-          "title": "Abdul-Rakhman Temirov v Alexander Matmuratov",
-          "weightClass": null
-        },
-        {
-          "title": "Nemat Abdrashitov v Olzhas Eskaraev",
-          "weightClass": null
-        },
-        {
-          "title": "Grigor Matevosyan v Maxim Grishin",
-          "weightClass": null
-        },
-        {
-          "title": "Chris Honeycutt v Vladislav Yankovsky",
-          "weightClass": null
-        },
-        {
-          "title": "Viktor Makarenko v Rustam Asuev",
-          "weightClass": null
-        },
-        {
-          "title": "Kazakbai Tilenov v Turpal Gediev",
-          "weightClass": null
-        },
-        {
-          "title": "Fabio Aguiar v Vladimir Vasilyev",
-          "weightClass": null
-        },
-        {
-          "title": "Serik Razgaliev v Michel Silva",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-05T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-05",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-ACA-210-Bishkek-114579",
-        "name": "ACA 210: Bishkek",
-        "dateUTC": null,
-        "dateOnly": "2026-12-05",
-        "venue": "Zhashtyk Arena",
-        "city": "Bishkek, Kyrgyzstan",
-        "href": "/events/ACA-210-Bishkek-114579",
-        "mainEventFighters": [
-          "Edil Esengulov",
-          "Ruslan Shamilov"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Vinicius Cruz",
-            "b": "Khalid Satuev"
-          },
-          {
-            "a": "Asylzhan Bakhytzhanuly",
-            "b": "Aleksei Butorin"
-          },
-          {
-            "a": "Altynbek Mamashov",
-            "b": "Ibragim Magomedov"
-          },
-          {
-            "a": "Kairat Akhmetov",
-            "b": "Ruslan Kasymaly uulu"
-          },
-          {
-            "a": "Abdul-Rakhman Temirov",
-            "b": "Alexander Matmuratov"
-          },
-          {
-            "a": "Nemat Abdrashitov",
-            "b": "Olzhas Eskaraev"
-          },
-          {
-            "a": "Grigor Matevosyan",
-            "b": "Maxim Grishin"
-          },
-          {
-            "a": "Chris Honeycutt",
-            "b": "Vladislav Yankovsky"
-          },
-          {
-            "a": "Viktor Makarenko",
-            "b": "Rustam Asuev"
-          },
-          {
-            "a": "Kazakbai Tilenov",
-            "b": "Turpal Gediev"
-          },
-          {
-            "a": "Fabio Aguiar",
-            "b": "Vladimir Vasilyev"
-          },
-          {
-            "a": "Serik Razgaliev",
-            "b": "Michel Silva"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Edil Esengulov|Ruslan Shamilov|2026-12-05"
     },
     {
       "org": "MMA",
@@ -1654,7 +1638,7 @@
       "orgLogo": null,
       "undercard": [
         {
-          "title": "Jade Jorand v Kinga Jendrasik",
+          "title": "Jade Jorand v Noelle Grandjean",
           "weightClass": null
         },
         {
@@ -1710,7 +1694,7 @@
         "bouts": [
           {
             "a": "Jade Jorand",
-            "b": "Kinga Jendrasik"
+            "b": "Noelle Grandjean"
           },
           {
             "a": "Bogdan Ozdoev",
@@ -1926,7 +1910,7 @@
     {
       "org": "UFC",
       "eventName": "UFC 335: Oliveira vs. Lopes",
-      "eventTag": "UFC 335 · T-Mobile Arena, Las Vegas · 10-fight card · main card Sun 13 Dec, 02:00 UK",
+      "eventTag": "UFC 335 · T-Mobile Arena, Las Vegas · 9-fight card · main card Sun 13 Dec, 02:00 UK",
       "homeTeam": "Charles Oliveira",
       "awayTeam": "Diego Lopes",
       "cardTitle": null,
@@ -1935,14 +1919,6 @@
       "orgName": "UFC",
       "orgLogo": "/logos/orgs/ufc.png",
       "undercard": [
-        {
-          "title": "Chris Gutierrez v Cody Haddon",
-          "weightClass": "Bantamweight"
-        },
-        {
-          "title": "Chris Padilla v Chase Hooper",
-          "weightClass": "Lightweight"
-        },
         {
           "title": "Roque Conceição v Nilson Rojas",
           "weightClass": "Flyweight"
@@ -1956,12 +1932,16 @@
           "weightClass": "Light Heavyweight"
         },
         {
-          "title": "Kyler Phillips v Ethyn Ewing",
+          "title": "Chris Gutierrez v Cody Haddon",
           "weightClass": "Bantamweight"
         },
         {
-          "title": "Damian Pinas v Baisangur Susurkaev",
-          "weightClass": "Middleweight"
+          "title": "Chris Padilla v Chase Hooper",
+          "weightClass": "Lightweight"
+        },
+        {
+          "title": "Kyler Phillips v Ethyn Ewing",
+          "weightClass": "Bantamweight"
         },
         {
           "title": "Brandon Moreno v Charles Johnson",
@@ -2019,16 +1999,6 @@
         ],
         "bouts": [
           {
-            "a": "Chris Gutierrez",
-            "b": "Cody Haddon",
-            "weightClass": "Bantamweight"
-          },
-          {
-            "a": "Chris Padilla",
-            "b": "Chase Hooper",
-            "weightClass": "Lightweight"
-          },
-          {
             "a": "Roque Conceição",
             "b": "Nilson Rojas",
             "weightClass": "Flyweight"
@@ -2044,14 +2014,19 @@
             "weightClass": "Light Heavyweight"
           },
           {
-            "a": "Kyler Phillips",
-            "b": "Ethyn Ewing",
+            "a": "Chris Gutierrez",
+            "b": "Cody Haddon",
             "weightClass": "Bantamweight"
           },
           {
-            "a": "Damian Pinas",
-            "b": "Baisangur Susurkaev",
-            "weightClass": "Middleweight"
+            "a": "Chris Padilla",
+            "b": "Chase Hooper",
+            "weightClass": "Lightweight"
+          },
+          {
+            "a": "Kyler Phillips",
+            "b": "Ethyn Ewing",
+            "weightClass": "Bantamweight"
           },
           {
             "a": "Brandon Moreno",
@@ -2070,7 +2045,7 @@
           }
         ],
         "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
-        "boutCount": 10,
+        "boutCount": 9,
         "broadcasts": [
           "Paramount+"
         ]
@@ -2572,6 +2547,10 @@
       "orgLogo": null,
       "undercard": [
         {
+          "title": "Rae Yoon Ok v Enzo Sanchez",
+          "weightClass": null
+        },
+        {
           "title": "Pedro Dantas v Adlan Umarov",
           "weightClass": null
         },
@@ -2602,6 +2581,10 @@
         ],
         "broadcasts": [],
         "bouts": [
+          {
+            "a": "Rae Yoon Ok",
+            "b": "Enzo Sanchez"
+          },
           {
             "a": "Pedro Dantas",
             "b": "Adlan Umarov"
@@ -6941,196 +6924,9 @@
         "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/amari-jones-vs-deaundre-pettus-2026-11-20"
       },
       "watchKey": "fights:Boxing|Amari Jones|DeAundre Pettus|2026-11-20"
-    },
-    {
-      "org": "MMA",
-      "eventName": "ACA Young Eagles 70",
-      "eventTag": "ACA Young Eagles 70 · Sport Hall Colloseum, Grozny, Chechnya, Russia",
-      "homeTeam": "Bashir Alisultanov",
-      "awayTeam": "Malik Abdurakhmanov",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Ilya Kovalev v Akhmed Bibiev",
-          "weightClass": null
-        },
-        {
-          "title": "Bilan Kortoev v Shamil Abdulkhamidov",
-          "weightClass": null
-        },
-        {
-          "title": "Magomedrasul Gadzhimagomedov v Sulim Asukhanov",
-          "weightClass": null
-        },
-        {
-          "title": "Ismail Ismailov v Alim Dagirov",
-          "weightClass": null
-        },
-        {
-          "title": "Vadim Fealkovskiy v Islam Albekov",
-          "weightClass": null
-        },
-        {
-          "title": "Akhadbek Ismonzhonov v Apti Mezhidov",
-          "weightClass": null
-        },
-        {
-          "title": "Tamerlan Kaisarov v Magomed Magomedov",
-          "weightClass": null
-        },
-        {
-          "title": "Zambek Shakhbiev v Tariel Kulumbegov",
-          "weightClass": null
-        },
-        {
-          "title": "Astimir Zakriev v Bekhan Shamaev",
-          "weightClass": null
-        },
-        {
-          "title": "Surkho Gadarboshev v Khasan Ibragimov",
-          "weightClass": null
-        },
-        {
-          "title": "Murad Khakishev v Shamil Ushaev",
-          "weightClass": null
-        },
-        {
-          "title": "Magomed Manatov v Adam Bekbulatov",
-          "weightClass": null
-        },
-        {
-          "title": "Hrant Kalachyan v Bekhan Besaev",
-          "weightClass": null
-        },
-        {
-          "title": "Tamerlan Bacharov v Akraman Gaisuev",
-          "weightClass": null
-        },
-        {
-          "title": "Sarmat Kozaev v Turpal-Ali Susurkaev",
-          "weightClass": null
-        },
-        {
-          "title": "Sulim Tepsaev v Kamronbek Mirzakarimov",
-          "weightClass": null
-        },
-        {
-          "title": "Salam Dykaev v Alexey Zaznobov",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-11-19T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-11-19",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-ACA-YE-70-ACA-Young-Eagles-70-115206",
-        "name": "ACA Young Eagles 70",
-        "dateUTC": null,
-        "dateOnly": "2026-11-19",
-        "venue": "Sport Hall Colloseum",
-        "city": "Grozny, Chechnya, Russia",
-        "href": "/events/ACA-YE-70-ACA-Young-Eagles-70-115206",
-        "mainEventFighters": [
-          "Bashir Alisultanov",
-          "Malik Abdurakhmanov"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Ilya Kovalev",
-            "b": "Akhmed Bibiev"
-          },
-          {
-            "a": "Bilan Kortoev",
-            "b": "Shamil Abdulkhamidov"
-          },
-          {
-            "a": "Magomedrasul Gadzhimagomedov",
-            "b": "Sulim Asukhanov"
-          },
-          {
-            "a": "Ismail Ismailov",
-            "b": "Alim Dagirov"
-          },
-          {
-            "a": "Vadim Fealkovskiy",
-            "b": "Islam Albekov"
-          },
-          {
-            "a": "Akhadbek Ismonzhonov",
-            "b": "Apti Mezhidov"
-          },
-          {
-            "a": "Tamerlan Kaisarov",
-            "b": "Magomed Magomedov"
-          },
-          {
-            "a": "Zambek Shakhbiev",
-            "b": "Tariel Kulumbegov"
-          },
-          {
-            "a": "Astimir Zakriev",
-            "b": "Bekhan Shamaev"
-          },
-          {
-            "a": "Surkho Gadarboshev",
-            "b": "Khasan Ibragimov"
-          },
-          {
-            "a": "Murad Khakishev",
-            "b": "Shamil Ushaev"
-          },
-          {
-            "a": "Magomed Manatov",
-            "b": "Adam Bekbulatov"
-          },
-          {
-            "a": "Hrant Kalachyan",
-            "b": "Bekhan Besaev"
-          },
-          {
-            "a": "Tamerlan Bacharov",
-            "b": "Akraman Gaisuev"
-          },
-          {
-            "a": "Sarmat Kozaev",
-            "b": "Turpal-Ali Susurkaev"
-          },
-          {
-            "a": "Sulim Tepsaev",
-            "b": "Kamronbek Mirzakarimov"
-          },
-          {
-            "a": "Salam Dykaev",
-            "b": "Alexey Zaznobov"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Bashir Alisultanov|Malik Abdurakhmanov|2026-11-19"
     }
   ],
   "replaySchedule": [
-    {
-      "airTimeUTC": "2026-12-04T02:00:00.000Z",
-      "endsAtUTC": "2026-12-04T03:00:00.000Z",
-      "timeUK": "Fri 04 Dec, 02:00",
-      "channel": {
-        "name": "Fight Network",
-        "logo": "/logos/channels/fightnetwork.com.jpg"
-      },
-      "market": "Canada",
-      "label": "Ferea v Masson-Wong",
-      "sublabel": "BKFC 65: Ferea vs. Masson-Wong"
-    },
     {
       "airTimeUTC": "2026-12-04T08:00:00.000Z",
       "endsAtUTC": "2026-12-04T11:00:00.000Z",
@@ -7144,6 +6940,18 @@
       "sublabel": "UFC Reloaded"
     },
     {
+      "airTimeUTC": "2026-12-06T23:00:00.000Z",
+      "endsAtUTC": "2026-12-07T03:00:00.000Z",
+      "timeUK": "Sun 06 Dec, 23:00",
+      "channel": {
+        "name": "TNT Sports 2",
+        "logo": "/logos/channels/tntsports.co.uk.png"
+      },
+      "market": "UK",
+      "label": "Israel Adesanya v Sharabutdin Magomedov",
+      "sublabel": "UFC"
+    },
+    {
       "airTimeUTC": "2026-12-07T03:00:00.000Z",
       "endsAtUTC": "2026-12-07T07:00:00.000Z",
       "timeUK": "Mon 07 Dec, 03:00",
@@ -7154,6 +6962,18 @@
       "market": "UK",
       "label": "Michael Bisping v Dan Henderson at UFC 204 in 2016",
       "sublabel": "UFC Reloaded"
+    },
+    {
+      "airTimeUTC": "2026-12-09T02:30:00.000Z",
+      "endsAtUTC": "2026-12-09T06:30:00.000Z",
+      "timeUK": "Wed 09 Dec, 02:30",
+      "channel": {
+        "name": "TNT Sports 2",
+        "logo": "/logos/channels/tntsports.co.uk.png"
+      },
+      "market": "UK",
+      "label": "Israel Adesanya v Sharabutdin Magomedov",
+      "sublabel": "UFC"
     }
   ]
 }

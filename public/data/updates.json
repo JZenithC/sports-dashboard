@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-03T13:55:17.003Z",
+  "generatedAt": "2026-12-04T19:58:35.554Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-04T19:56:56.384Z",
+        "totalEvents": 5,
+        "added": [],
+        "removed": [
+          "Monterrey vs Chivas Guadalajara (Liga MX) — Thu 03 Dec, 21:00"
+        ],
+        "channelsChanged": [
+          "Cruz Azul vs Toluca (Liga MX) — Sat 05 Dec, 21:00: [Azteca 7, Azteca Deportes App, Azteca Deportes Network, Canal 5, Disney+ Premium, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
+          "River Plate vs Independiente (Liga Profesional de Fútbol) — Sun 06 Dec, 19:00: [Disney+ Premium, ESPN 3, ESPN Premium, Fanatiz (Míralo en vivo), TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]",
+          "Rosario Central vs Boca Juniors (Liga Profesional de Fútbol) — Sun 06 Dec, 22:00: [Disney+ Premium, ESPN 3, ESPN Premium, Fanatiz (Míralo en vivo), TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]",
+          "Chivas Guadalajara vs Monterrey (Liga MX) — Sun 06 Dec, 20:07: [Amazon Prime Video (Míralo en vivo), FOX, FOX One]"
+        ],
+        "total": 5
+      },
       {
         "timestamp": "2026-12-03T13:54:04.289Z",
         "totalEvents": 6,
@@ -398,17 +413,16 @@
           "Mirassol vs Atlético Mineiro (Campeonato Brasileiro Série A) — Sat 14 Nov, 18:30: [Fanatiz (Míralo en vivo), Flow Sports]"
         ],
         "total": 13
-      },
-      {
-        "timestamp": "2026-11-13T18:49:37.702Z",
-        "totalEvents": 5,
-        "added": [],
-        "removed": [],
-        "channelsChanged": [],
-        "total": 5
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-04T19:57:31.536Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-03T13:54:33.304Z",
         "total": 0,
@@ -541,16 +555,24 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-13T18:50:12.581Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-04T19:58:35.554Z",
+        "total": 54,
+        "added": [
+          "ACA 210: Bishkek (2026-12-04)",
+          "One Friday Fights 181 (2026-12-04)",
+          "UFC Fight Night: Adesanya vs Kopylov (2026-12-05)"
+        ],
+        "removed": [
+          "One Friday Fights 181 (2026-12-04)",
+          "UFC Fight Night: Adesanya vs Magomedov (2026-12-05)",
+          "ACA 210: Bishkek (2026-12-05)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-03T13:55:17.002Z",
         "total": 54,
@@ -821,18 +843,6 @@
           "LFA 246: Alves vs. Vinuto (2026-11-13)",
           "Bryan Flores-Jose Nunez (2026-11-14)",
           "PFL Dubai: Nemkov vs. Bilostenniy (2026-11-14)"
-        ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-13T18:51:26.173Z",
-        "total": 53,
-        "added": [
-          "KSW 123: Mircea vs. Held (2026-11-21)"
-        ],
-        "removed": [
-          "Steven Butler vs Erik Bazinyan (2026-11-12)",
-          "KSW 123: Bartosinski vs. Lopaczyk (2026-11-21)"
         ],
         "channelsChanged": []
       }
