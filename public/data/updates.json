@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-04T19:58:35.554Z",
+  "generatedAt": "2026-12-05T19:34:51.646Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-05T19:33:05.472Z",
+        "totalEvents": 5,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [
+          "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 16:00: [Amazon Prime Video (Ver en vivo), DGO, DSports (610/1610), Disney+ Premium, ESPN 2, Globo Internacional, Paramount+]"
+        ],
+        "total": 5
+      },
       {
         "timestamp": "2026-12-04T19:56:56.384Z",
         "totalEvents": 5,
@@ -394,28 +404,16 @@
         ],
         "channelsChanged": [],
         "total": 18
-      },
-      {
-        "timestamp": "2026-11-14T17:21:53.702Z",
-        "totalEvents": 13,
-        "added": [
-          "Coritiba vs Santos (Campeonato Brasileiro Série A) — Wed 18 Nov, 16:30",
-          "Cruzeiro vs Palmeiras (Campeonato Brasileiro Série A) — Wed 18 Nov, 17:30",
-          "Vasco da Gama vs Internacional (Campeonato Brasileiro Série A) — Thu 19 Nov, 16:30",
-          "São Paulo vs Fluminense (Campeonato Brasileiro Série A) — Thu 19 Nov, 21:30",
-          "Vélez Sarsfield vs Belgrano (Córdoba) (Liga Profesional de Fútbol) — Fri 20 Nov, 20:00",
-          "Puebla vs Atlético San Luis (Liga MX) — Fri 20 Nov, 19:00",
-          "Tijuana vs Atlante (Liga MX) — Fri 20 Nov, 21:00",
-          "FC Juárez vs Atlas (Liga MX) — Fri 20 Nov, 21:00"
-        ],
-        "removed": [],
-        "channelsChanged": [
-          "Mirassol vs Atlético Mineiro (Campeonato Brasileiro Série A) — Sat 14 Nov, 18:30: [Fanatiz (Míralo en vivo), Flow Sports]"
-        ],
-        "total": 13
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-05T19:33:36.934Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-04T19:57:31.536Z",
         "total": 0,
@@ -548,16 +546,28 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-14T17:22:27.992Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-05T19:34:51.645Z",
+        "total": 46,
+        "added": [
+          "RCC: Intro 41 (2026-12-05)"
+        ],
+        "removed": [
+          "Adam Azim vs Gabriel Gollaz Valenzuela (2026-12-04)",
+          "Aaron McKenna vs Jevgenijs Aleksejevs (2026-12-04)",
+          "Shooto Brazil 142: Guersone vs. Castro (2026-12-04)",
+          "ACA 210: Bishkek (2026-12-04)",
+          "Cage Fury Fighting Championships 162 (2026-12-04)",
+          "One Friday Fights 181 (2026-12-04)",
+          "BKFC Fight Night Hershey: Pague vs Richman Prelims (2026-12-05)",
+          "UFC Fight Night: Adesanya vs Kopylov (2026-12-05)",
+          "RCC: Intro 41 (2026-12-05)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-04T19:58:35.554Z",
         "total": 54,
@@ -828,21 +838,6 @@
           "Diego Pacheco-Darius Fulghum (2026-11-15)",
           "One Friday Fights 179 (2026-11-20)",
           "UFC Fight Night: Dallas (2027-01-16)"
-        ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-14T17:23:34.636Z",
-        "total": 51,
-        "added": [
-          "Deep: Tokyo Impact 2026 6th Round (2026-12-13)",
-          "Deep: 135 Impact (2026-12-13)"
-        ],
-        "removed": [
-          "One Friday Fights 178 (2026-11-13)",
-          "LFA 246: Alves vs. Vinuto (2026-11-13)",
-          "Bryan Flores-Jose Nunez (2026-11-14)",
-          "PFL Dubai: Nemkov vs. Bilostenniy (2026-11-14)"
         ],
         "channelsChanged": []
       }

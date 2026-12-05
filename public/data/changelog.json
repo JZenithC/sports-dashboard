@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-05T19:33:05.472Z",
+    "totalEvents": 5,
+    "added": [],
+    "removed": [],
+    "channelsChanged": [
+      "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 16:00: [Amazon Prime Video (Ver en vivo), DGO, DSports (610/1610), Disney+ Premium, ESPN 2, Globo Internacional, Paramount+]"
+    ]
+  },
+  {
     "timestamp": "2026-12-04T19:56:56.384Z",
     "totalEvents": 5,
     "added": [],
@@ -84,23 +93,5 @@
     "channelsChanged": [
       "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 16:00: [DGO, DSports (610/1610), Disney+ Premium, ESPN 2]"
     ]
-  },
-  {
-    "timestamp": "2026-11-29T19:36:13.740Z",
-    "totalEvents": 12,
-    "added": [
-      "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 13:00"
-    ],
-    "removed": [
-      "Palmeiras vs Estudiantes de La Plata (CONMEBOL Libertadores) — Sat 28 Nov, 17:00",
-      "Vélez Sarsfield vs Independiente (Liga Profesional de Fútbol) — Sat 28 Nov, 20:00",
-      "Botafogo vs Bahía (Campeonato Brasileiro Série A) — Sat 28 Nov, 21:00",
-      "Atlas vs Toluca (Liga MX) — Sat 28 Nov, 19:00",
-      "Instituto (Córdoba) vs River Plate (Liga Profesional de Fútbol) — Sat 28 Nov, 22:00",
-      "América vs Monterrey (Liga MX) — Sat 28 Nov, 21:10",
-      "Coritiba vs Flamengo (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00",
-      "Vitória vs Santos (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00"
-    ],
-    "channelsChanged": []
   }
 ]
