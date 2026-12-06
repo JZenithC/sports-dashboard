@@ -1,508 +1,12 @@
 {
-  "generatedAt": "2026-12-05T19:34:51.645Z",
+  "generatedAt": "2026-12-06T19:34:50.946Z",
   "upcoming": [
-    {
-      "org": "Boxing",
-      "eventName": "David Benavidez vs Michal Cieslak",
-      "eventTag": "Boxing · Glendale",
-      "homeTeam": "David Benavidez",
-      "awayTeam": "Michal Cieslak",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2026-12-05T20:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sat 05 Dec, 20:00",
-      "localDate": "2026-12-05",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "DAZN",
-              "url": "https://www.dazn.com/en-GB/",
-              "logo": "/logos/channels/dazn.com.png"
-            },
-            {
-              "name": "Prime Video PPV",
-              "url": "https://www.primevideo.com/",
-              "logo": null
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "gbn-david-benavidez-vs-michal-cieslak-2026-12-05",
-        "name": "David Benavidez vs Michal Cieslak",
-        "dateUTC": "2026-12-05T20:00:00.000Z",
-        "dateOnly": "2026-12-05",
-        "venue": null,
-        "city": "Glendale",
-        "mainEventFighters": [
-          "David Benavidez",
-          "Michal Cieslak"
-        ],
-        "bouts": [],
-        "broadcasts": [
-          "DAZN",
-          "Prime Video PPV"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "UK",
-            "name": "DAZN",
-            "url": "https://www.dazn.com/en-GB/",
-            "sourceUrl": "https://globalboxingnews.co.uk/events/david-benavidez-vs-michal-cieslak-2026-12-05"
-          },
-          {
-            "market": "UK",
-            "name": "Prime Video PPV",
-            "url": "https://www.primevideo.com/",
-            "sourceUrl": "https://globalboxingnews.co.uk/events/david-benavidez-vs-michal-cieslak-2026-12-05"
-          }
-        ],
-        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/david-benavidez-vs-michal-cieslak-2026-12-05"
-      },
-      "watchKey": "fights:Boxing|David Benavidez|Michal Cieslak|2026-12-05"
-    },
-    {
-      "org": "Boxing",
-      "eventName": "Conah Walker vs Alexis Rocha",
-      "eventTag": "Boxing · Wolverhampton",
-      "homeTeam": "Conah Walker",
-      "awayTeam": "Alexis Rocha",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2026-12-05T20:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sat 05 Dec, 20:00",
-      "localDate": "2026-12-05",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "DAZN",
-              "url": "https://www.dazn.com/en-GB/",
-              "logo": "/logos/channels/dazn.com.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "gbn-conah-walker-vs-alexis-rocha-2026-12-05",
-        "name": "Conah Walker vs Alexis Rocha",
-        "dateUTC": "2026-12-05T20:00:00.000Z",
-        "dateOnly": "2026-12-05",
-        "venue": null,
-        "city": "Wolverhampton",
-        "mainEventFighters": [
-          "Conah Walker",
-          "Alexis Rocha"
-        ],
-        "bouts": [],
-        "broadcasts": [
-          "DAZN"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "UK",
-            "name": "DAZN",
-            "url": "https://www.dazn.com/en-GB/",
-            "sourceUrl": "https://globalboxingnews.co.uk/events/conah-walker-vs-alexis-rocha-2026-12-05"
-          }
-        ],
-        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/conah-walker-vs-alexis-rocha-2026-12-05"
-      },
-      "watchKey": "fights:Boxing|Conah Walker|Alexis Rocha|2026-12-05"
-    },
-    {
-      "org": "MMA",
-      "eventName": "Oktagon 99: Aras vs. Flores",
-      "eventTag": "Oktagon 99 · Westfalenhalle, Dortmund, Germany",
-      "homeTeam": "Aras",
-      "awayTeam": "Flores",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Khalid Taha v Joao Pedro Saldanha",
-          "weightClass": null
-        },
-        {
-          "title": "Patrick Vespaziani v Nicolaj Wagner",
-          "weightClass": null
-        },
-        {
-          "title": "Altin Zenuni v Tomas Ciganik",
-          "weightClass": null
-        },
-        {
-          "title": "Ali Gunduz v Abdullah Sultani",
-          "weightClass": null
-        },
-        {
-          "title": "Matej Penaz v Jonathan Figueroa",
-          "weightClass": null
-        },
-        {
-          "title": "Iwan Tagner v Bedirhan Kabak",
-          "weightClass": null
-        },
-        {
-          "title": "Murat Tuysuz v Jan Stanovsky",
-          "weightClass": null
-        },
-        {
-          "title": "Adam Havran v Emir-Can Al",
-          "weightClass": null
-        },
-        {
-          "title": "Zinedine Elmehdi v Ahmad Chikh Mousa",
-          "weightClass": null
-        },
-        {
-          "title": "Harun Uzun v Aleksandar Stefanovic",
-          "weightClass": null
-        },
-        {
-          "title": "Tomas Holecek v Mohamed Eter",
-          "weightClass": null
-        },
-        {
-          "title": "Said Osmanov v Furkan Ugur",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-05T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-05",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-Oktagon-MMA-Oktagon-99-Aras-vs-Flores-114299",
-        "name": "Oktagon 99: Aras vs. Flores",
-        "dateUTC": null,
-        "dateOnly": "2026-12-05",
-        "venue": "Westfalenhalle",
-        "city": "Dortmund, Germany",
-        "href": "/events/Oktagon-MMA-Oktagon-99-Aras-vs-Flores-114299",
-        "mainEventFighters": [
-          "Aras",
-          "Flores"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Khalid Taha",
-            "b": "Joao Pedro Saldanha"
-          },
-          {
-            "a": "Patrick Vespaziani",
-            "b": "Nicolaj Wagner"
-          },
-          {
-            "a": "Altin Zenuni",
-            "b": "Tomas Ciganik"
-          },
-          {
-            "a": "Ali Gunduz",
-            "b": "Abdullah Sultani"
-          },
-          {
-            "a": "Matej Penaz",
-            "b": "Jonathan Figueroa"
-          },
-          {
-            "a": "Iwan Tagner",
-            "b": "Bedirhan Kabak"
-          },
-          {
-            "a": "Murat Tuysuz",
-            "b": "Jan Stanovsky"
-          },
-          {
-            "a": "Adam Havran",
-            "b": "Emir-Can Al"
-          },
-          {
-            "a": "Zinedine Elmehdi",
-            "b": "Ahmad Chikh Mousa"
-          },
-          {
-            "a": "Harun Uzun",
-            "b": "Aleksandar Stefanovic"
-          },
-          {
-            "a": "Tomas Holecek",
-            "b": "Mohamed Eter"
-          },
-          {
-            "a": "Said Osmanov",
-            "b": "Furkan Ugur"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Aras|Flores|2026-12-05"
-    },
-    {
-      "org": "MMA",
-      "eventName": "RCC: Intro 41",
-      "eventTag": "RCC · RMK Martial Arts Academy, Yekaterinburg, Russia",
-      "homeTeam": "Abdulmalik Mugidinov",
-      "awayTeam": "Nicholas Hwende",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Khaibula Musalov v Valery Myasnikov",
-          "weightClass": null
-        },
-        {
-          "title": "Lucas Nascimento Nogueira v Timur Nagibin",
-          "weightClass": null
-        },
-        {
-          "title": "Khalim Nazruloev v Romero Reis",
-          "weightClass": null
-        },
-        {
-          "title": "Samuil Shelest v Anatoliy Boyko",
-          "weightClass": null
-        },
-        {
-          "title": "Khabib Bulachov v Faiz Gulonov",
-          "weightClass": null
-        },
-        {
-          "title": "Artur Arutyunyan v Ivan Arkhipov",
-          "weightClass": null
-        },
-        {
-          "title": "Rashid Khazbulatov v Nikita Salmin",
-          "weightClass": null
-        },
-        {
-          "title": "Artem Sheshokin v Alexander Nilov",
-          "weightClass": null
-        },
-        {
-          "title": "Dmitriy Malygin v Asan Kalandarov",
-          "weightClass": null
-        },
-        {
-          "title": "Sergey Balandin v Hurshed Mirzoyev",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-05T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-05",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-RCC-Intro-41-115544",
-        "name": "RCC: Intro 41",
-        "dateUTC": null,
-        "dateOnly": "2026-12-05",
-        "venue": "RMK Martial Arts Academy",
-        "city": "Yekaterinburg, Russia",
-        "href": "/events/RCC-Intro-41-115544",
-        "mainEventFighters": [
-          "Abdulmalik Mugidinov",
-          "Nicholas Hwende"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Khaibula Musalov",
-            "b": "Valery Myasnikov"
-          },
-          {
-            "a": "Lucas Nascimento Nogueira",
-            "b": "Timur Nagibin"
-          },
-          {
-            "a": "Khalim Nazruloev",
-            "b": "Romero Reis"
-          },
-          {
-            "a": "Samuil Shelest",
-            "b": "Anatoliy Boyko"
-          },
-          {
-            "a": "Khabib Bulachov",
-            "b": "Faiz Gulonov"
-          },
-          {
-            "a": "Artur Arutyunyan",
-            "b": "Ivan Arkhipov"
-          },
-          {
-            "a": "Rashid Khazbulatov",
-            "b": "Nikita Salmin"
-          },
-          {
-            "a": "Artem Sheshokin",
-            "b": "Alexander Nilov"
-          },
-          {
-            "a": "Dmitriy Malygin",
-            "b": "Asan Kalandarov"
-          },
-          {
-            "a": "Sergey Balandin",
-            "b": "Hurshed Mirzoyev"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Abdulmalik Mugidinov|Nicholas Hwende|2026-12-05"
-    },
-    {
-      "org": "MMA",
-      "eventName": "Braveheart 4",
-      "eventTag": "Braveheart 4 · Rothes Halls, Glenrothes, Scotland",
-      "homeTeam": null,
-      "awayTeam": null,
-      "cardTitle": "Braveheart 4",
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2026-12-05T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-05",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-Braveheart-Promotions-Braveheart-4-115603",
-        "name": "Braveheart 4",
-        "dateUTC": null,
-        "dateOnly": "2026-12-05",
-        "venue": "Rothes Halls",
-        "city": "Glenrothes, Scotland",
-        "href": "/events/Braveheart-Promotions-Braveheart-4-115603",
-        "mainEventFighters": [],
-        "broadcasts": [],
-        "bouts": []
-      },
-      "watchKey": "fights:MMA|null|null|2026-12-05"
-    },
-    {
-      "org": "Boxing",
-      "eventName": "Litzy Vazquez- Stephanie Pineiro",
-      "eventTag": "Boxing · Coliseo Ruben Rodriguez, Bayamón, Puerto Rico",
-      "homeTeam": "Litzy Vazquez",
-      "awayTeam": "Stephanie Pineiro",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Litzy Vazquez Ochoa v Stephanie Pineiro",
-          "weightClass": null
-        },
-        {
-          "title": "Joshua Pagan v Orlando Gonzalez",
-          "weightClass": null
-        },
-        {
-          "title": "Ashleyann Lozada v Veronica Tosi",
-          "weightClass": null
-        }
-      ],
-      "poster": {
-        "src": "/logos/posters/749bb994810d0725cf4c.webp",
-        "attribution": "Wynn Records Network"
-      },
-      "kickoffUTC": "2026-12-06T01:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sun 06 Dec, 01:00",
-      "localDate": "2026-12-06",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "Listed by source",
-          "channels": [
-            {
-              "name": "Wynn Records Network",
-              "url": null,
-              "logo": null
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "litzy-vazquez-stephanie-pineiro",
-        "name": "Litzy Vazquez- Stephanie Pineiro",
-        "dateUTC": "2026-12-06T01:00:00.000Z",
-        "dateOnly": "2026-12-05",
-        "venue": "Coliseo Ruben Rodriguez",
-        "city": "Bayamón, Puerto Rico",
-        "posterUrl": "https://photo.boxingscene.com/thumbnails/300x225/litzyvazquezstephaniepineiro.webp",
-        "posterAttribution": "Wynn Records Network",
-        "mainEventFighters": [
-          "Litzy Vazquez",
-          "Stephanie Pineiro"
-        ],
-        "bouts": [
-          {
-            "a": "Litzy Vazquez Ochoa",
-            "b": "Stephanie Pineiro"
-          },
-          {
-            "a": "Joshua Pagan",
-            "b": "Orlando Gonzalez"
-          },
-          {
-            "a": "Ashleyann Lozada",
-            "b": "Veronica Tosi"
-          }
-        ],
-        "broadcasts": [
-          "Wynn Records Network"
-        ]
-      },
-      "watchKey": "fights:Boxing|Litzy Vazquez|Stephanie Pineiro|2026-12-06"
-    },
     {
       "org": "MMA",
       "eventName": "Shooto: Torao 41",
       "eventTag": "Shooto · KDDI Ishin Hall, Yamaguchi, Yamaguchi, Japan",
-      "homeTeam": "Ryuto Wakamiya",
-      "awayTeam": "Soma Yamamoto",
+      "homeTeam": "Daiki Yuki",
+      "awayTeam": "Kenzo Miyake",
       "cardTitle": null,
       "homeLogo": null,
       "awayLogo": null,
@@ -510,31 +14,7 @@
       "orgLogo": null,
       "undercard": [
         {
-          "title": "Daiki Yuki v Kenzo Miyake",
-          "weightClass": null
-        },
-        {
           "title": "Ryunosuke Matsuoka v Nobuhiro Katayama",
-          "weightClass": null
-        },
-        {
-          "title": "Issa Moroishi v Mamiya Matsuura",
-          "weightClass": null
-        },
-        {
-          "title": "Kyohei Kurose v Hitoshi Okamoto",
-          "weightClass": null
-        },
-        {
-          "title": "Phillip Chakanyuka v Yuki Ueno",
-          "weightClass": null
-        },
-        {
-          "title": "Kenjiro Taira v Sora Takemoto",
-          "weightClass": null
-        },
-        {
-          "title": "Kenta Ide v Satoshi Hatamura",
           "weightClass": null
         },
         {
@@ -542,11 +22,31 @@
           "weightClass": null
         },
         {
-          "title": "Yuuga Mizumoto v Takara Ishihara",
+          "title": "Kyohei Kurose v Hitoshi Okamoto",
+          "weightClass": null
+        },
+        {
+          "title": "Issa Moroishi v Mamiya Matsuura",
+          "weightClass": null
+        },
+        {
+          "title": "Kenjiro Taira v Sora Takemoto",
           "weightClass": null
         },
         {
           "title": "Kohei Akagi v Yuya Tokunaga",
+          "weightClass": null
+        },
+        {
+          "title": "Kenta Ide v Satoshi Hatamura",
+          "weightClass": null
+        },
+        {
+          "title": "Phillip Chakanyuka v Yuki Ueno",
+          "weightClass": null
+        },
+        {
+          "title": "Yuuga Mizumoto v Takara Ishihara",
           "weightClass": null
         },
         {
@@ -575,50 +75,46 @@
         "city": "Yamaguchi, Yamaguchi, Japan",
         "href": "/events/Shooto-Torao-41-114512",
         "mainEventFighters": [
-          "Ryuto Wakamiya",
-          "Soma Yamamoto"
+          "Daiki Yuki",
+          "Kenzo Miyake"
         ],
         "broadcasts": [],
         "bouts": [
           {
-            "a": "Daiki Yuki",
-            "b": "Kenzo Miyake"
-          },
-          {
             "a": "Ryunosuke Matsuoka",
             "b": "Nobuhiro Katayama"
-          },
-          {
-            "a": "Issa Moroishi",
-            "b": "Mamiya Matsuura"
-          },
-          {
-            "a": "Kyohei Kurose",
-            "b": "Hitoshi Okamoto"
-          },
-          {
-            "a": "Phillip Chakanyuka",
-            "b": "Yuki Ueno"
-          },
-          {
-            "a": "Kenjiro Taira",
-            "b": "Sora Takemoto"
-          },
-          {
-            "a": "Kenta Ide",
-            "b": "Satoshi Hatamura"
           },
           {
             "a": "Sanshiro Suzuki",
             "b": "Kensuke Morimoto"
           },
           {
-            "a": "Yuuga Mizumoto",
-            "b": "Takara Ishihara"
+            "a": "Kyohei Kurose",
+            "b": "Hitoshi Okamoto"
+          },
+          {
+            "a": "Issa Moroishi",
+            "b": "Mamiya Matsuura"
+          },
+          {
+            "a": "Kenjiro Taira",
+            "b": "Sora Takemoto"
           },
           {
             "a": "Kohei Akagi",
             "b": "Yuya Tokunaga"
+          },
+          {
+            "a": "Kenta Ide",
+            "b": "Satoshi Hatamura"
+          },
+          {
+            "a": "Phillip Chakanyuka",
+            "b": "Yuki Ueno"
+          },
+          {
+            "a": "Yuuga Mizumoto",
+            "b": "Takara Ishihara"
           },
           {
             "a": "Shuto Mori",
@@ -630,7 +126,7 @@
           }
         ]
       },
-      "watchKey": "fights:MMA|Ryuto Wakamiya|Soma Yamamoto|2026-12-06"
+      "watchKey": "fights:MMA|Daiki Yuki|Kenzo Miyake|2026-12-06"
     },
     {
       "org": "MMA",
@@ -1171,7 +667,7 @@
         },
         {
           "title": "Chris Ewert v Damian Pinas",
-          "weightClass": "Middleweight"
+          "weightClass": "Light Heavyweight"
         },
         {
           "title": "Brandon Moreno v Charles Johnson",
@@ -1261,7 +757,7 @@
           {
             "a": "Chris Ewert",
             "b": "Damian Pinas",
-            "weightClass": "Middleweight"
+            "weightClass": "Light Heavyweight"
           },
           {
             "a": "Brandon Moreno",
@@ -4510,6 +4006,502 @@
   ],
   "recent": [
     {
+      "org": "Boxing",
+      "eventName": "Litzy Vazquez- Stephanie Pineiro",
+      "eventTag": "Boxing · Coliseo Ruben Rodriguez, Bayamón, Puerto Rico",
+      "homeTeam": "Litzy Vazquez",
+      "awayTeam": "Stephanie Pineiro",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "Boxing",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Litzy Vazquez Ochoa v Stephanie Pineiro",
+          "weightClass": null
+        },
+        {
+          "title": "Joshua Pagan v Orlando Gonzalez",
+          "weightClass": null
+        },
+        {
+          "title": "Ashleyann Lozada v Veronica Tosi",
+          "weightClass": null
+        }
+      ],
+      "poster": {
+        "src": "/logos/posters/749bb994810d0725cf4c.webp",
+        "attribution": "Wynn Records Network"
+      },
+      "kickoffUTC": "2026-12-06T01:00:00.000Z",
+      "kickoffLocal": null,
+      "kickoffUK": "Sun 06 Dec, 01:00",
+      "localDate": "2026-12-06",
+      "channels": [],
+      "broadcastGroups": [
+        {
+          "label": "Listed by source",
+          "channels": [
+            {
+              "name": "Wynn Records Network",
+              "url": null,
+              "logo": null
+            }
+          ]
+        }
+      ],
+      "source": {
+        "org": "Boxing",
+        "slug": "litzy-vazquez-stephanie-pineiro",
+        "name": "Litzy Vazquez- Stephanie Pineiro",
+        "dateUTC": "2026-12-06T01:00:00.000Z",
+        "dateOnly": "2026-12-05",
+        "venue": "Coliseo Ruben Rodriguez",
+        "city": "Bayamón, Puerto Rico",
+        "posterUrl": "https://photo.boxingscene.com/thumbnails/300x225/litzyvazquezstephaniepineiro.webp",
+        "posterAttribution": "Wynn Records Network",
+        "mainEventFighters": [
+          "Litzy Vazquez",
+          "Stephanie Pineiro"
+        ],
+        "bouts": [
+          {
+            "a": "Litzy Vazquez Ochoa",
+            "b": "Stephanie Pineiro"
+          },
+          {
+            "a": "Joshua Pagan",
+            "b": "Orlando Gonzalez"
+          },
+          {
+            "a": "Ashleyann Lozada",
+            "b": "Veronica Tosi"
+          }
+        ],
+        "broadcasts": [
+          "Wynn Records Network"
+        ]
+      },
+      "watchKey": "fights:Boxing|Litzy Vazquez|Stephanie Pineiro|2026-12-06"
+    },
+    {
+      "org": "MMA",
+      "eventName": "Braveheart 4",
+      "eventTag": "Braveheart 4 · Rothes Halls, Glenrothes, Scotland",
+      "homeTeam": null,
+      "awayTeam": null,
+      "cardTitle": "Braveheart 4",
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2026-12-05T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-05",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Braveheart-Promotions-Braveheart-4-115603",
+        "name": "Braveheart 4",
+        "dateUTC": null,
+        "dateOnly": "2026-12-05",
+        "venue": "Rothes Halls",
+        "city": "Glenrothes, Scotland",
+        "href": "/events/Braveheart-Promotions-Braveheart-4-115603",
+        "mainEventFighters": [],
+        "broadcasts": [],
+        "bouts": []
+      },
+      "watchKey": "fights:MMA|null|null|2026-12-05"
+    },
+    {
+      "org": "MMA",
+      "eventName": "RCC: Intro 41",
+      "eventTag": "RCC · RMK Martial Arts Academy, Yekaterinburg, Russia",
+      "homeTeam": "Khaibula Musalov",
+      "awayTeam": "Valery Myasnikov",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Abdulmalik Mugidinov v Nicholas Hwende",
+          "weightClass": null
+        },
+        {
+          "title": "Lucas Nascimento Nogueira v Timur Nagibin",
+          "weightClass": null
+        },
+        {
+          "title": "Samuil Shelest v Anatoliy Boyko",
+          "weightClass": null
+        },
+        {
+          "title": "Khalim Nazruloev v Romero Reis",
+          "weightClass": null
+        },
+        {
+          "title": "Artur Arutyunyan v Ivan Arkhipov",
+          "weightClass": null
+        },
+        {
+          "title": "Khabib Bulachov v Faiz Gulonov",
+          "weightClass": null
+        },
+        {
+          "title": "Artem Sheshokin v Alexander Nilov",
+          "weightClass": null
+        },
+        {
+          "title": "Rashid Khazbulatov v Nikita Salmin",
+          "weightClass": null
+        },
+        {
+          "title": "Sergey Balandin v Hurshed Mirzoyev",
+          "weightClass": null
+        },
+        {
+          "title": "Dmitriy Malygin v Asan Kalandarov",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-05T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-05",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-RCC-Intro-41-115544",
+        "name": "RCC: Intro 41",
+        "dateUTC": null,
+        "dateOnly": "2026-12-05",
+        "venue": "RMK Martial Arts Academy",
+        "city": "Yekaterinburg, Russia",
+        "href": "/events/RCC-Intro-41-115544",
+        "mainEventFighters": [
+          "Khaibula Musalov",
+          "Valery Myasnikov"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Abdulmalik Mugidinov",
+            "b": "Nicholas Hwende"
+          },
+          {
+            "a": "Lucas Nascimento Nogueira",
+            "b": "Timur Nagibin"
+          },
+          {
+            "a": "Samuil Shelest",
+            "b": "Anatoliy Boyko"
+          },
+          {
+            "a": "Khalim Nazruloev",
+            "b": "Romero Reis"
+          },
+          {
+            "a": "Artur Arutyunyan",
+            "b": "Ivan Arkhipov"
+          },
+          {
+            "a": "Khabib Bulachov",
+            "b": "Faiz Gulonov"
+          },
+          {
+            "a": "Artem Sheshokin",
+            "b": "Alexander Nilov"
+          },
+          {
+            "a": "Rashid Khazbulatov",
+            "b": "Nikita Salmin"
+          },
+          {
+            "a": "Sergey Balandin",
+            "b": "Hurshed Mirzoyev"
+          },
+          {
+            "a": "Dmitriy Malygin",
+            "b": "Asan Kalandarov"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Khaibula Musalov|Valery Myasnikov|2026-12-05"
+    },
+    {
+      "org": "MMA",
+      "eventName": "Oktagon 99: Aras vs. Flores",
+      "eventTag": "Oktagon 99 · Westfalenhalle, Dortmund, Germany",
+      "homeTeam": "Aras",
+      "awayTeam": "Flores",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Khalid Taha v Joao Pedro Saldanha",
+          "weightClass": null
+        },
+        {
+          "title": "Nicolaj Wagner v Patrick Vespaziani",
+          "weightClass": null
+        },
+        {
+          "title": "Tomas Ciganik v Altin Zenuni",
+          "weightClass": null
+        },
+        {
+          "title": "Abdullah Sultani v Ali Gunduz",
+          "weightClass": null
+        },
+        {
+          "title": "Matej Penaz v Jonathan Figueroa",
+          "weightClass": null
+        },
+        {
+          "title": "Iwan Tagner v Bedirhan Kabak",
+          "weightClass": null
+        },
+        {
+          "title": "Murat Tuysuz v Jan Stanovsky",
+          "weightClass": null
+        },
+        {
+          "title": "Adam Havran v Emir-Can Al",
+          "weightClass": null
+        },
+        {
+          "title": "Zinedine Elmehdi v Ahmad Chikh Mousa",
+          "weightClass": null
+        },
+        {
+          "title": "Harun Uzun v Aleksandar Stefanovic",
+          "weightClass": null
+        },
+        {
+          "title": "Tomas Holecek v Mohamed Eter",
+          "weightClass": null
+        },
+        {
+          "title": "Said Osmanov v Furkan Ugur",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-05T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-05",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Oktagon-MMA-Oktagon-99-Aras-vs-Flores-114299",
+        "name": "Oktagon 99: Aras vs. Flores",
+        "dateUTC": null,
+        "dateOnly": "2026-12-05",
+        "venue": "Westfalenhalle",
+        "city": "Dortmund, Germany",
+        "href": "/events/Oktagon-MMA-Oktagon-99-Aras-vs-Flores-114299",
+        "mainEventFighters": [
+          "Aras",
+          "Flores"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Khalid Taha",
+            "b": "Joao Pedro Saldanha"
+          },
+          {
+            "a": "Nicolaj Wagner",
+            "b": "Patrick Vespaziani"
+          },
+          {
+            "a": "Tomas Ciganik",
+            "b": "Altin Zenuni"
+          },
+          {
+            "a": "Abdullah Sultani",
+            "b": "Ali Gunduz"
+          },
+          {
+            "a": "Matej Penaz",
+            "b": "Jonathan Figueroa"
+          },
+          {
+            "a": "Iwan Tagner",
+            "b": "Bedirhan Kabak"
+          },
+          {
+            "a": "Murat Tuysuz",
+            "b": "Jan Stanovsky"
+          },
+          {
+            "a": "Adam Havran",
+            "b": "Emir-Can Al"
+          },
+          {
+            "a": "Zinedine Elmehdi",
+            "b": "Ahmad Chikh Mousa"
+          },
+          {
+            "a": "Harun Uzun",
+            "b": "Aleksandar Stefanovic"
+          },
+          {
+            "a": "Tomas Holecek",
+            "b": "Mohamed Eter"
+          },
+          {
+            "a": "Said Osmanov",
+            "b": "Furkan Ugur"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Aras|Flores|2026-12-05"
+    },
+    {
+      "org": "Boxing",
+      "eventName": "David Benavidez vs Michal Cieslak",
+      "eventTag": "Boxing · Glendale",
+      "homeTeam": "David Benavidez",
+      "awayTeam": "Michal Cieslak",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "Boxing",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2026-12-05T20:00:00.000Z",
+      "kickoffLocal": null,
+      "kickoffUK": "Sat 05 Dec, 20:00",
+      "localDate": "2026-12-05",
+      "channels": [],
+      "broadcastGroups": [
+        {
+          "label": "UK",
+          "channels": [
+            {
+              "name": "DAZN",
+              "url": "https://www.dazn.com/en-GB/",
+              "logo": "/logos/channels/dazn.com.png"
+            },
+            {
+              "name": "Prime Video PPV",
+              "url": "https://www.primevideo.com/",
+              "logo": null
+            }
+          ]
+        }
+      ],
+      "source": {
+        "org": "Boxing",
+        "slug": "gbn-david-benavidez-vs-michal-cieslak-2026-12-05",
+        "name": "David Benavidez vs Michal Cieslak",
+        "dateUTC": "2026-12-05T20:00:00.000Z",
+        "dateOnly": "2026-12-05",
+        "venue": null,
+        "city": "Glendale",
+        "mainEventFighters": [
+          "David Benavidez",
+          "Michal Cieslak"
+        ],
+        "bouts": [],
+        "broadcasts": [
+          "DAZN",
+          "Prime Video PPV"
+        ],
+        "broadcastMarkets": [
+          {
+            "market": "UK",
+            "name": "DAZN",
+            "url": "https://www.dazn.com/en-GB/",
+            "sourceUrl": "https://globalboxingnews.co.uk/events/david-benavidez-vs-michal-cieslak-2026-12-05"
+          },
+          {
+            "market": "UK",
+            "name": "Prime Video PPV",
+            "url": "https://www.primevideo.com/",
+            "sourceUrl": "https://globalboxingnews.co.uk/events/david-benavidez-vs-michal-cieslak-2026-12-05"
+          }
+        ],
+        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/david-benavidez-vs-michal-cieslak-2026-12-05"
+      },
+      "watchKey": "fights:Boxing|David Benavidez|Michal Cieslak|2026-12-05"
+    },
+    {
+      "org": "Boxing",
+      "eventName": "Conah Walker vs Alexis Rocha",
+      "eventTag": "Boxing · Wolverhampton",
+      "homeTeam": "Conah Walker",
+      "awayTeam": "Alexis Rocha",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "Boxing",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2026-12-05T20:00:00.000Z",
+      "kickoffLocal": null,
+      "kickoffUK": "Sat 05 Dec, 20:00",
+      "localDate": "2026-12-05",
+      "channels": [],
+      "broadcastGroups": [
+        {
+          "label": "UK",
+          "channels": [
+            {
+              "name": "DAZN",
+              "url": "https://www.dazn.com/en-GB/",
+              "logo": "/logos/channels/dazn.com.png"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "org": "Boxing",
+        "slug": "gbn-conah-walker-vs-alexis-rocha-2026-12-05",
+        "name": "Conah Walker vs Alexis Rocha",
+        "dateUTC": "2026-12-05T20:00:00.000Z",
+        "dateOnly": "2026-12-05",
+        "venue": null,
+        "city": "Wolverhampton",
+        "mainEventFighters": [
+          "Conah Walker",
+          "Alexis Rocha"
+        ],
+        "bouts": [],
+        "broadcasts": [
+          "DAZN"
+        ],
+        "broadcastMarkets": [
+          {
+            "market": "UK",
+            "name": "DAZN",
+            "url": "https://www.dazn.com/en-GB/",
+            "sourceUrl": "https://globalboxingnews.co.uk/events/conah-walker-vs-alexis-rocha-2026-12-05"
+          }
+        ],
+        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/conah-walker-vs-alexis-rocha-2026-12-05"
+      },
+      "watchKey": "fights:Boxing|Conah Walker|Alexis Rocha|2026-12-05"
+    },
+    {
       "org": "UFC",
       "eventName": "UFC Fight Night: Adesanya vs Kopylov",
       "eventTag": "UFC Fight Night · ANB Arena, Riyadh · 14-fight card · main card Sat 05 Dec, 18:00 UK",
@@ -5043,10 +5035,6 @@
       "orgLogo": null,
       "undercard": [
         {
-          "title": "Jonathan Caetano v Thiago Fernandes de Almeida",
-          "weightClass": null
-        },
-        {
           "title": "Reidney de Oliveira Campos v Ivan Santos",
           "weightClass": null
         },
@@ -5105,10 +5093,6 @@
         ],
         "broadcasts": [],
         "bouts": [
-          {
-            "a": "Jonathan Caetano",
-            "b": "Thiago Fernandes de Almeida"
-          },
           {
             "a": "Reidney de Oliveira Campos",
             "b": "Ivan Santos"
@@ -5273,26 +5257,7 @@
         ],
         "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/aaron-mckenna-vs-jevgenijs-aleksejevs-2026-12-04"
       },
-      "watchKey": "fights:Boxing|Aaron McKenna|Jevgenijs Aleksejevs|2026-12-04",
-      "replayGroups": [
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "Sky Sports Mix",
-              "logo": null,
-              "timeUK": "Sat 05 Dec, 09:00",
-              "airTimeUTC": "2026-12-05T09:00:00.000Z"
-            },
-            {
-              "name": "Sky Sports Mix",
-              "logo": null,
-              "timeUK": "Sat 05 Dec, 17:00",
-              "airTimeUTC": "2026-12-05T17:00:00.000Z"
-            }
-          ]
-        }
-      ]
+      "watchKey": "fights:Boxing|Aaron McKenna|Jevgenijs Aleksejevs|2026-12-04"
     },
     {
       "org": "MMA",
@@ -6026,346 +5991,9 @@
         ]
       },
       "watchKey": "fights:MMA|Shunki Mitsui|Jin Aoi|2026-11-22"
-    },
-    {
-      "org": "MMA",
-      "eventName": "KSW 123: Mircea vs. Held",
-      "eventTag": "KSW 123 · Netto Arena, Szczecin, Poland",
-      "homeTeam": "Mircea",
-      "awayTeam": "Held",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Marian Ziolkowski v Roman Szymanski",
-          "weightClass": null
-        },
-        {
-          "title": "Madars Bertholds-Fleminas v Mateusz Pawlik",
-          "weightClass": null
-        },
-        {
-          "title": "Kamil Szkaradek v Rogerio Bontorin",
-          "weightClass": null
-        },
-        {
-          "title": "Oleksandr Moisa v Wojciech Kawa",
-          "weightClass": null
-        },
-        {
-          "title": "Oskar Szczepaniak v Arbi Dzhambulatov",
-          "weightClass": null
-        },
-        {
-          "title": "Dominik Dyminski v Przemyslaw Gorny",
-          "weightClass": null
-        },
-        {
-          "title": "Maciej Kazieczko v Bohdan Danylko",
-          "weightClass": null
-        },
-        {
-          "title": "Alain Van De Merckt v Szymon Herrmann",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-11-21T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-11-21",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-KSW-123-Mircea-vs-Held-114428",
-        "name": "KSW 123: Mircea vs. Held",
-        "dateUTC": null,
-        "dateOnly": "2026-11-21",
-        "venue": "Netto Arena",
-        "city": "Szczecin, Poland",
-        "href": "/events/KSW-123-Mircea-vs-Held-114428",
-        "mainEventFighters": [
-          "Mircea",
-          "Held"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Marian Ziolkowski",
-            "b": "Roman Szymanski"
-          },
-          {
-            "a": "Madars Bertholds-Fleminas",
-            "b": "Mateusz Pawlik"
-          },
-          {
-            "a": "Kamil Szkaradek",
-            "b": "Rogerio Bontorin"
-          },
-          {
-            "a": "Oleksandr Moisa",
-            "b": "Wojciech Kawa"
-          },
-          {
-            "a": "Oskar Szczepaniak",
-            "b": "Arbi Dzhambulatov"
-          },
-          {
-            "a": "Dominik Dyminski",
-            "b": "Przemyslaw Gorny"
-          },
-          {
-            "a": "Maciej Kazieczko",
-            "b": "Bohdan Danylko"
-          },
-          {
-            "a": "Alain Van De Merckt",
-            "b": "Szymon Herrmann"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Mircea|Held|2026-11-21"
-    },
-    {
-      "org": "MMA",
-      "eventName": "Oktagon 98: Batfalsky vs. De Paepe",
-      "eventTag": "Oktagon 98 · Werk Arena, Třinec, Czech Republic",
-      "homeTeam": "Batfalsky",
-      "awayTeam": "De Paepe",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Veronika Smolkova v Ivana Petrovic",
-          "weightClass": null
-        },
-        {
-          "title": "Tomasz Mudroch v Jason Ponet",
-          "weightClass": null
-        },
-        {
-          "title": "Mateusz Janur v David Hosek",
-          "weightClass": null
-        },
-        {
-          "title": "Ondrej Raska v Ahmet Rasim Pala",
-          "weightClass": null
-        },
-        {
-          "title": "Patrik Sebek v Adrian Hamerski",
-          "weightClass": null
-        },
-        {
-          "title": "James Hendin v Sayed Murtaza Sadat",
-          "weightClass": null
-        },
-        {
-          "title": "Marta Sos v Michaela Hlavacikova",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-11-21T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-11-21",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-Oktagon-MMA-Oktagon-98-Batfalsky-vs-De-Paepe-114298",
-        "name": "Oktagon 98: Batfalsky vs. De Paepe",
-        "dateUTC": null,
-        "dateOnly": "2026-11-21",
-        "venue": "Werk Arena",
-        "city": "Třinec, Czech Republic",
-        "href": "/events/Oktagon-MMA-Oktagon-98-Batfalsky-vs-De-Paepe-114298",
-        "mainEventFighters": [
-          "Batfalsky",
-          "De Paepe"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Veronika Smolkova",
-            "b": "Ivana Petrovic"
-          },
-          {
-            "a": "Tomasz Mudroch",
-            "b": "Jason Ponet"
-          },
-          {
-            "a": "Mateusz Janur",
-            "b": "David Hosek"
-          },
-          {
-            "a": "Ondrej Raska",
-            "b": "Ahmet Rasim Pala"
-          },
-          {
-            "a": "Patrik Sebek",
-            "b": "Adrian Hamerski"
-          },
-          {
-            "a": "James Hendin",
-            "b": "Sayed Murtaza Sadat"
-          },
-          {
-            "a": "Marta Sos",
-            "b": "Michaela Hlavacikova"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Batfalsky|De Paepe|2026-11-21"
-    },
-    {
-      "org": "MMA",
-      "eventName": "Oktagon 98: Legierski vs. Buchinger",
-      "eventTag": "Oktagon 98 · Werk Arena, Třinec, Czech Republic",
-      "homeTeam": "Legierski",
-      "awayTeam": "Buchinger",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Jakub Batfalsky v Ayton De Paepe",
-          "weightClass": null
-        },
-        {
-          "title": "Veronika Smolkova v Ivana Petrovic",
-          "weightClass": null
-        },
-        {
-          "title": "Tomasz Mudroch v Jason Ponet",
-          "weightClass": null
-        },
-        {
-          "title": "David Hosek v Mateusz Janur",
-          "weightClass": null
-        },
-        {
-          "title": "Ondrej Raska v Ahmet Rasim Pala",
-          "weightClass": null
-        },
-        {
-          "title": "Dawid Smielowski v Arbi Mezhidov",
-          "weightClass": null
-        },
-        {
-          "title": "Patrik Sebek v Adrian Hamerski",
-          "weightClass": null
-        },
-        {
-          "title": "James Hendin v Sayed Murtaza Sadat",
-          "weightClass": null
-        },
-        {
-          "title": "Marta Sos v Michaela Hlavacikova",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-11-21T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-11-21",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-Oktagon-MMA-Oktagon-98-Legierski-vs-Buchinger-114298",
-        "name": "Oktagon 98: Legierski vs. Buchinger",
-        "dateUTC": null,
-        "dateOnly": "2026-11-21",
-        "venue": "Werk Arena",
-        "city": "Třinec, Czech Republic",
-        "href": "/events/Oktagon-MMA-Oktagon-98-Legierski-vs-Buchinger-114298",
-        "mainEventFighters": [
-          "Legierski",
-          "Buchinger"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Jakub Batfalsky",
-            "b": "Ayton De Paepe"
-          },
-          {
-            "a": "Veronika Smolkova",
-            "b": "Ivana Petrovic"
-          },
-          {
-            "a": "Tomasz Mudroch",
-            "b": "Jason Ponet"
-          },
-          {
-            "a": "David Hosek",
-            "b": "Mateusz Janur"
-          },
-          {
-            "a": "Ondrej Raska",
-            "b": "Ahmet Rasim Pala"
-          },
-          {
-            "a": "Dawid Smielowski",
-            "b": "Arbi Mezhidov"
-          },
-          {
-            "a": "Patrik Sebek",
-            "b": "Adrian Hamerski"
-          },
-          {
-            "a": "James Hendin",
-            "b": "Sayed Murtaza Sadat"
-          },
-          {
-            "a": "Marta Sos",
-            "b": "Michaela Hlavacikova"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Legierski|Buchinger|2026-11-21"
     }
   ],
   "replaySchedule": [
-    {
-      "airTimeUTC": "2026-12-05T09:00:00.000Z",
-      "endsAtUTC": "2026-12-05T13:00:00.000Z",
-      "timeUK": "Sat 05 Dec, 09:00",
-      "channel": {
-        "name": "Sky Sports Mix",
-        "logo": null
-      },
-      "market": "UK",
-      "watchKey": "fights:Boxing|Aaron McKenna|Jevgenijs Aleksejevs|2026-12-04",
-      "label": "Aaron McKenna vs Jevgenijs Aleksejevs",
-      "logos": [],
-      "sublabel": "Boxing · Fri 04 Dec, 20:00"
-    },
-    {
-      "airTimeUTC": "2026-12-05T17:00:00.000Z",
-      "endsAtUTC": "2026-12-05T21:00:00.000Z",
-      "timeUK": "Sat 05 Dec, 17:00",
-      "channel": {
-        "name": "Sky Sports Mix",
-        "logo": null
-      },
-      "market": "UK",
-      "watchKey": "fights:Boxing|Aaron McKenna|Jevgenijs Aleksejevs|2026-12-04",
-      "label": "Aaron McKenna vs Jevgenijs Aleksejevs",
-      "logos": [],
-      "sublabel": "Boxing · Fri 04 Dec, 20:00"
-    },
     {
       "airTimeUTC": "2026-12-06T23:00:00.000Z",
       "endsAtUTC": "2026-12-07T03:00:00.000Z",
@@ -6401,6 +6029,18 @@
       "market": "UK",
       "label": "Israel Adesanya v Sharabutdin Magomedov",
       "sublabel": "UFC"
+    },
+    {
+      "airTimeUTC": "2026-12-11T17:00:00.000Z",
+      "endsAtUTC": "2026-12-11T21:00:00.000Z",
+      "timeUK": "Fri 11 Dec, 17:00",
+      "channel": {
+        "name": "Sky Sports Mix",
+        "logo": null
+      },
+      "market": "UK",
+      "label": "Oshae Jones v Elia Carranza",
+      "sublabel": "MVP Boxing"
     }
   ]
 }

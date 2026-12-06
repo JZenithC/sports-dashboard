@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-05T19:34:51.646Z",
+  "generatedAt": "2026-12-06T19:34:50.947Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-06T19:33:27.310Z",
+        "totalEvents": 3,
+        "added": [],
+        "removed": [
+          "Cruz Azul vs Toluca (Liga MX) — Sat 05 Dec, 21:00",
+          "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 16:00"
+        ],
+        "channelsChanged": [],
+        "total": 3
+      },
       {
         "timestamp": "2026-12-05T19:33:05.472Z",
         "totalEvents": 5,
@@ -381,32 +392,16 @@
           "Tigres UANL vs América (Liga MX) — Sat 21 Nov, 21:00: [Azteca 7, Azteca Deportes App, Azteca Deportes Network, FOX One]"
         ],
         "total": 25
-      },
-      {
-        "timestamp": "2026-11-15T18:02:15.660Z",
-        "totalEvents": 18,
-        "added": [
-          "Defensa y Justicia vs Barracas Central (Liga Profesional de Fútbol) — Sat 21 Nov, 15:00",
-          "Palmeiras vs Flamengo (Campeonato Brasileiro Série A) — Sat 21 Nov, 16:30",
-          "Argentinos Juniors vs Independiente (Liga Profesional de Fútbol) — Sat 21 Nov, 17:00",
-          "Atlético Mineiro vs Boca Juniors (CONMEBOL Sudamericana) — Sat 21 Nov, 19:30",
-          "Santos Laguna vs Club León (Liga MX) — Sat 21 Nov, 17:00",
-          "Pachuca vs Toluca (Liga MX) — Sat 21 Nov, 17:00",
-          "Pumas UNAM vs Monterrey (Liga MX) — Sat 21 Nov, 19:00",
-          "Tigres UANL vs América (Liga MX) — Sat 21 Nov, 21:00",
-          "Athletico Paranaense vs Remo (Campeonato Brasileiro Série A) — Sun 22 Nov, 13:00"
-        ],
-        "removed": [
-          "Mirassol vs Atlético Mineiro (Campeonato Brasileiro Série A) — Sat 14 Nov, 18:30",
-          "Banfield vs Boca Juniors (Copa Argentina) — Sat 14 Nov, 19:00",
-          "Querétaro vs Monterrey (Liga MX) — Sat 14 Nov, 17:00",
-          "Chapecoense vs Vasco da Gama (Campeonato Brasileiro Série A) — Sat 14 Nov, 20:30"
-        ],
-        "channelsChanged": [],
-        "total": 18
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-06T19:34:02.159Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-05T19:33:36.934Z",
         "total": 0,
@@ -539,16 +534,26 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-15T18:02:53.754Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-06T19:34:50.946Z",
+        "total": 40,
+        "added": [
+          "Shooto: Torao 41 (2026-12-06)"
+        ],
+        "removed": [
+          "David Benavidez vs Michal Cieslak (2026-12-05)",
+          "Conah Walker vs Alexis Rocha (2026-12-05)",
+          "Oktagon 99: Aras vs. Flores (2026-12-05)",
+          "RCC: Intro 41 (2026-12-05)",
+          "Braveheart 4 (2026-12-05)",
+          "Litzy Vazquez- Stephanie Pineiro (2026-12-06)",
+          "Shooto: Torao 41 (2026-12-06)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-05T19:34:51.645Z",
         "total": 46,
@@ -820,24 +825,6 @@
         ],
         "removed": [
           "One Friday Fights 179 (2026-11-20)"
-        ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-15T18:04:33.101Z",
-        "total": 50,
-        "added": [
-          "One Friday Fights 179 (2026-11-20)",
-          "Aaron McKenna vs Jevgenijs Aleksejevs (2026-12-04)",
-          "UFC Fight Night: Rodriguez vs. Garcia (2027-01-16)",
-          "UFC Fight Night: Bonfim vs. Brady (2027-01-23)"
-        ],
-        "removed": [
-          "Carlos Adames vs Gerome Warburton (2026-11-14)",
-          "UFC 334: Gane vs. Hokit (2026-11-14)",
-          "Diego Pacheco-Darius Fulghum (2026-11-15)",
-          "One Friday Fights 179 (2026-11-20)",
-          "UFC Fight Night: Dallas (2027-01-16)"
         ],
         "channelsChanged": []
       }
