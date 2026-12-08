@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:52:53.238Z",
+  "generatedAt": "2026-12-08T22:43:10.628Z",
   "upcoming": [
     {
       "org": "Boxing",
@@ -112,6 +112,14 @@
         {
           "title": "Akram Nasri v Alain Ludovic Agoue",
           "weightClass": null
+        },
+        {
+          "title": "Alou Camara v Arthur Polidoro",
+          "weightClass": null
+        },
+        {
+          "title": "Steven Mendes Furtado v Kevin Czernik",
+          "weightClass": null
         }
       ],
       "poster": null,
@@ -167,6 +175,14 @@
           {
             "a": "Akram Nasri",
             "b": "Alain Ludovic Agoue"
+          },
+          {
+            "a": "Alou Camara",
+            "b": "Arthur Polidoro"
+          },
+          {
+            "a": "Steven Mendes Furtado",
+            "b": "Kevin Czernik"
           }
         ]
       },
@@ -346,7 +362,7 @@
     {
       "org": "UFC",
       "eventName": "UFC 335: Oliveira vs. Lopes",
-      "eventTag": "UFC 335 · T-Mobile Arena, Las Vegas · 12-fight card · main card Sun 13 Dec, 02:00 UK",
+      "eventTag": "UFC 335 · T-Mobile Arena, Las Vegas · 13-fight card · main card Sun 13 Dec, 02:00 UK",
       "homeTeam": "Charles Oliveira",
       "awayTeam": "Diego Lopes",
       "cardTitle": null,
@@ -362,6 +378,10 @@
         {
           "title": "Angela Hill v Shanelle Dyer",
           "weightClass": "W Strawweight"
+        },
+        {
+          "title": "John Yannis v Malcolm Wellmaker",
+          "weightClass": "Featherweight"
         },
         {
           "title": "Jacqueline Cavalcanti v Michelle Montague",
@@ -457,6 +477,11 @@
             "weightClass": "W Strawweight"
           },
           {
+            "a": "John Yannis",
+            "b": "Malcolm Wellmaker",
+            "weightClass": "Featherweight"
+          },
+          {
             "a": "Jacqueline Cavalcanti",
             "b": "Michelle Montague",
             "weightClass": "W Bantamweight"
@@ -508,7 +533,7 @@
           }
         ],
         "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
-        "boutCount": 12,
+        "boutCount": 13,
         "broadcasts": [
           "Paramount+"
         ]
@@ -1967,6 +1992,10 @@
         {
           "title": "Pavel Gordeev v Mohammad Heibati",
           "weightClass": null
+        },
+        {
+          "title": "Thiago Moises v Mehdi Dakaev",
+          "weightClass": null
         }
       ],
       "poster": null,
@@ -2046,6 +2075,10 @@
           {
             "a": "Pavel Gordeev",
             "b": "Mohammad Heibati"
+          },
+          {
+            "a": "Thiago Moises",
+            "b": "Mehdi Dakaev"
           }
         ]
       },
@@ -3301,7 +3334,7 @@
     {
       "org": "UFC",
       "eventName": "UFC Fight Night: Salkilld vs. Saint Denis",
-      "eventTag": "UFC Fight Night · Afterpay Arena, Sydney · 9-fight card · main card Sat 06 Feb, 22:00 UK",
+      "eventTag": "UFC Fight Night · Afterpay Arena, Sydney · 11-fight card · main card Sat 06 Feb, 22:00 UK",
       "homeTeam": "Benoît Saint Denis",
       "awayTeam": "Quillan Salkilld",
       "cardTitle": null,
@@ -3310,6 +3343,14 @@
       "orgName": "UFC",
       "orgLogo": "/logos/orgs/ufc.png",
       "undercard": [
+        {
+          "title": "Modestas Bukauskas v Jimmy Crute",
+          "weightClass": "Light Heavyweight"
+        },
+        {
+          "title": "Josiane Nunes v Nina Milošević",
+          "weightClass": "W Bantamweight"
+        },
         {
           "title": "Sam Patterson v Jonathan Micallef",
           "weightClass": "Welterweight"
@@ -3390,6 +3431,16 @@
         ],
         "bouts": [
           {
+            "a": "Modestas Bukauskas",
+            "b": "Jimmy Crute",
+            "weightClass": "Light Heavyweight"
+          },
+          {
+            "a": "Josiane Nunes",
+            "b": "Nina Milošević",
+            "weightClass": "W Bantamweight"
+          },
+          {
             "a": "Sam Patterson",
             "b": "Jonathan Micallef",
             "weightClass": "Welterweight"
@@ -3436,7 +3487,7 @@
           }
         ],
         "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
-        "boutCount": 9,
+        "boutCount": 11,
         "broadcasts": [
           "Paramount+"
         ]
@@ -5722,6 +5773,54 @@
       "market": "United States",
       "label": "UFC 269: Oliveira v Poirier",
       "sublabel": "UFC Reloaded"
+    },
+    {
+      "airTimeUTC": "2026-12-10T05:00:00.000Z",
+      "endsAtUTC": "2026-12-10T05:30:00.000Z",
+      "timeUK": "Thu 10 Dec, 05:00",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "Oliveira v Chandler",
+      "sublabel": "UFC - The Walk"
+    },
+    {
+      "airTimeUTC": "2026-12-10T05:30:00.000Z",
+      "endsAtUTC": "2026-12-10T06:30:00.000Z",
+      "timeUK": "Thu 10 Dec, 05:30",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "Oliveira v Chandler 2",
+      "sublabel": "UFC Main Events"
+    },
+    {
+      "airTimeUTC": "2026-12-10T09:30:00.000Z",
+      "endsAtUTC": "2026-12-10T10:00:00.000Z",
+      "timeUK": "Thu 10 Dec, 09:30",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "Oliveira v Chandler",
+      "sublabel": "UFC - The Walk"
+    },
+    {
+      "airTimeUTC": "2026-12-10T10:00:00.000Z",
+      "endsAtUTC": "2026-12-10T11:00:00.000Z",
+      "timeUK": "Thu 10 Dec, 10:00",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "Oliviera v Chandler 2",
+      "sublabel": "UFC Main Event"
     },
     {
       "airTimeUTC": "2026-12-11T17:00:00.000Z",

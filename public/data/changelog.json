@@ -1,5 +1,16 @@
 [
   {
+    "timestamp": "2026-12-08T22:41:36.046Z",
+    "totalEvents": 4,
+    "added": [
+      "Rosario Central vs River Plate (Liga Profesional de Fútbol) — Sat 12 Dec, 19:00"
+    ],
+    "removed": [],
+    "channelsChanged": [
+      "Cruz Azul vs Chivas Guadalajara (Liga MX) — Thu 10 Dec, 20:00: [Azteca 7, Azteca Deportes App, Azteca Deportes Network, Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium, aztecadeportes.com]"
+    ]
+  },
+  {
     "timestamp": "2026-12-08T00:49:59.465Z",
     "totalEvents": 3,
     "added": [
@@ -46,24 +57,5 @@
       "Rosario Central vs Boca Juniors (Liga Profesional de Fútbol) — Sun 06 Dec, 22:00: [Disney+ Premium, ESPN 3, ESPN Premium, Fanatiz (Míralo en vivo), TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]",
       "Chivas Guadalajara vs Monterrey (Liga MX) — Sun 06 Dec, 20:07: [Amazon Prime Video (Míralo en vivo), FOX, FOX One]"
     ]
-  },
-  {
-    "timestamp": "2026-12-03T13:54:04.289Z",
-    "totalEvents": 6,
-    "added": [],
-    "removed": [
-      "Grêmio vs Mirassol (Campeonato Brasileiro Série A) — Wed 02 Dec, 18:30",
-      "Boca Juniors vs Platense (Copa Argentina) — Wed 02 Dec, 20:00",
-      "Flamengo vs Chapecoense (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-      "Bahía vs Atlético Mineiro (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-      "Santos vs Botafogo (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-      "Vasco da Gama vs Vitória (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-      "Palmeiras vs Coritiba (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-      "Red Bull Bragantino vs Fluminense (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-      "Athletico Paranaense vs São Paulo (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-      "Cruzeiro vs Internacional (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-      "Toluca vs Cruz Azul (Liga MX) — Wed 02 Dec, 20:00"
-    ],
-    "channelsChanged": []
   }
 ]

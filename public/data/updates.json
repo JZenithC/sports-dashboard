@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-12-08T00:52:53.239Z",
+  "generatedAt": "2026-12-08T22:43:10.629Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-08T22:41:36.046Z",
+        "totalEvents": 4,
+        "added": [
+          "Rosario Central vs River Plate (Liga Profesional de Fútbol) — Sat 12 Dec, 19:00"
+        ],
+        "removed": [],
+        "channelsChanged": [
+          "Cruz Azul vs Chivas Guadalajara (Liga MX) — Thu 10 Dec, 20:00: [Azteca 7, Azteca Deportes App, Azteca Deportes Network, Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium, aztecadeportes.com]"
+        ],
+        "total": 4
+      },
       {
         "timestamp": "2026-12-08T00:49:59.465Z",
         "totalEvents": 3,
@@ -381,17 +393,16 @@
           "Gimnasia y Esgrima La Plata vs Newell's Old Boys (Liga Profesional de Fútbol) — Mon 23 Nov, 17:00: [Fanatiz (Míralo en vivo), TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]"
         ],
         "total": 35
-      },
-      {
-        "timestamp": "2026-11-17T20:04:00.128Z",
-        "totalEvents": 25,
-        "added": [],
-        "removed": [],
-        "channelsChanged": [],
-        "total": 25
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-08T22:42:11.955Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-08T00:50:30.994Z",
         "total": 0,
@@ -524,16 +535,16 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-17T20:04:29.795Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-08T22:43:10.629Z",
+        "total": 38,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-08T00:52:53.239Z",
         "total": 38,
@@ -812,13 +823,6 @@
           "ACA Young Eagles 70 (2026-11-19)",
           "Deep: 135 Impact (2026-12-13)"
         ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-17T20:05:20.820Z",
-        "total": 53,
-        "added": [],
-        "removed": [],
         "channelsChanged": []
       }
     ]
