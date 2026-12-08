@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:33:29.173Z",
+  "generatedAt": "2026-12-08T00:50:02.799Z",
   "tables": [
     {
       "competition": "Campeonato Brasileiro Série A",
@@ -2362,9 +2362,9 @@
                 "gremio",
                 "palmeiras"
               ],
-              "score": null,
-              "date": "2026-12-06",
-              "winner": null
+              "score": "1-2",
+              "date": null,
+              "winner": "Palmeiras"
             }
           ]
         }

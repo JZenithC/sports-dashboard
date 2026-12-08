@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-06T19:34:50.947Z",
+  "generatedAt": "2026-12-08T00:52:53.239Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-08T00:49:59.465Z",
+        "totalEvents": 3,
+        "added": [
+          "Cruz Azul vs Chivas Guadalajara (Liga MX) — Thu 10 Dec, 20:00",
+          "River Plate vs Rosario Central (Liga Profesional de Fútbol) — Sat 12 Dec, 18:00",
+          "Chivas Guadalajara vs Cruz Azul (Liga MX) — Sun 13 Dec, 20:07"
+        ],
+        "removed": [
+          "River Plate vs Independiente (Liga Profesional de Fútbol) — Sun 06 Dec, 19:00",
+          "Rosario Central vs Boca Juniors (Liga Profesional de Fútbol) — Sun 06 Dec, 22:00",
+          "Chivas Guadalajara vs Monterrey (Liga MX) — Sun 06 Dec, 20:07"
+        ],
+        "channelsChanged": [],
+        "total": 3
+      },
       {
         "timestamp": "2026-12-06T19:33:27.310Z",
         "totalEvents": 3,
@@ -373,28 +389,16 @@
         "removed": [],
         "channelsChanged": [],
         "total": 25
-      },
-      {
-        "timestamp": "2026-11-16T21:17:39.969Z",
-        "totalEvents": 25,
-        "added": [
-          "Fluminense vs Mirassol (Campeonato Brasileiro Série A) — Sun 22 Nov, 15:30",
-          "Rosario Central vs Gimnasia y Esgrima de Mendoza (Liga Profesional de Fútbol) — Sun 22 Nov, 16:00",
-          "River Plate vs Lanús (Liga Profesional de Fútbol) — Sun 22 Nov, 19:00",
-          "Chivas Guadalajara vs Cruz Azul (Liga MX) — Sun 22 Nov, 17:07",
-          "Instituto (Córdoba) vs Huracán (Liga Profesional de Fútbol) — Sun 22 Nov, 22:00",
-          "Querétaro vs Necaxa (Liga MX) — Sun 22 Nov, 19:00",
-          "Gimnasia y Esgrima La Plata vs Newell's Old Boys (Liga Profesional de Fútbol) — Mon 23 Nov, 17:00"
-        ],
-        "removed": [],
-        "channelsChanged": [
-          "FC Juárez vs Atlas (Liga MX) — Fri 20 Nov, 21:00: [Azteca 7, Azteca Deportes App, Azteca Deportes Network, FOX, FOX One]",
-          "Tigres UANL vs América (Liga MX) — Sat 21 Nov, 21:00: [Azteca 7, Azteca Deportes App, Azteca Deportes Network, FOX One]"
-        ],
-        "total": 25
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-08T00:50:30.994Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-06T19:34:02.159Z",
         "total": 0,
@@ -527,16 +531,19 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-16T21:18:15.530Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-08T00:52:53.239Z",
+        "total": 38,
+        "added": [],
+        "removed": [
+          "Shooto: Torao 41 (2026-12-06)",
+          "Fury Fighting Championship 126 (2026-12-06)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-06T19:34:50.946Z",
         "total": 40,
@@ -812,20 +819,6 @@
         "total": 53,
         "added": [],
         "removed": [],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-16T21:19:28.568Z",
-        "total": 53,
-        "added": [
-          "One Friday Fights 179 (2026-11-20)",
-          "One Friday Fights 180 (2026-11-27)",
-          "One Friday Fights 182 (2026-12-11)",
-          "UFC Fight Night: Pyfer vs. Nickal (2027-02-13)"
-        ],
-        "removed": [
-          "One Friday Fights 179 (2026-11-20)"
-        ],
         "channelsChanged": []
       }
     ]
