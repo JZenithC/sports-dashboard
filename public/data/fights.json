@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:43:10.628Z",
+  "generatedAt": "2026-12-10T01:49:36.201Z",
   "upcoming": [
     {
       "org": "Boxing",
@@ -90,7 +90,7 @@
           "weightClass": null
         },
         {
-          "title": "Assita Ouattara v Ghita Chafik",
+          "title": "Assita Ouattara v Jaylane Rebeka Valente",
           "weightClass": null
         },
         {
@@ -154,7 +154,7 @@
           },
           {
             "a": "Assita Ouattara",
-            "b": "Ghita Chafik"
+            "b": "Jaylane Rebeka Valente"
           },
           {
             "a": "Andrii Misiuk",
@@ -910,19 +910,23 @@
           "weightClass": null
         },
         {
+          "title": "Dzhamal Mavliudov v Justice Cochran",
+          "weightClass": null
+        },
+        {
           "title": "Artur Gadzhikhanov v Jacob Wiggins",
           "weightClass": null
         },
         {
-          "title": "David Goldenberg v Carter Beekman",
+          "title": "Adrian Lyons-Lopez v Trever Devestern",
+          "weightClass": null
+        },
+        {
+          "title": "Sidney Blackwood III v Hadxian King",
           "weightClass": null
         },
         {
           "title": "Alberto Romo v Michael Jamiyandorj",
-          "weightClass": null
-        },
-        {
-          "title": "Adrian Lyons-Lopez v Oleg Mikhov",
           "weightClass": null
         }
       ],
@@ -969,20 +973,24 @@
             "b": "Luther Egerson"
           },
           {
+            "a": "Dzhamal Mavliudov",
+            "b": "Justice Cochran"
+          },
+          {
             "a": "Artur Gadzhikhanov",
             "b": "Jacob Wiggins"
           },
           {
-            "a": "David Goldenberg",
-            "b": "Carter Beekman"
+            "a": "Adrian Lyons-Lopez",
+            "b": "Trever Devestern"
+          },
+          {
+            "a": "Sidney Blackwood III",
+            "b": "Hadxian King"
           },
           {
             "a": "Alberto Romo",
             "b": "Michael Jamiyandorj"
-          },
-          {
-            "a": "Adrian Lyons-Lopez",
-            "b": "Oleg Mikhov"
           }
         ]
       },
@@ -1118,7 +1126,7 @@
           "weightClass": "Featherweight"
         },
         {
-          "title": "Jan Cieplowski v Mauricio Partida",
+          "title": "Luciano Pereira v Mauricio Partida",
           "weightClass": null
         },
         {
@@ -1222,7 +1230,7 @@
             "weightClass": "Featherweight"
           },
           {
-            "a": "Jan Cieplowski",
+            "a": "Luciano Pereira",
             "b": "Mauricio Partida",
             "weightClass": null
           },
@@ -1424,10 +1432,6 @@
           "weightClass": null
         },
         {
-          "title": "Daniel Tarchila v Michal Domin",
-          "weightClass": null
-        },
-        {
           "title": "Dawid Kuczmarski v Adam Niedzwiedz",
           "weightClass": null
         },
@@ -1436,7 +1440,15 @@
           "weightClass": null
         },
         {
-          "title": "Cyprian Wieczorek v Karol Durszlewicz",
+          "title": "Daniel Tarchila v Michal Domin",
+          "weightClass": null
+        },
+        {
+          "title": "Nazariy Yuriv v Karol Durszlewicz",
+          "weightClass": null
+        },
+        {
+          "title": "Grzegorz Kowalski v Jakub Cichowicz",
           "weightClass": null
         }
       ],
@@ -1483,10 +1495,6 @@
             "b": "Oleksii Polishchuk"
           },
           {
-            "a": "Daniel Tarchila",
-            "b": "Michal Domin"
-          },
-          {
             "a": "Dawid Kuczmarski",
             "b": "Adam Niedzwiedz"
           },
@@ -1495,8 +1503,16 @@
             "b": "Aleksander Winiarski"
           },
           {
-            "a": "Cyprian Wieczorek",
+            "a": "Daniel Tarchila",
+            "b": "Michal Domin"
+          },
+          {
+            "a": "Nazariy Yuriv",
             "b": "Karol Durszlewicz"
+          },
+          {
+            "a": "Grzegorz Kowalski",
+            "b": "Jakub Cichowicz"
           }
         ]
       },
@@ -1962,7 +1978,7 @@
           "weightClass": null
         },
         {
-          "title": "Alexander Grozin v Saifullah Dzhabrailov",
+          "title": "Alexander Grozin v Shamil Basaev",
           "weightClass": null
         },
         {
@@ -2046,7 +2062,7 @@
           },
           {
             "a": "Alexander Grozin",
-            "b": "Saifullah Dzhabrailov"
+            "b": "Shamil Basaev"
           },
           {
             "a": "Magomed Sardalov",
@@ -2335,6 +2351,10 @@
       "orgLogo": null,
       "undercard": [
         {
+          "title": "Ivan Buchinger v Gokhan Aksu",
+          "weightClass": null
+        },
+        {
           "title": "Karlos Vemola v Tomasz Narkun",
           "weightClass": null
         },
@@ -2377,6 +2397,10 @@
         ],
         "broadcasts": [],
         "bouts": [
+          {
+            "a": "Ivan Buchinger",
+            "b": "Gokhan Aksu"
+          },
           {
             "a": "Karlos Vemola",
             "b": "Tomasz Narkun"
@@ -3507,8 +3531,8 @@
       "orgLogo": "/logos/orgs/ufc.png",
       "undercard": [
         {
-          "title": "TBA v Opponent TBA",
-          "weightClass": null
+          "title": "Ryan Loder v Cezary Oleksiejczuk",
+          "weightClass": "Middleweight"
         }
       ],
       "poster": null,
@@ -3558,9 +3582,9 @@
         ],
         "bouts": [
           {
-            "a": "TBA",
-            "b": "Opponent TBA",
-            "weightClass": null
+            "a": "Ryan Loder",
+            "b": "Cezary Oleksiejczuk",
+            "weightClass": "Middleweight"
           },
           {
             "a": "Joe Pyfer",
@@ -5739,81 +5763,45 @@
   ],
   "replaySchedule": [
     {
-      "airTimeUTC": "2026-12-09T02:30:00.000Z",
-      "endsAtUTC": "2026-12-09T06:30:00.000Z",
-      "timeUK": "Wed 09 Dec, 02:30",
+      "airTimeUTC": "2026-12-10T17:00:00.000Z",
+      "endsAtUTC": "2026-12-10T18:30:00.000Z",
+      "timeUK": "Thu 10 Dec, 17:00",
       "channel": {
-        "name": "TNT Sports 2",
-        "logo": "/logos/channels/tntsports.co.uk.png"
+        "name": "Fight Network",
+        "logo": "/logos/channels/fightnetwork.com.jpg"
       },
-      "market": "UK",
-      "label": "Israel Adesanya v Sharabutdin Magomedov",
-      "sublabel": "UFC"
+      "market": "Canada",
+      "label": "180: Chael Sonnen v Wanderlei Silva",
+      "sublabel": "Bellator MMA"
     },
     {
-      "airTimeUTC": "2026-12-09T05:00:00.000Z",
-      "endsAtUTC": "2026-12-09T08:00:00.000Z",
-      "timeUK": "Wed 09 Dec, 05:00",
+      "airTimeUTC": "2026-12-11T03:00:00.000Z",
+      "endsAtUTC": "2026-12-11T04:00:00.000Z",
+      "timeUK": "Fri 11 Dec, 03:00",
       "channel": {
-        "name": "CBS Sports Network",
-        "logo": "/logos/channels/cbssports.com.png"
+        "name": "Fight Network",
+        "logo": "/logos/channels/fightnetwork.com.jpg"
       },
-      "market": "United States",
-      "label": "UFC 256: Figueiredo v Moreno",
-      "sublabel": "UFC Reloaded"
+      "market": "Canada",
+      "label": "Richardson v Oxendine Prelims",
+      "sublabel": "BKFC Fight Night Myrtle Beach: Richardso"
     },
     {
-      "airTimeUTC": "2026-12-09T08:00:00.000Z",
-      "endsAtUTC": "2026-12-09T11:00:00.000Z",
-      "timeUK": "Wed 09 Dec, 08:00",
+      "airTimeUTC": "2026-12-11T04:00:00.000Z",
+      "endsAtUTC": "2026-12-11T07:00:00.000Z",
+      "timeUK": "Fri 11 Dec, 04:00",
       "channel": {
-        "name": "CBS Sports Network",
-        "logo": "/logos/channels/cbssports.com.png"
+        "name": "Fight Network",
+        "logo": "/logos/channels/fightnetwork.com.jpg"
       },
-      "market": "United States",
-      "label": "UFC 269: Oliveira v Poirier",
-      "sublabel": "UFC Reloaded"
+      "market": "Canada",
+      "label": "Richardson v Oxendine",
+      "sublabel": "BKFC Fight Night Myrtle Beach: Richardso"
     },
     {
-      "airTimeUTC": "2026-12-10T05:00:00.000Z",
-      "endsAtUTC": "2026-12-10T05:30:00.000Z",
-      "timeUK": "Thu 10 Dec, 05:00",
-      "channel": {
-        "name": "CBS Sports Network",
-        "logo": "/logos/channels/cbssports.com.png"
-      },
-      "market": "United States",
-      "label": "Oliveira v Chandler",
-      "sublabel": "UFC - The Walk"
-    },
-    {
-      "airTimeUTC": "2026-12-10T05:30:00.000Z",
-      "endsAtUTC": "2026-12-10T06:30:00.000Z",
-      "timeUK": "Thu 10 Dec, 05:30",
-      "channel": {
-        "name": "CBS Sports Network",
-        "logo": "/logos/channels/cbssports.com.png"
-      },
-      "market": "United States",
-      "label": "Oliveira v Chandler 2",
-      "sublabel": "UFC Main Events"
-    },
-    {
-      "airTimeUTC": "2026-12-10T09:30:00.000Z",
-      "endsAtUTC": "2026-12-10T10:00:00.000Z",
-      "timeUK": "Thu 10 Dec, 09:30",
-      "channel": {
-        "name": "CBS Sports Network",
-        "logo": "/logos/channels/cbssports.com.png"
-      },
-      "market": "United States",
-      "label": "Oliveira v Chandler",
-      "sublabel": "UFC - The Walk"
-    },
-    {
-      "airTimeUTC": "2026-12-10T10:00:00.000Z",
-      "endsAtUTC": "2026-12-10T11:00:00.000Z",
-      "timeUK": "Thu 10 Dec, 10:00",
+      "airTimeUTC": "2026-12-11T09:00:00.000Z",
+      "endsAtUTC": "2026-12-11T10:00:00.000Z",
+      "timeUK": "Fri 11 Dec, 09:00",
       "channel": {
         "name": "CBS Sports Network",
         "logo": "/logos/channels/cbssports.com.png"

@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-10T01:48:11.919Z",
+    "totalEvents": 4,
+    "added": [],
+    "removed": [],
+    "channelsChanged": [
+      "Rosario Central vs River Plate (Liga Profesional de Fútbol) — Sat 12 Dec, 19:00: [Disney+ Premium, ESPN 2, ESPN Premium, TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]"
+    ]
+  },
+  {
     "timestamp": "2026-12-08T22:41:36.046Z",
     "totalEvents": 4,
     "added": [
@@ -42,20 +51,6 @@
     "removed": [],
     "channelsChanged": [
       "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 16:00: [Amazon Prime Video (Ver en vivo), DGO, DSports (610/1610), Disney+ Premium, ESPN 2, Globo Internacional, Paramount+]"
-    ]
-  },
-  {
-    "timestamp": "2026-12-04T19:56:56.384Z",
-    "totalEvents": 5,
-    "added": [],
-    "removed": [
-      "Monterrey vs Chivas Guadalajara (Liga MX) — Thu 03 Dec, 21:00"
-    ],
-    "channelsChanged": [
-      "Cruz Azul vs Toluca (Liga MX) — Sat 05 Dec, 21:00: [Azteca 7, Azteca Deportes App, Azteca Deportes Network, Canal 5, Disney+ Premium, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
-      "River Plate vs Independiente (Liga Profesional de Fútbol) — Sun 06 Dec, 19:00: [Disney+ Premium, ESPN 3, ESPN Premium, Fanatiz (Míralo en vivo), TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]",
-      "Rosario Central vs Boca Juniors (Liga Profesional de Fútbol) — Sun 06 Dec, 22:00: [Disney+ Premium, ESPN 3, ESPN Premium, Fanatiz (Míralo en vivo), TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]",
-      "Chivas Guadalajara vs Monterrey (Liga MX) — Sun 06 Dec, 20:07: [Amazon Prime Video (Míralo en vivo), FOX, FOX One]"
     ]
   }
 ]
