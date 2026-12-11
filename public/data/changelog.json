@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-11T04:49:05.472Z",
+    "totalEvents": 3,
+    "added": [],
+    "removed": [
+      "Cruz Azul vs Chivas Guadalajara (Liga MX) — Thu 10 Dec, 20:00"
+    ],
+    "channelsChanged": []
+  },
+  {
     "timestamp": "2026-12-10T01:48:11.919Z",
     "totalEvents": 4,
     "added": [],
@@ -43,14 +52,5 @@
       "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 16:00"
     ],
     "channelsChanged": []
-  },
-  {
-    "timestamp": "2026-12-05T19:33:05.472Z",
-    "totalEvents": 5,
-    "added": [],
-    "removed": [],
-    "channelsChanged": [
-      "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 16:00: [Amazon Prime Video (Ver en vivo), DGO, DSports (610/1610), Disney+ Premium, ESPN 2, Globo Internacional, Paramount+]"
-    ]
   }
 ]
