@@ -1,240 +1,6 @@
 {
-  "generatedAt": "2026-12-11T04:50:22.371Z",
+  "generatedAt": "2026-12-12T04:35:14.496Z",
   "upcoming": [
-    {
-      "org": "Boxing",
-      "eventName": "Tyson Fury-Anthony Joshua",
-      "eventTag": "Boxing · Principality Stadium, Cardiff, United Kingdom",
-      "homeTeam": "Tyson Fury",
-      "awayTeam": "Anthony Joshua",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": {
-        "src": "/logos/posters/2029108f28bd70cf9236.webp",
-        "attribution": "Netflix"
-      },
-      "kickoffUTC": "2026-12-11T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-11",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "Netflix",
-              "url": "https://www.netflix.com/",
-              "logo": null
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "tyson-fury-anthony-joshua",
-        "name": "Tyson Fury-Anthony Joshua",
-        "dateUTC": null,
-        "dateOnly": "2026-12-11",
-        "venue": "Principality Stadium",
-        "city": "Cardiff, United Kingdom",
-        "posterUrl": "https://photo.boxingscene.com/thumbnails/300x225/tysonfuryanthonyjoshuaartwork1.webp",
-        "posterAttribution": "Netflix",
-        "mainEventFighters": [
-          "Tyson Fury",
-          "Anthony Joshua"
-        ],
-        "bouts": [
-          {
-            "a": "Tyson Fury",
-            "b": "Anthony Joshua"
-          }
-        ],
-        "broadcasts": [
-          "Netflix"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "UK",
-            "name": "Netflix",
-            "url": "https://www.netflix.com/",
-            "sourceUrl": "https://globalboxingnews.co.uk/events/tyson-fury-vs-anthony-joshua-2026-12-11"
-          }
-        ],
-        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/tyson-fury-vs-anthony-joshua-2026-12-11"
-      },
-      "watchKey": "fights:Boxing|Tyson Fury|Anthony Joshua|2026-12-11"
-    },
-    {
-      "org": "MMA",
-      "eventName": "ARES 46: Barboza vs. Bakhouche-Chareuf",
-      "eventTag": "ARES 46 · Adidas Arena, Paris, France",
-      "homeTeam": "Alexis Nicolas",
-      "awayTeam": "Bilal Bakhouche-Chareuf",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Jade Jorand v Noelle Grandjean",
-          "weightClass": null
-        },
-        {
-          "title": "Bogdan Ozdoev v Axel Djarallah",
-          "weightClass": null
-        },
-        {
-          "title": "Assita Ouattara v Jaylane Rebeka Valente",
-          "weightClass": null
-        },
-        {
-          "title": "Andrii Misiuk v Giresse Cabral Tsague",
-          "weightClass": null
-        },
-        {
-          "title": "Maria Guedez Jr. v Natasa Pazarioti",
-          "weightClass": null
-        },
-        {
-          "title": "Ale Joseph v Khamzat Akhmadov",
-          "weightClass": null
-        },
-        {
-          "title": "Alou Camara v Arthur Polidoro",
-          "weightClass": null
-        },
-        {
-          "title": "Akram Nasri v Alain Ludovic Agoue",
-          "weightClass": null
-        },
-        {
-          "title": "Steven Mendes Furtado v Kevin Czernik",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-11T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-11",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-ARES-46-Barboza-vs-BakhoucheChareuf-114552",
-        "name": "ARES 46: Barboza vs. Bakhouche-Chareuf",
-        "dateUTC": null,
-        "dateOnly": "2026-12-11",
-        "venue": "Adidas Arena",
-        "city": "Paris, France",
-        "href": "/events/ARES-46-Barboza-vs-BakhoucheChareuf-114552",
-        "mainEventFighters": [
-          "Alexis Nicolas",
-          "Bilal Bakhouche-Chareuf"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Jade Jorand",
-            "b": "Noelle Grandjean"
-          },
-          {
-            "a": "Bogdan Ozdoev",
-            "b": "Axel Djarallah"
-          },
-          {
-            "a": "Assita Ouattara",
-            "b": "Jaylane Rebeka Valente"
-          },
-          {
-            "a": "Andrii Misiuk",
-            "b": "Giresse Cabral Tsague"
-          },
-          {
-            "a": "Maria Guedez Jr.",
-            "b": "Natasa Pazarioti"
-          },
-          {
-            "a": "Ale Joseph",
-            "b": "Khamzat Akhmadov"
-          },
-          {
-            "a": "Alou Camara",
-            "b": "Arthur Polidoro"
-          },
-          {
-            "a": "Akram Nasri",
-            "b": "Alain Ludovic Agoue"
-          },
-          {
-            "a": "Steven Mendes Furtado",
-            "b": "Kevin Czernik"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Alexis Nicolas|Bilal Bakhouche-Chareuf|2026-12-11"
-    },
-    {
-      "org": "MMA",
-      "eventName": "One Friday Fights 182",
-      "eventTag": "One Friday Fights 182 · Lumpinee Boxing Stadium, Bangkok, Thailand",
-      "homeTeam": "Kai Tang",
-      "awayTeam": "Enkh-Orgil Baatarkhuu",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Rasul Rahimov v Moses Mokhari",
-          "weightClass": null
-        },
-        {
-          "title": "A'Keitheon Whitner v Riku Kurumada",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-11T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-11",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-One-Championship-One-Friday-Fights-182-115392",
-        "name": "One Friday Fights 182",
-        "dateUTC": null,
-        "dateOnly": "2026-12-11",
-        "venue": "Lumpinee Boxing Stadium",
-        "city": "Bangkok, Thailand",
-        "href": "/events/One-Championship-One-Friday-Fights-182-115392",
-        "mainEventFighters": [
-          "Kai Tang",
-          "Enkh-Orgil Baatarkhuu"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Rasul Rahimov",
-            "b": "Moses Mokhari"
-          },
-          {
-            "a": "A'Keitheon Whitner",
-            "b": "Riku Kurumada"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Kai Tang|Enkh-Orgil Baatarkhuu|2026-12-11"
-    },
     {
       "org": "Boxing",
       "eventName": "Michel Soro vs George Liddard",
@@ -381,7 +147,7 @@
         },
         {
           "title": "Junior Tafa v Quentin Pasley",
-          "weightClass": "Light Heavyweight"
+          "weightClass": "Catch Weight"
         },
         {
           "title": "Chris Gutierrez v Cody Haddon",
@@ -481,7 +247,7 @@
           {
             "a": "Junior Tafa",
             "b": "Quentin Pasley",
-            "weightClass": "Light Heavyweight"
+            "weightClass": "Catch Weight"
           },
           {
             "a": "Chris Gutierrez",
@@ -3924,6 +3690,240 @@
   ],
   "recent": [
     {
+      "org": "Boxing",
+      "eventName": "Tyson Fury-Anthony Joshua",
+      "eventTag": "Boxing · Principality Stadium, Cardiff, United Kingdom",
+      "homeTeam": "Tyson Fury",
+      "awayTeam": "Anthony Joshua",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "Boxing",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": {
+        "src": "/logos/posters/2029108f28bd70cf9236.webp",
+        "attribution": "Netflix"
+      },
+      "kickoffUTC": "2026-12-11T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-11",
+      "channels": [],
+      "broadcastGroups": [
+        {
+          "label": "UK",
+          "channels": [
+            {
+              "name": "Netflix",
+              "url": "https://www.netflix.com/",
+              "logo": null
+            }
+          ]
+        }
+      ],
+      "source": {
+        "org": "Boxing",
+        "slug": "tyson-fury-anthony-joshua",
+        "name": "Tyson Fury-Anthony Joshua",
+        "dateUTC": null,
+        "dateOnly": "2026-12-11",
+        "venue": "Principality Stadium",
+        "city": "Cardiff, United Kingdom",
+        "posterUrl": "https://photo.boxingscene.com/thumbnails/300x225/tysonfuryanthonyjoshuaartwork1.webp",
+        "posterAttribution": "Netflix",
+        "mainEventFighters": [
+          "Tyson Fury",
+          "Anthony Joshua"
+        ],
+        "bouts": [
+          {
+            "a": "Tyson Fury",
+            "b": "Anthony Joshua"
+          }
+        ],
+        "broadcasts": [
+          "Netflix"
+        ],
+        "broadcastMarkets": [
+          {
+            "market": "UK",
+            "name": "Netflix",
+            "url": "https://www.netflix.com/",
+            "sourceUrl": "https://globalboxingnews.co.uk/events/tyson-fury-vs-anthony-joshua-2026-12-11"
+          }
+        ],
+        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/tyson-fury-vs-anthony-joshua-2026-12-11"
+      },
+      "watchKey": "fights:Boxing|Tyson Fury|Anthony Joshua|2026-12-11"
+    },
+    {
+      "org": "MMA",
+      "eventName": "One Friday Fights 182",
+      "eventTag": "One Friday Fights 182 · Lumpinee Boxing Stadium, Bangkok, Thailand",
+      "homeTeam": "Kai Tang",
+      "awayTeam": "Enkh-Orgil Baatarkhuu",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Moses Mokhari v Rasul Rahimov",
+          "weightClass": null
+        },
+        {
+          "title": "A'Keitheon Whitner v Riku Kurumada",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-11T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-11",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-One-Championship-One-Friday-Fights-182-115392",
+        "name": "One Friday Fights 182",
+        "dateUTC": null,
+        "dateOnly": "2026-12-11",
+        "venue": "Lumpinee Boxing Stadium",
+        "city": "Bangkok, Thailand",
+        "href": "/events/One-Championship-One-Friday-Fights-182-115392",
+        "mainEventFighters": [
+          "Kai Tang",
+          "Enkh-Orgil Baatarkhuu"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Moses Mokhari",
+            "b": "Rasul Rahimov"
+          },
+          {
+            "a": "A'Keitheon Whitner",
+            "b": "Riku Kurumada"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Kai Tang|Enkh-Orgil Baatarkhuu|2026-12-11"
+    },
+    {
+      "org": "MMA",
+      "eventName": "ARES 46: Barboza vs. Bakhouche-Chareuf",
+      "eventTag": "ARES 46 · Adidas Arena, Paris, France",
+      "homeTeam": "Alexis Nicolas",
+      "awayTeam": "Bilal Bakhouche-Chareuf",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Jade Jorand v Noelle Grandjean",
+          "weightClass": null
+        },
+        {
+          "title": "Bogdan Ozdoev v Axel Djarallah",
+          "weightClass": null
+        },
+        {
+          "title": "Assita Ouattara v Jaylane Rebeka Valente",
+          "weightClass": null
+        },
+        {
+          "title": "Andrii Misiuk v Giresse Cabral Tsague",
+          "weightClass": null
+        },
+        {
+          "title": "Maria Guedez Jr. v Natasa Pazarioti",
+          "weightClass": null
+        },
+        {
+          "title": "Khamzat Akhmadov v Ale Joseph",
+          "weightClass": null
+        },
+        {
+          "title": "Alou Camara v Arthur Polidoro",
+          "weightClass": null
+        },
+        {
+          "title": "Akram Nasri v Alain Ludovic Agoue",
+          "weightClass": null
+        },
+        {
+          "title": "Steven Mendes Furtado v Kevin Czernik",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-11T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-11",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-ARES-46-Barboza-vs-BakhoucheChareuf-114552",
+        "name": "ARES 46: Barboza vs. Bakhouche-Chareuf",
+        "dateUTC": null,
+        "dateOnly": "2026-12-11",
+        "venue": "Adidas Arena",
+        "city": "Paris, France",
+        "href": "/events/ARES-46-Barboza-vs-BakhoucheChareuf-114552",
+        "mainEventFighters": [
+          "Alexis Nicolas",
+          "Bilal Bakhouche-Chareuf"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Jade Jorand",
+            "b": "Noelle Grandjean"
+          },
+          {
+            "a": "Bogdan Ozdoev",
+            "b": "Axel Djarallah"
+          },
+          {
+            "a": "Assita Ouattara",
+            "b": "Jaylane Rebeka Valente"
+          },
+          {
+            "a": "Andrii Misiuk",
+            "b": "Giresse Cabral Tsague"
+          },
+          {
+            "a": "Maria Guedez Jr.",
+            "b": "Natasa Pazarioti"
+          },
+          {
+            "a": "Khamzat Akhmadov",
+            "b": "Ale Joseph"
+          },
+          {
+            "a": "Alou Camara",
+            "b": "Arthur Polidoro"
+          },
+          {
+            "a": "Akram Nasri",
+            "b": "Alain Ludovic Agoue"
+          },
+          {
+            "a": "Steven Mendes Furtado",
+            "b": "Kevin Czernik"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Alexis Nicolas|Bilal Bakhouche-Chareuf|2026-12-11"
+    },
+    {
       "org": "MMA",
       "eventName": "Fury Fighting Championship 126",
       "eventTag": "Fury Fighting Championship 126 · Imagen Venues Escapade 2001, Houston, Texas, United States",
@@ -3972,11 +3972,11 @@
           "weightClass": null
         },
         {
-          "title": "Joel Barrientos v Simcha Smolanoff",
+          "title": "Simcha Smolanoff v Joel Barrientos",
           "weightClass": null
         },
         {
-          "title": "Sebastian Rodriguez v Drake Flores",
+          "title": "Drake Flores v Sebastian Rodriguez",
           "weightClass": null
         },
         {
@@ -3984,19 +3984,19 @@
           "weightClass": null
         },
         {
-          "title": "Gabriel Macario v Emmanuel Calhoune",
+          "title": "Emmanuel Calhoune v Gabriel Macario",
           "weightClass": null
         },
         {
-          "title": "Isaac Carranza v Mark Ramath",
+          "title": "Mark Ramath v Isaac Carranza",
           "weightClass": null
         },
         {
-          "title": "Rey Guevara v Parker Goswick",
+          "title": "Parker Goswick v Rey Guevara",
           "weightClass": null
         },
         {
-          "title": "Jason Tellez v Josiah Jones",
+          "title": "Josiah Jones v Jason Tellez",
           "weightClass": null
         },
         {
@@ -4004,19 +4004,15 @@
           "weightClass": null
         },
         {
-          "title": "Brian Gutierrez v Mario Trujillo",
+          "title": "Mario Trujillo v Brian Gutierrez",
           "weightClass": null
         },
         {
-          "title": "Wesley Johnson v Henry Mena",
+          "title": "Henry Mena v Wesley Johnson",
           "weightClass": null
         },
         {
-          "title": "Cindy Pilosi v Melissa Ge",
-          "weightClass": null
-        },
-        {
-          "title": "Randy Scott v Seth Elam",
+          "title": "Melissa Ge v Cindy Pilosi",
           "weightClass": null
         },
         {
@@ -4083,52 +4079,48 @@
             "b": "Alan Gonzalez"
           },
           {
-            "a": "Joel Barrientos",
-            "b": "Simcha Smolanoff"
+            "a": "Simcha Smolanoff",
+            "b": "Joel Barrientos"
           },
           {
-            "a": "Sebastian Rodriguez",
-            "b": "Drake Flores"
+            "a": "Drake Flores",
+            "b": "Sebastian Rodriguez"
           },
           {
             "a": "Mehul Somaroutu",
             "b": "Cristian Vasquez"
           },
           {
-            "a": "Gabriel Macario",
-            "b": "Emmanuel Calhoune"
+            "a": "Emmanuel Calhoune",
+            "b": "Gabriel Macario"
           },
           {
-            "a": "Isaac Carranza",
-            "b": "Mark Ramath"
+            "a": "Mark Ramath",
+            "b": "Isaac Carranza"
           },
           {
-            "a": "Rey Guevara",
-            "b": "Parker Goswick"
+            "a": "Parker Goswick",
+            "b": "Rey Guevara"
           },
           {
-            "a": "Jason Tellez",
-            "b": "Josiah Jones"
+            "a": "Josiah Jones",
+            "b": "Jason Tellez"
           },
           {
             "a": "Devon Bennett",
             "b": "Juan David Silva"
           },
           {
-            "a": "Brian Gutierrez",
-            "b": "Mario Trujillo"
+            "a": "Mario Trujillo",
+            "b": "Brian Gutierrez"
           },
           {
-            "a": "Wesley Johnson",
-            "b": "Henry Mena"
+            "a": "Henry Mena",
+            "b": "Wesley Johnson"
           },
           {
-            "a": "Cindy Pilosi",
-            "b": "Melissa Ge"
-          },
-          {
-            "a": "Randy Scott",
-            "b": "Seth Elam"
+            "a": "Melissa Ge",
+            "b": "Cindy Pilosi"
           },
           {
             "a": "William McGehee",
@@ -5823,60 +5815,13 @@
         "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/agit-kabayel-vs-nelson-hysa-2026-11-28"
       },
       "watchKey": "fights:Boxing|Agit Kabayel|Nelson Hysa|2026-11-28"
-    },
-    {
-      "org": "MMA",
-      "eventName": "One Friday Fights 180",
-      "eventTag": "One Friday Fights 180 · Lumpinee Boxing Stadium, Bangkok, Thailand",
-      "homeTeam": "Alistair Fitzharris",
-      "awayTeam": "Bhupen Mutum",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Norika Ryu v Aarti Khatri",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-11-27T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-11-27",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-One-Championship-One-Friday-Fights-180-115394",
-        "name": "One Friday Fights 180",
-        "dateUTC": null,
-        "dateOnly": "2026-11-27",
-        "venue": "Lumpinee Boxing Stadium",
-        "city": "Bangkok, Thailand",
-        "href": "/events/One-Championship-One-Friday-Fights-180-115394",
-        "mainEventFighters": [
-          "Alistair Fitzharris",
-          "Bhupen Mutum"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Norika Ryu",
-            "b": "Aarti Khatri"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Alistair Fitzharris|Bhupen Mutum|2026-11-27"
     }
   ],
   "replaySchedule": [
     {
-      "airTimeUTC": "2026-12-11T17:00:00.000Z",
-      "endsAtUTC": "2026-12-11T21:00:00.000Z",
-      "timeUK": "Fri 11 Dec, 17:00",
+      "airTimeUTC": "2026-12-18T02:00:00.000Z",
+      "endsAtUTC": "2026-12-18T06:00:00.000Z",
+      "timeUK": "Fri 18 Dec, 02:00",
       "channel": {
         "name": "Sky Sports Mix",
         "logo": null
@@ -5884,30 +5829,6 @@
       "market": "UK",
       "label": "Oshae Jones v Elia Carranza",
       "sublabel": "MVP Boxing"
-    },
-    {
-      "airTimeUTC": "2026-12-11T20:00:00.000Z",
-      "endsAtUTC": "2026-12-11T21:30:00.000Z",
-      "timeUK": "Fri 11 Dec, 20:00",
-      "channel": {
-        "name": "Fight Network",
-        "logo": "/logos/channels/fightnetwork.com.jpg"
-      },
-      "market": "Canada",
-      "label": "180: Chael Sonnen v Wanderlei Silva",
-      "sublabel": "Bellator MMA"
-    },
-    {
-      "airTimeUTC": "2026-12-12T02:00:00.000Z",
-      "endsAtUTC": "2026-12-12T05:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 02:00",
-      "channel": {
-        "name": "CBS Sports Network",
-        "logo": "/logos/channels/cbssports.com.png"
-      },
-      "market": "United States",
-      "label": "UFC 269: Oliveira v Poirier",
-      "sublabel": "UFC Reloaded"
     }
   ]
 }

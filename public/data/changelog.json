@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-12T04:33:37.234Z",
+    "totalEvents": 3,
+    "added": [],
+    "removed": [],
+    "channelsChanged": [
+      "Rosario Central vs River Plate (Liga Profesional de Fútbol) — Sat 12 Dec, 19:00: [Disney+ Premium, ESPN 2, ESPN Premium, Fanatiz (Míralo en vivo), TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]"
+    ]
+  },
+  {
     "timestamp": "2026-12-11T04:49:05.472Z",
     "totalEvents": 3,
     "added": [],
@@ -40,16 +49,6 @@
       "River Plate vs Independiente (Liga Profesional de Fútbol) — Sun 06 Dec, 19:00",
       "Rosario Central vs Boca Juniors (Liga Profesional de Fútbol) — Sun 06 Dec, 22:00",
       "Chivas Guadalajara vs Monterrey (Liga MX) — Sun 06 Dec, 20:07"
-    ],
-    "channelsChanged": []
-  },
-  {
-    "timestamp": "2026-12-06T19:33:27.310Z",
-    "totalEvents": 3,
-    "added": [],
-    "removed": [
-      "Cruz Azul vs Toluca (Liga MX) — Sat 05 Dec, 21:00",
-      "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 16:00"
     ],
     "channelsChanged": []
   }

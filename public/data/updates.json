@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-11T04:50:22.372Z",
+  "generatedAt": "2026-12-12T04:35:14.497Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-12T04:33:37.234Z",
+        "totalEvents": 3,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [
+          "Rosario Central vs River Plate (Liga Profesional de Fútbol) — Sat 12 Dec, 19:00: [Disney+ Premium, ESPN 2, ESPN Premium, Fanatiz (Míralo en vivo), TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]"
+        ],
+        "total": 3
+      },
       {
         "timestamp": "2026-12-11T04:49:05.472Z",
         "totalEvents": 3,
@@ -336,25 +346,16 @@
           "Santos vs Grêmio (Campeonato Brasileiro Série A) — Mon 23 Nov, 21:00: [Fanatiz (Míralo en vivo), Flow Sports]"
         ],
         "total": 26
-      },
-      {
-        "timestamp": "2026-11-20T19:19:07.316Z",
-        "totalEvents": 30,
-        "added": [
-          "São Paulo vs Remo (Campeonato Brasileiro Série A) — Thu 26 Nov, 20:00"
-        ],
-        "removed": [
-          "Vasco da Gama vs Internacional (Campeonato Brasileiro Série A) — Thu 19 Nov, 19:30",
-          "Vitória vs Red Bull Bragantino (Campeonato Brasileiro Série A) — Thu 19 Nov, 19:30",
-          "São Paulo vs Fluminense (Campeonato Brasileiro Série A) — Thu 19 Nov, 21:30"
-        ],
-        "channelsChanged": [
-          "Atlético Mineiro vs Boca Juniors (CONMEBOL Sudamericana) — Sat 21 Nov, 19:30: [Amazon Prime Video (Ver en vivo), DGO, DSports (610/1610), Disney+ Premium, ESPN, ESPN 2, Paramount+]"
-        ],
-        "total": 30
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-12T04:34:18.878Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-11T04:49:40.955Z",
         "total": 0,
@@ -487,16 +488,20 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-20T19:19:36.288Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-12T04:35:14.497Z",
+        "total": 36,
+        "added": [],
+        "removed": [
+          "Tyson Fury-Anthony Joshua (2026-12-11)",
+          "ARES 46: Barboza vs. Bakhouche-Chareuf (2026-12-11)",
+          "One Friday Fights 182 (2026-12-11)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-11T04:50:22.372Z",
         "total": 39,
@@ -752,20 +757,6 @@
           "UFC Fight Night: Procházka vs. Stirling (2026-11-21)",
           "One Friday Fights 180 (2026-11-27)",
           "ONE 124 (2026-12-12)"
-        ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-20T19:20:49.561Z",
-        "total": 59,
-        "added": [
-          "One Friday Fights 179 (2026-11-20)",
-          "Pancrase: 369 (2026-12-20)",
-          "Professional Shooto 2026 Final (2026-12-20)"
-        ],
-        "removed": [
-          "ACA Young Eagles 70 (2026-11-19)",
-          "One Friday Fights 179 (2026-11-20)"
         ],
         "channelsChanged": []
       }
