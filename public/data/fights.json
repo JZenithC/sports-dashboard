@@ -1,362 +1,6 @@
 {
-  "generatedAt": "2026-12-12T04:35:14.496Z",
+  "generatedAt": "2026-12-13T03:21:54.890Z",
   "upcoming": [
-    {
-      "org": "Boxing",
-      "eventName": "Michel Soro vs George Liddard",
-      "eventTag": "Boxing · Monte Carlo",
-      "homeTeam": "Michel Soro",
-      "awayTeam": "George Liddard",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2026-12-12T20:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sat 12 Dec, 20:00",
-      "localDate": "2026-12-12",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "DAZN",
-              "url": "https://www.dazn.com/en-GB/",
-              "logo": "/logos/channels/dazn.com.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "gbn-michel-soro-vs-george-liddard-2026-12-12",
-        "name": "Michel Soro vs George Liddard",
-        "dateUTC": "2026-12-12T20:00:00.000Z",
-        "dateOnly": "2026-12-12",
-        "venue": null,
-        "city": "Monte Carlo",
-        "mainEventFighters": [
-          "Michel Soro",
-          "George Liddard"
-        ],
-        "bouts": [],
-        "broadcasts": [
-          "DAZN"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "UK",
-            "name": "DAZN",
-            "url": "https://www.dazn.com/en-GB/",
-            "sourceUrl": "https://globalboxingnews.co.uk/events/michel-soro-vs-george-liddard-2026-12-12"
-          }
-        ],
-        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/michel-soro-vs-george-liddard-2026-12-12"
-      },
-      "watchKey": "fights:Boxing|Michel Soro|George Liddard|2026-12-12"
-    },
-    {
-      "org": "Boxing",
-      "eventName": "Erislandy Lara vs Tim Tszyu",
-      "eventTag": "Boxing · Gold Coast",
-      "homeTeam": "Erislandy Lara",
-      "awayTeam": "Tim Tszyu",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2026-12-12T20:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sat 12 Dec, 20:00",
-      "localDate": "2026-12-12",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "DAZN",
-              "url": "https://www.dazn.com/en-GB/",
-              "logo": "/logos/channels/dazn.com.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "gbn-erislandy-lara-vs-tim-tszyu-2026-12-12",
-        "name": "Erislandy Lara vs Tim Tszyu",
-        "dateUTC": "2026-12-12T20:00:00.000Z",
-        "dateOnly": "2026-12-12",
-        "venue": null,
-        "city": "Gold Coast",
-        "mainEventFighters": [
-          "Erislandy Lara",
-          "Tim Tszyu"
-        ],
-        "bouts": [],
-        "broadcasts": [
-          "DAZN"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "UK",
-            "name": "DAZN",
-            "url": "https://www.dazn.com/en-GB/",
-            "sourceUrl": "https://globalboxingnews.co.uk/events/erislandy-lara-vs-tim-tszyu-2026-12-12"
-          }
-        ],
-        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/erislandy-lara-vs-tim-tszyu-2026-12-12"
-      },
-      "watchKey": "fights:Boxing|Erislandy Lara|Tim Tszyu|2026-12-12"
-    },
-    {
-      "org": "UFC",
-      "eventName": "UFC 335: Oliveira vs. Lopes",
-      "eventTag": "UFC 335 · T-Mobile Arena, Las Vegas · 13-fight card · main card Sun 13 Dec, 02:00 UK",
-      "homeTeam": "Charles Oliveira",
-      "awayTeam": "Diego Lopes",
-      "cardTitle": null,
-      "homeLogo": "/logos/flags/bra.png",
-      "awayLogo": "/logos/flags/bra.png",
-      "orgName": "UFC",
-      "orgLogo": "/logos/orgs/ufc.png",
-      "undercard": [
-        {
-          "title": "Roque Conceição v Nilson Rojas",
-          "weightClass": "Flyweight"
-        },
-        {
-          "title": "Angela Hill v Shanelle Dyer",
-          "weightClass": "W Strawweight"
-        },
-        {
-          "title": "John Yannis v Malcolm Wellmaker",
-          "weightClass": "Featherweight"
-        },
-        {
-          "title": "Jacqueline Cavalcanti v Michelle Montague",
-          "weightClass": "W Bantamweight"
-        },
-        {
-          "title": "Junior Tafa v Quentin Pasley",
-          "weightClass": "Catch Weight"
-        },
-        {
-          "title": "Chris Gutierrez v Cody Haddon",
-          "weightClass": "Bantamweight"
-        },
-        {
-          "title": "Chris Padilla v Chase Hooper",
-          "weightClass": "Lightweight"
-        },
-        {
-          "title": "Kyler Phillips v Ethyn Ewing",
-          "weightClass": "Bantamweight"
-        },
-        {
-          "title": "Chris Ewert v Damian Pinas",
-          "weightClass": "Light Heavyweight"
-        },
-        {
-          "title": "King Green v Jared Gordon",
-          "weightClass": "Catch Weight"
-        },
-        {
-          "title": "Brandon Moreno v Charles Johnson",
-          "weightClass": "Flyweight"
-        },
-        {
-          "title": "Sergei Pavlovich v Alex Pereira",
-          "weightClass": "Heavyweight"
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-12T22:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sat 12 Dec, 22:00",
-      "localDate": "2026-12-12",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "US",
-          "channels": [
-            {
-              "name": "Paramount+",
-              "url": "https://www.paramountplus.com/",
-              "logo": "/logos/channels/paramountplus.com.png"
-            }
-          ]
-        },
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "TNT Sports",
-              "url": "https://www.tntsports.co.uk/boxing/",
-              "logo": "/logos/channels/tntsports.co.uk.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "UFC",
-        "espnId": "600061401",
-        "name": "UFC 335: Oliveira vs. Lopes",
-        "dateUTC": "2026-12-12T22:00Z",
-        "mainCardUTC": "2026-12-13T02:00Z",
-        "venue": "T-Mobile Arena",
-        "city": "Las Vegas",
-        "country": "USA",
-        "mainEventFighters": [
-          "Charles Oliveira",
-          "Diego Lopes"
-        ],
-        "mainEventFlagUrls": [
-          "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-          "https://a.espncdn.com/i/teamlogos/countries/500/bra.png"
-        ],
-        "bouts": [
-          {
-            "a": "Roque Conceição",
-            "b": "Nilson Rojas",
-            "weightClass": "Flyweight"
-          },
-          {
-            "a": "Angela Hill",
-            "b": "Shanelle Dyer",
-            "weightClass": "W Strawweight"
-          },
-          {
-            "a": "John Yannis",
-            "b": "Malcolm Wellmaker",
-            "weightClass": "Featherweight"
-          },
-          {
-            "a": "Jacqueline Cavalcanti",
-            "b": "Michelle Montague",
-            "weightClass": "W Bantamweight"
-          },
-          {
-            "a": "Junior Tafa",
-            "b": "Quentin Pasley",
-            "weightClass": "Catch Weight"
-          },
-          {
-            "a": "Chris Gutierrez",
-            "b": "Cody Haddon",
-            "weightClass": "Bantamweight"
-          },
-          {
-            "a": "Chris Padilla",
-            "b": "Chase Hooper",
-            "weightClass": "Lightweight"
-          },
-          {
-            "a": "Kyler Phillips",
-            "b": "Ethyn Ewing",
-            "weightClass": "Bantamweight"
-          },
-          {
-            "a": "Chris Ewert",
-            "b": "Damian Pinas",
-            "weightClass": "Light Heavyweight"
-          },
-          {
-            "a": "King Green",
-            "b": "Jared Gordon",
-            "weightClass": "Catch Weight"
-          },
-          {
-            "a": "Brandon Moreno",
-            "b": "Charles Johnson",
-            "weightClass": "Flyweight"
-          },
-          {
-            "a": "Sergei Pavlovich",
-            "b": "Alex Pereira",
-            "weightClass": "Heavyweight"
-          },
-          {
-            "a": "Charles Oliveira",
-            "b": "Diego Lopes",
-            "weightClass": "Lightweight"
-          }
-        ],
-        "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
-        "boutCount": 13,
-        "broadcasts": [
-          "Paramount+"
-        ]
-      },
-      "watchKey": "fights:UFC|Charles Oliveira|Diego Lopes|2026-12-12"
-    },
-    {
-      "org": "Boxing",
-      "eventName": "Dmitry Bivol-Callum Smith",
-      "eventTag": "Boxing",
-      "homeTeam": "Dmitry Bivol",
-      "awayTeam": "Callum Smith",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": {
-        "src": "/logos/posters/2a92dc281a4204ea9da2.webp",
-        "attribution": "DAZN"
-      },
-      "kickoffUTC": "2026-12-12T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-12",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "Listed by source",
-          "channels": [
-            {
-              "name": "DAZN",
-              "url": "https://www.dazn.com/",
-              "logo": "/logos/channels/dazn.com.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "dmitry-bivol-callum-smith",
-        "name": "Dmitry Bivol-Callum Smith",
-        "dateUTC": null,
-        "dateOnly": "2026-12-12",
-        "venue": null,
-        "city": null,
-        "posterUrl": "https://photo.boxingscene.com/thumbnails/300x225/dmitriibivolcallusmithartwork.webp",
-        "posterAttribution": "DAZN",
-        "mainEventFighters": [
-          "Dmitry Bivol",
-          "Callum Smith"
-        ],
-        "bouts": [
-          {
-            "a": "Dmitry Bivol",
-            "b": "Callum Smith"
-          }
-        ],
-        "broadcasts": [
-          "DAZN"
-        ]
-      },
-      "watchKey": "fights:Boxing|Dmitry Bivol|Callum Smith|2026-12-12"
-    },
     {
       "org": "MMA",
       "eventName": "Deep: Tokyo Impact 2026 6th Round",
@@ -1716,7 +1360,7 @@
           "weightClass": null
         },
         {
-          "title": "Anatoliy Kondratyev v Aren Akopyan",
+          "title": "Anatoliy Kondratyev v Umalat Israpilov",
           "weightClass": null
         },
         {
@@ -1808,7 +1452,7 @@
           },
           {
             "a": "Anatoliy Kondratyev",
-            "b": "Aren Akopyan"
+            "b": "Umalat Israpilov"
           },
           {
             "a": "Artem Reznikov",
@@ -2573,11 +2217,11 @@
           "weightClass": "Heavyweight"
         },
         {
-          "title": "Chris Curtis v Geoff Neal",
+          "title": "Chidi Njokuani v Ignacio Bahamondes",
           "weightClass": "Welterweight"
         },
         {
-          "title": "Chidi Njokuani v Ignacio Bahamondes",
+          "title": "Chris Curtis v Geoff Neal",
           "weightClass": "Welterweight"
         },
         {
@@ -2677,13 +2321,13 @@
             "weightClass": "Heavyweight"
           },
           {
-            "a": "Chris Curtis",
-            "b": "Geoff Neal",
+            "a": "Chidi Njokuani",
+            "b": "Ignacio Bahamondes",
             "weightClass": "Welterweight"
           },
           {
-            "a": "Chidi Njokuani",
-            "b": "Ignacio Bahamondes",
+            "a": "Chris Curtis",
+            "b": "Geoff Neal",
             "weightClass": "Welterweight"
           },
           {
@@ -2765,7 +2409,7 @@
     },
     {
       "org": "UFC",
-      "eventName": "UFC Fight Night: Bonfim vs. Brady",
+      "eventName": "UFC Fight Night: Brady vs. Bonfim",
       "eventTag": "UFC Fight Night · Meta APEX, Las Vegas · 11-fight card · main card Sun 24 Jan, 01:00 UK",
       "homeTeam": "Sean Brady",
       "awayTeam": "Gabriel Bonfim",
@@ -2847,7 +2491,7 @@
       "source": {
         "org": "UFC",
         "espnId": "600062900",
-        "name": "UFC Fight Night: Bonfim vs. Brady",
+        "name": "UFC Fight Night: Brady vs. Bonfim",
         "dateUTC": "2027-01-23T22:00Z",
         "mainCardUTC": "2027-01-24T01:00Z",
         "venue": "Meta APEX",
@@ -3001,14 +2645,6 @@
           "weightClass": "Middleweight"
         },
         {
-          "title": "Gable Steveson v Terrance Chatman",
-          "weightClass": "Heavyweight"
-        },
-        {
-          "title": "Marc-Andre Barriault v Tresean Gore",
-          "weightClass": "Middleweight"
-        },
-        {
           "title": "Tanner Boser v José Montanha",
           "weightClass": "Heavyweight"
         },
@@ -3021,8 +2657,16 @@
           "weightClass": "Bantamweight"
         },
         {
+          "title": "Marc-Andre Barriault v Tresean Gore",
+          "weightClass": "Middleweight"
+        },
+        {
           "title": "Michael Johnson v Lance Gibson Jr.",
           "weightClass": "Lightweight"
+        },
+        {
+          "title": "Gable Steveson v Terrance Chatman",
+          "weightClass": "Heavyweight"
         },
         {
           "title": "Carlos Prates v Michael Morales",
@@ -3030,9 +2674,9 @@
         }
       ],
       "poster": null,
-      "kickoffUTC": "2027-01-30T23:00Z",
+      "kickoffUTC": "2027-01-30T21:00Z",
       "kickoffLocal": null,
-      "kickoffUK": "Sat 30 Jan, 23:00",
+      "kickoffUK": "Sat 30 Jan, 21:00",
       "localDate": "2027-01-30",
       "channels": [],
       "broadcastGroups": [
@@ -3061,7 +2705,7 @@
         "org": "UFC",
         "espnId": "600062191",
         "name": "UFC 336: Van vs. Kape",
-        "dateUTC": "2027-01-30T23:00Z",
+        "dateUTC": "2027-01-30T21:00Z",
         "mainCardUTC": "2027-01-31T02:00Z",
         "venue": "Scotiabank Arena",
         "city": "Toronto",
@@ -3081,16 +2725,6 @@
             "weightClass": "Middleweight"
           },
           {
-            "a": "Gable Steveson",
-            "b": "Terrance Chatman",
-            "weightClass": "Heavyweight"
-          },
-          {
-            "a": "Marc-Andre Barriault",
-            "b": "Tresean Gore",
-            "weightClass": "Middleweight"
-          },
-          {
             "a": "Tanner Boser",
             "b": "José Montanha",
             "weightClass": "Heavyweight"
@@ -3106,9 +2740,19 @@
             "weightClass": "Bantamweight"
           },
           {
+            "a": "Marc-Andre Barriault",
+            "b": "Tresean Gore",
+            "weightClass": "Middleweight"
+          },
+          {
             "a": "Michael Johnson",
             "b": "Lance Gibson Jr.",
             "weightClass": "Lightweight"
+          },
+          {
+            "a": "Gable Steveson",
+            "b": "Terrance Chatman",
+            "weightClass": "Heavyweight"
           },
           {
             "a": "Carlos Prates",
@@ -3353,7 +2997,7 @@
     {
       "org": "UFC",
       "eventName": "UFC Fight Night: Pyfer vs. Nickal",
-      "eventTag": "UFC Fight Night · Rocket Arena, Cleveland · 7-fight card · main card Sat 13 Feb, 22:00 UK",
+      "eventTag": "UFC Fight Night · Rocket Arena, Cleveland · 7-fight card · main card Sun 14 Feb, 01:00 UK",
       "homeTeam": "Joe Pyfer",
       "awayTeam": "Bo Nickal",
       "cardTitle": null,
@@ -3388,9 +3032,9 @@
         }
       ],
       "poster": null,
-      "kickoffUTC": "2027-02-13T20:00Z",
+      "kickoffUTC": "2027-02-13T22:00Z",
       "kickoffLocal": null,
-      "kickoffUK": "Sat 13 Feb, 20:00",
+      "kickoffUK": "Sat 13 Feb, 22:00",
       "localDate": "2027-02-13",
       "channels": [],
       "broadcastGroups": [
@@ -3419,8 +3063,8 @@
         "org": "UFC",
         "espnId": "600062901",
         "name": "UFC Fight Night: Pyfer vs. Nickal",
-        "dateUTC": "2027-02-13T20:00Z",
-        "mainCardUTC": "2027-02-13T22:00Z",
+        "dateUTC": "2027-02-13T22:00Z",
+        "mainCardUTC": "2027-02-14T01:00Z",
         "venue": "Rocket Arena",
         "city": "Cleveland",
         "country": "USA",
@@ -3689,6 +3333,375 @@
     }
   ],
   "recent": [
+    {
+      "org": "Boxing",
+      "eventName": "Dmitry Bivol-Callum Smith",
+      "eventTag": "Boxing",
+      "homeTeam": "Dmitry Bivol",
+      "awayTeam": "Callum Smith",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "Boxing",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": {
+        "src": "/logos/posters/2a92dc281a4204ea9da2.webp",
+        "attribution": "DAZN"
+      },
+      "kickoffUTC": "2026-12-12T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-12",
+      "channels": [],
+      "broadcastGroups": [
+        {
+          "label": "Listed by source",
+          "channels": [
+            {
+              "name": "DAZN",
+              "url": "https://www.dazn.com/",
+              "logo": "/logos/channels/dazn.com.png"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "org": "Boxing",
+        "slug": "dmitry-bivol-callum-smith",
+        "name": "Dmitry Bivol-Callum Smith",
+        "dateUTC": null,
+        "dateOnly": "2026-12-12",
+        "venue": null,
+        "city": null,
+        "posterUrl": "https://photo.boxingscene.com/thumbnails/300x225/dmitriibivolcallusmithartwork.webp",
+        "posterAttribution": "DAZN",
+        "mainEventFighters": [
+          "Dmitry Bivol",
+          "Callum Smith"
+        ],
+        "bouts": [
+          {
+            "a": "Dmitry Bivol",
+            "b": "Callum Smith"
+          }
+        ],
+        "broadcasts": [
+          "DAZN"
+        ]
+      },
+      "watchKey": "fights:Boxing|Dmitry Bivol|Callum Smith|2026-12-12"
+    },
+    {
+      "org": "UFC",
+      "eventName": "UFC 335: Oliveira vs. Lopes",
+      "eventTag": "UFC 335 · T-Mobile Arena, Las Vegas · 13-fight card · main card Sun 13 Dec, 02:00 UK",
+      "homeTeam": "Charles Oliveira",
+      "awayTeam": "Diego Lopes",
+      "cardTitle": null,
+      "homeLogo": "/logos/flags/bra.png",
+      "awayLogo": "/logos/flags/bra.png",
+      "orgName": "UFC",
+      "orgLogo": "/logos/orgs/ufc.png",
+      "undercard": [
+        {
+          "title": "Roque Conceição v Nilson Rojas",
+          "weightClass": "Flyweight"
+        },
+        {
+          "title": "Angela Hill v Shanelle Dyer",
+          "weightClass": "W Strawweight"
+        },
+        {
+          "title": "John Yannis v Malcolm Wellmaker",
+          "weightClass": "Featherweight"
+        },
+        {
+          "title": "Jacqueline Cavalcanti v Michelle Montague",
+          "weightClass": "W Bantamweight"
+        },
+        {
+          "title": "Junior Tafa v Quentin Pasley",
+          "weightClass": "Catch Weight"
+        },
+        {
+          "title": "Chris Gutierrez v Cody Haddon",
+          "weightClass": "Bantamweight"
+        },
+        {
+          "title": "Chris Padilla v Chase Hooper",
+          "weightClass": "Lightweight"
+        },
+        {
+          "title": "Kyler Phillips v Ethyn Ewing",
+          "weightClass": "Bantamweight"
+        },
+        {
+          "title": "Chris Ewert v Damian Pinas",
+          "weightClass": "Light Heavyweight"
+        },
+        {
+          "title": "King Green v Jared Gordon",
+          "weightClass": "Catch Weight"
+        },
+        {
+          "title": "Brandon Moreno v Charles Johnson",
+          "weightClass": "Flyweight"
+        },
+        {
+          "title": "Sergei Pavlovich v Alex Pereira",
+          "weightClass": "Heavyweight"
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-12T22:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": "Sat 12 Dec, 22:00",
+      "localDate": "2026-12-12",
+      "channels": [],
+      "broadcastGroups": [
+        {
+          "label": "US",
+          "channels": [
+            {
+              "name": "Paramount+",
+              "url": "https://www.paramountplus.com/",
+              "logo": "/logos/channels/paramountplus.com.png"
+            }
+          ]
+        },
+        {
+          "label": "UK",
+          "channels": [
+            {
+              "name": "TNT Sports",
+              "url": "https://www.tntsports.co.uk/boxing/",
+              "logo": "/logos/channels/tntsports.co.uk.png"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "org": "UFC",
+        "espnId": "600061401",
+        "name": "UFC 335: Oliveira vs. Lopes",
+        "dateUTC": "2026-12-12T22:00Z",
+        "mainCardUTC": "2026-12-13T02:00Z",
+        "venue": "T-Mobile Arena",
+        "city": "Las Vegas",
+        "country": "USA",
+        "mainEventFighters": [
+          "Charles Oliveira",
+          "Diego Lopes"
+        ],
+        "mainEventFlagUrls": [
+          "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+          "https://a.espncdn.com/i/teamlogos/countries/500/bra.png"
+        ],
+        "bouts": [
+          {
+            "a": "Roque Conceição",
+            "b": "Nilson Rojas",
+            "weightClass": "Flyweight"
+          },
+          {
+            "a": "Angela Hill",
+            "b": "Shanelle Dyer",
+            "weightClass": "W Strawweight"
+          },
+          {
+            "a": "John Yannis",
+            "b": "Malcolm Wellmaker",
+            "weightClass": "Featherweight"
+          },
+          {
+            "a": "Jacqueline Cavalcanti",
+            "b": "Michelle Montague",
+            "weightClass": "W Bantamweight"
+          },
+          {
+            "a": "Junior Tafa",
+            "b": "Quentin Pasley",
+            "weightClass": "Catch Weight"
+          },
+          {
+            "a": "Chris Gutierrez",
+            "b": "Cody Haddon",
+            "weightClass": "Bantamweight"
+          },
+          {
+            "a": "Chris Padilla",
+            "b": "Chase Hooper",
+            "weightClass": "Lightweight"
+          },
+          {
+            "a": "Kyler Phillips",
+            "b": "Ethyn Ewing",
+            "weightClass": "Bantamweight"
+          },
+          {
+            "a": "Chris Ewert",
+            "b": "Damian Pinas",
+            "weightClass": "Light Heavyweight"
+          },
+          {
+            "a": "King Green",
+            "b": "Jared Gordon",
+            "weightClass": "Catch Weight"
+          },
+          {
+            "a": "Brandon Moreno",
+            "b": "Charles Johnson",
+            "weightClass": "Flyweight"
+          },
+          {
+            "a": "Sergei Pavlovich",
+            "b": "Alex Pereira",
+            "weightClass": "Heavyweight"
+          },
+          {
+            "a": "Charles Oliveira",
+            "b": "Diego Lopes",
+            "weightClass": "Lightweight"
+          }
+        ],
+        "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
+        "boutCount": 13,
+        "broadcasts": [
+          "Paramount+"
+        ]
+      },
+      "watchKey": "fights:UFC|Charles Oliveira|Diego Lopes|2026-12-12",
+      "replayGroups": [
+        {
+          "label": "UK",
+          "channels": [
+            {
+              "name": "TNT Sports 2",
+              "logo": "/logos/channels/tntsports.co.uk.png",
+              "timeUK": "Mon 14 Dec, 22:30",
+              "airTimeUTC": "2026-12-14T22:30:00.000Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "org": "Boxing",
+      "eventName": "Michel Soro vs George Liddard",
+      "eventTag": "Boxing · Monte Carlo",
+      "homeTeam": "Michel Soro",
+      "awayTeam": "George Liddard",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "Boxing",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2026-12-12T20:00:00.000Z",
+      "kickoffLocal": null,
+      "kickoffUK": "Sat 12 Dec, 20:00",
+      "localDate": "2026-12-12",
+      "channels": [],
+      "broadcastGroups": [
+        {
+          "label": "UK",
+          "channels": [
+            {
+              "name": "DAZN",
+              "url": "https://www.dazn.com/en-GB/",
+              "logo": "/logos/channels/dazn.com.png"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "org": "Boxing",
+        "slug": "gbn-michel-soro-vs-george-liddard-2026-12-12",
+        "name": "Michel Soro vs George Liddard",
+        "dateUTC": "2026-12-12T20:00:00.000Z",
+        "dateOnly": "2026-12-12",
+        "venue": null,
+        "city": "Monte Carlo",
+        "mainEventFighters": [
+          "Michel Soro",
+          "George Liddard"
+        ],
+        "bouts": [],
+        "broadcasts": [
+          "DAZN"
+        ],
+        "broadcastMarkets": [
+          {
+            "market": "UK",
+            "name": "DAZN",
+            "url": "https://www.dazn.com/en-GB/",
+            "sourceUrl": "https://globalboxingnews.co.uk/events/michel-soro-vs-george-liddard-2026-12-12"
+          }
+        ],
+        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/michel-soro-vs-george-liddard-2026-12-12"
+      },
+      "watchKey": "fights:Boxing|Michel Soro|George Liddard|2026-12-12"
+    },
+    {
+      "org": "Boxing",
+      "eventName": "Erislandy Lara vs Tim Tszyu",
+      "eventTag": "Boxing · Gold Coast",
+      "homeTeam": "Erislandy Lara",
+      "awayTeam": "Tim Tszyu",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "Boxing",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2026-12-12T20:00:00.000Z",
+      "kickoffLocal": null,
+      "kickoffUK": "Sat 12 Dec, 20:00",
+      "localDate": "2026-12-12",
+      "channels": [],
+      "broadcastGroups": [
+        {
+          "label": "UK",
+          "channels": [
+            {
+              "name": "DAZN",
+              "url": "https://www.dazn.com/en-GB/",
+              "logo": "/logos/channels/dazn.com.png"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "org": "Boxing",
+        "slug": "gbn-erislandy-lara-vs-tim-tszyu-2026-12-12",
+        "name": "Erislandy Lara vs Tim Tszyu",
+        "dateUTC": "2026-12-12T20:00:00.000Z",
+        "dateOnly": "2026-12-12",
+        "venue": null,
+        "city": "Gold Coast",
+        "mainEventFighters": [
+          "Erislandy Lara",
+          "Tim Tszyu"
+        ],
+        "bouts": [],
+        "broadcasts": [
+          "DAZN"
+        ],
+        "broadcastMarkets": [
+          {
+            "market": "UK",
+            "name": "DAZN",
+            "url": "https://www.dazn.com/en-GB/",
+            "sourceUrl": "https://globalboxingnews.co.uk/events/erislandy-lara-vs-tim-tszyu-2026-12-12"
+          }
+        ],
+        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/erislandy-lara-vs-tim-tszyu-2026-12-12"
+      },
+      "watchKey": "fights:Boxing|Erislandy Lara|Tim Tszyu|2026-12-12"
+    },
     {
       "org": "Boxing",
       "eventName": "Tyson Fury-Anthony Joshua",
@@ -5747,77 +5760,37 @@
         ]
       },
       "watchKey": "fights:MMA|Makoa Cooper|Marcel de Souza|2026-11-29"
-    },
-    {
-      "org": "Boxing",
-      "eventName": "Agit Kabayel-Nelson Hysa ",
-      "eventTag": "Boxing · Merkur Spiel-Arena, Düsseldorf, Germany",
-      "homeTeam": "Agit Kabayel",
-      "awayTeam": "Nelson Hysa",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": {
-        "src": "/logos/posters/8323ba2ad899da289444.jpg",
-        "attribution": "DAZN"
-      },
-      "kickoffUTC": "2026-11-28T17:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sat 28 Nov, 17:00",
-      "localDate": "2026-11-28",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "DAZN",
-              "url": "https://www.dazn.com/en-GB/",
-              "logo": "/logos/channels/dazn.com.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "agit-kabayel-nelson-hysa",
-        "name": "Agit Kabayel-Nelson Hysa ",
-        "dateUTC": "2026-11-28T17:00:00.000Z",
-        "dateOnly": "2026-11-28",
-        "venue": "Merkur Spiel-Arena",
-        "city": "Düsseldorf, Germany",
-        "posterUrl": "https://photo.boxingscene.com/thumbnails/300x225/AgitKabayelNelsonHysa.jpg",
-        "posterAttribution": "DAZN",
-        "mainEventFighters": [
-          "Agit Kabayel",
-          "Nelson Hysa"
-        ],
-        "bouts": [
-          {
-            "a": "Agit Kabayel",
-            "b": "Nelson Hysa"
-          }
-        ],
-        "broadcasts": [
-          "DAZN"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "UK",
-            "name": "DAZN",
-            "url": "https://www.dazn.com/en-GB/",
-            "sourceUrl": "https://globalboxingnews.co.uk/events/agit-kabayel-vs-nelson-hysa-2026-11-28"
-          }
-        ],
-        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/agit-kabayel-vs-nelson-hysa-2026-11-28"
-      },
-      "watchKey": "fights:Boxing|Agit Kabayel|Nelson Hysa|2026-11-28"
     }
   ],
   "replaySchedule": [
+    {
+      "airTimeUTC": "2026-12-13T22:00:00.000Z",
+      "endsAtUTC": "2026-12-13T23:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 22:00",
+      "channel": {
+        "name": "Fight Network",
+        "logo": "/logos/channels/fightnetwork.com.jpg"
+      },
+      "market": "Canada",
+      "label": "180: Chael Sonnen v Wanderlei Silva",
+      "sublabel": "Bellator MMA"
+    },
+    {
+      "airTimeUTC": "2026-12-14T22:30:00.000Z",
+      "endsAtUTC": "2026-12-15T02:30:00.000Z",
+      "timeUK": "Mon 14 Dec, 22:30",
+      "channel": {
+        "name": "TNT Sports 2",
+        "logo": "/logos/channels/tntsports.co.uk.png"
+      },
+      "market": "UK",
+      "watchKey": "fights:UFC|Charles Oliveira|Diego Lopes|2026-12-12",
+      "label": "UFC 335: Oliveira vs. Lopes",
+      "logos": [
+        "/logos/orgs/ufc.png"
+      ],
+      "sublabel": "UFC · Sat 12 Dec, 22:00"
+    },
     {
       "airTimeUTC": "2026-12-18T02:00:00.000Z",
       "endsAtUTC": "2026-12-18T06:00:00.000Z",
@@ -5829,6 +5802,30 @@
       "market": "UK",
       "label": "Oshae Jones v Elia Carranza",
       "sublabel": "MVP Boxing"
+    },
+    {
+      "airTimeUTC": "2026-12-18T18:00:00.000Z",
+      "endsAtUTC": "2026-12-18T22:00:00.000Z",
+      "timeUK": "Fri 18 Dec, 18:00",
+      "channel": {
+        "name": "Sky Sports Mix",
+        "logo": null
+      },
+      "market": "UK",
+      "label": "Cherneka Johnson v Dina Thorslund",
+      "sublabel": "MVP Boxing"
+    },
+    {
+      "airTimeUTC": "2026-12-18T19:00:00.000Z",
+      "endsAtUTC": "2026-12-18T23:00:00.000Z",
+      "timeUK": "Fri 18 Dec, 19:00",
+      "channel": {
+        "name": "Sky Sports Mix",
+        "logo": null
+      },
+      "market": "UK",
+      "label": "Aaron McKenna v Etinosa Oliha",
+      "sublabel": "Zuffa Boxing"
     }
   ]
 }

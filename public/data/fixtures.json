@@ -1,6 +1,82 @@
 {
-  "generatedAt": "2026-12-12T04:33:37.234Z",
+  "generatedAt": "2026-12-13T03:20:47.465Z",
   "events": [
+    {
+      "competition": "Liga MX",
+      "competitionLogo": "/logos/competitions/liga-mx.svg",
+      "country": "Mexico",
+      "crossCountry": null,
+      "homeTeam": "Chivas Guadalajara",
+      "awayTeam": "Cruz Azul",
+      "homeLogo": "/logos/teams/6b34b00284389a659e36.png",
+      "awayLogo": "/logos/teams/24216a391bc6be432ed9.png",
+      "kickoffUTC": "2026-12-14T02:07:00.000Z",
+      "kickoffLocal": "Sun 13 Dec, 20:07",
+      "kickoffUK": "Mon 14 Dec, 02:07",
+      "localDate": "2026-12-13",
+      "rivalry": false,
+      "mergeKey": "guadalajara|cruz azul|2026-12-13",
+      "rawCompetitionLabel": "Final",
+      "rawCompetitionSlug": "liga-mexico",
+      "rawCompetitionCode": null,
+      "homeTeamKey": "guadalajara",
+      "awayTeamKey": "cruz azul",
+      "channels": [
+        {
+          "name": "Amazon Prime Video (Míralo en vivo)",
+          "logo": "/logos/channels/primevideo.com.png"
+        }
+      ],
+      "broadcastGroups": [
+        {
+          "label": "Spain",
+          "channels": [
+            {
+              "name": "OneFootball PPV",
+              "logo": "/logos/channels/onefootball.com.png"
+            }
+          ]
+        },
+        {
+          "label": "US & Canada (Spanish)",
+          "channels": [
+            {
+              "name": "Fox Deportes",
+              "logo": "/logos/channels/foxdeportes.com.png"
+            },
+            {
+              "name": "TUDN",
+              "logo": "/logos/channels/tudn.com.png"
+            }
+          ]
+        },
+        {
+          "label": "US & Canada (English)",
+          "channels": [
+            {
+              "name": "Peacock",
+              "logo": "/logos/channels/peacocktv.com.png"
+            },
+            {
+              "name": "Telemundo",
+              "logo": "/logos/channels/telemundo.com.png"
+            }
+          ]
+        },
+        {
+          "label": "Mexico",
+          "channels": [
+            {
+              "name": "Amazon Prime Video (Míralo en vivo)",
+              "logo": "/logos/channels/primevideo.com.png"
+            }
+          ]
+        }
+      ],
+      "watchKey": "football:guadalajara|cruz azul|2026-12-13"
+    }
+  ],
+  "recentEvents": [
     {
       "competition": "Liga Profesional de Fútbol",
       "competitionLogo": "/logos/competitions/liga-profesional.svg",
@@ -41,6 +117,78 @@
       ],
       "broadcastGroups": [
         {
+          "label": "Mexico",
+          "channels": [
+            {
+              "name": "Disney+ Premium",
+              "logo": "/logos/channels/disneyplus.com.jpg"
+            },
+            {
+              "name": "ViX",
+              "logo": "/logos/channels/vix.com.jpg"
+            }
+          ]
+        },
+        {
+          "label": "Spain",
+          "channels": [
+            {
+              "name": "Fanatiz",
+              "logo": "/logos/channels/fanatiz.com.png"
+            },
+            {
+              "name": "M+ #Vamos Bar",
+              "logo": "/logos/channels/movistar.es.png"
+            },
+            {
+              "name": "M+ Vamos",
+              "logo": "/logos/channels/movistar.es.png"
+            },
+            {
+              "name": "Movistar Plus+ (streaming)",
+              "logo": "/logos/channels/movistar.es.png"
+            },
+            {
+              "name": "Movistar+",
+              "logo": null
+            },
+            {
+              "name": "Movistar+ Liga de Campeones",
+              "logo": null
+            }
+          ]
+        },
+        {
+          "label": "US & Canada (English)",
+          "channels": [
+            {
+              "name": "Fanatiz USA",
+              "logo": null
+            },
+            {
+              "name": "Fox Deportes",
+              "logo": "/logos/channels/foxdeportes.com.png"
+            },
+            {
+              "name": "ViX",
+              "logo": "/logos/channels/vix.com.jpg"
+            }
+          ]
+        },
+        {
+          "label": "Brazil",
+          "channels": [
+            {
+              "name": "Disney+ Brazil",
+              "logo": null
+            },
+            {
+              "name": "ESPN",
+              "logo": "/logos/channels/espn.com.png"
+            }
+          ]
+        },
+        {
           "label": "Argentina",
           "channels": [
             {
@@ -70,40 +218,6 @@
           ]
         },
         {
-          "label": "Mexico",
-          "channels": [
-            {
-              "name": "Disney+ Premium",
-              "logo": "/logos/channels/disneyplus.com.jpg"
-            },
-            {
-              "name": "ViX",
-              "logo": "/logos/channels/vix.com.jpg"
-            }
-          ]
-        },
-        {
-          "label": "Spain",
-          "channels": [
-            {
-              "name": "Fanatiz",
-              "logo": "/logos/channels/fanatiz.com.png"
-            },
-            {
-              "name": "M+ #Vamos Bar",
-              "logo": "/logos/channels/movistar.es.png"
-            },
-            {
-              "name": "M+ Liga de Campeones",
-              "logo": "/logos/channels/movistar.es.png"
-            },
-            {
-              "name": "M+ Vamos",
-              "logo": "/logos/channels/movistar.es.png"
-            }
-          ]
-        },
-        {
           "label": "US & Canada (Spanish)",
           "channels": [
             {
@@ -122,23 +236,6 @@
             {
               "name": "Premier Sports Player",
               "logo": null
-            }
-          ]
-        },
-        {
-          "label": "US & Canada (English)",
-          "channels": [
-            {
-              "name": "Fanatiz USA",
-              "logo": null
-            },
-            {
-              "name": "Fox Deportes",
-              "logo": "/logos/channels/foxdeportes.com.png"
-            },
-            {
-              "name": "ViX",
-              "logo": "/logos/channels/vix.com.jpg"
             }
           ]
         },
@@ -167,19 +264,6 @@
               "logo": null
             }
           ]
-        },
-        {
-          "label": "Brazil",
-          "channels": [
-            {
-              "name": "Disney+ Brazil",
-              "logo": null
-            },
-            {
-              "name": "ESPN",
-              "logo": "/logos/channels/espn.com.png"
-            }
-          ]
         }
       ],
       "watchKey": "football:river plate|rosario central|2026-12-12"
@@ -193,9 +277,9 @@
       "awayTeam": "River Plate",
       "homeLogo": "/logos/teams/5e964588fe5b11af8cfb.png",
       "awayLogo": "/logos/teams/6af619d1b2a285ecde08.png",
-      "kickoffUTC": "2026-12-12T22:00:00.000Z",
-      "kickoffLocal": "Sat 12 Dec, 19:00",
-      "kickoffUK": "Sat 12 Dec, 22:00",
+      "kickoffUTC": "2026-12-12T19:00:00.000Z",
+      "kickoffLocal": "Sat 12 Dec, 16:00",
+      "kickoffUK": "Sat 12 Dec, 19:00",
       "localDate": "2026-12-12",
       "rivalry": false,
       "mergeKey": "rosario central|river plate|2026-12-12",
@@ -205,18 +289,6 @@
       "homeTeamKey": "rosario central",
       "awayTeamKey": "river plate",
       "channels": [
-        {
-          "name": "TNT Sports Premium",
-          "logo": "/logos/channels/tntsports.co.uk.png"
-        },
-        {
-          "name": "TNT Sports en HBO MAX (Suscripción Pack fútbol)",
-          "logo": "/logos/channels/tntsports.co.uk.png"
-        },
-        {
-          "name": "ESPN Premium",
-          "logo": "/logos/channels/espn.com.png"
-        },
         {
           "name": "Disney+ Premium",
           "logo": "/logos/channels/disneyplus.com.jpg"
@@ -231,23 +303,6 @@
         }
       ],
       "broadcastGroups": [
-        {
-          "label": "Argentina",
-          "channels": [
-            {
-              "name": "TNT Sports Premium",
-              "logo": "/logos/channels/tntsports.co.uk.png"
-            },
-            {
-              "name": "TNT Sports en HBO MAX (Suscripción Pack fútbol)",
-              "logo": "/logos/channels/tntsports.co.uk.png"
-            },
-            {
-              "name": "ESPN Premium",
-              "logo": "/logos/channels/espn.com.png"
-            }
-          ]
-        },
         {
           "label": "Mexico",
           "channels": [
@@ -268,56 +323,6 @@
       ],
       "watchKey": "football:rosario central|river plate|2026-12-12"
     },
-    {
-      "competition": "Liga MX",
-      "competitionLogo": "/logos/competitions/liga-mx.svg",
-      "country": "Mexico",
-      "crossCountry": null,
-      "homeTeam": "Chivas Guadalajara",
-      "awayTeam": "Cruz Azul",
-      "homeLogo": "/logos/teams/6b34b00284389a659e36.png",
-      "awayLogo": "/logos/teams/24216a391bc6be432ed9.png",
-      "kickoffUTC": "2026-12-14T02:07:00.000Z",
-      "kickoffLocal": "Sun 13 Dec, 20:07",
-      "kickoffUK": "Mon 14 Dec, 02:07",
-      "localDate": "2026-12-13",
-      "rivalry": false,
-      "mergeKey": "guadalajara|cruz azul|2026-12-13",
-      "rawCompetitionLabel": "Final",
-      "rawCompetitionSlug": "liga-mexico",
-      "rawCompetitionCode": null,
-      "homeTeamKey": "guadalajara",
-      "awayTeamKey": "cruz azul",
-      "channels": [
-        {
-          "name": "Amazon Prime Video (Míralo en vivo)",
-          "logo": "/logos/channels/primevideo.com.png"
-        }
-      ],
-      "broadcastGroups": [
-        {
-          "label": "Spain",
-          "channels": [
-            {
-              "name": "OneFootball PPV",
-              "logo": "/logos/channels/onefootball.com.png"
-            }
-          ]
-        },
-        {
-          "label": "Mexico",
-          "channels": [
-            {
-              "name": "Amazon Prime Video (Míralo en vivo)",
-              "logo": "/logos/channels/primevideo.com.png"
-            }
-          ]
-        }
-      ],
-      "watchKey": "football:guadalajara|cruz azul|2026-12-13"
-    }
-  ],
-  "recentEvents": [
     {
       "competition": "Liga MX",
       "competitionLogo": "/logos/competitions/liga-mx.svg",
@@ -1122,168 +1127,149 @@
         }
       ],
       "watchKey": "football:gremio|palmeiras|2026-12-06"
-    },
-    {
-      "competition": "Liga MX",
-      "competitionLogo": "/logos/competitions/liga-mx.svg",
-      "country": "Mexico",
-      "crossCountry": null,
-      "homeTeam": "Cruz Azul",
-      "awayTeam": "Toluca",
-      "homeLogo": "/logos/teams/24216a391bc6be432ed9.png",
-      "awayLogo": "/logos/teams/c8da71ef290dba8ded61.png",
-      "kickoffUTC": "2026-12-06T03:00:00.000Z",
-      "kickoffLocal": "Sat 05 Dec, 21:00",
-      "kickoffUK": "Sun 06 Dec, 03:00",
-      "localDate": "2026-12-05",
-      "rivalry": false,
-      "mergeKey": "cruz azul|toluca|2026-12-05",
-      "rawCompetitionLabel": "Semifinales",
-      "rawCompetitionSlug": "liga-mexico",
-      "rawCompetitionCode": null,
-      "homeTeamKey": "cruz azul",
-      "awayTeamKey": "toluca",
-      "channels": [
-        {
-          "name": "Canal 5",
-          "logo": null
-        },
-        {
-          "name": "TUDN",
-          "logo": "/logos/channels/tudn.com.png"
-        },
-        {
-          "name": "ViX Premium",
-          "logo": "/logos/channels/vix.com.jpg"
-        },
-        {
-          "name": "Layvtime",
-          "logo": null
-        },
-        {
-          "name": "Layvtime YouTube",
-          "logo": null
-        },
-        {
-          "name": "Azteca Deportes Network",
-          "logo": "/logos/channels/aztecadeportes.com.png"
-        },
-        {
-          "name": "Azteca Deportes App",
-          "logo": "/logos/channels/aztecadeportes.com.png"
-        },
-        {
-          "name": "Disney+ Premium",
-          "logo": "/logos/channels/disneyplus.com.jpg"
-        },
-        {
-          "name": "Azteca 7",
-          "logo": "/logos/channels/aztecadeportes.com.png"
-        }
-      ],
-      "broadcastGroups": [
-        {
-          "label": "Argentina",
-          "channels": [
-            {
-              "name": "ViX",
-              "logo": "/logos/channels/vix.com.jpg"
-            }
-          ]
-        },
-        {
-          "label": "Brazil",
-          "channels": [
-            {
-              "name": "SportyNet",
-              "logo": null
-            },
-            {
-              "name": "SportyNet Youtube",
-              "logo": null
-            }
-          ]
-        },
-        {
-          "label": "Mexico",
-          "channels": [
-            {
-              "name": "Azteca 7",
-              "logo": "/logos/channels/aztecadeportes.com.png"
-            },
-            {
-              "name": "Azteca Deportes",
-              "logo": "/logos/channels/aztecadeportes.com.png"
-            },
-            {
-              "name": "Azteca Deportes App",
-              "logo": "/logos/channels/aztecadeportes.com.png"
-            },
-            {
-              "name": "Azteca Deportes Network",
-              "logo": "/logos/channels/aztecadeportes.com.png"
-            },
-            {
-              "name": "Canal 5",
-              "logo": null
-            },
-            {
-              "name": "Canal 5 Televisa",
-              "logo": null
-            },
-            {
-              "name": "Disney+ Premium",
-              "logo": "/logos/channels/disneyplus.com.jpg"
-            },
-            {
-              "name": "Layvtime",
-              "logo": null
-            },
-            {
-              "name": "Layvtime YouTube",
-              "logo": null
-            },
-            {
-              "name": "TUDN",
-              "logo": "/logos/channels/tudn.com.png"
-            },
-            {
-              "name": "ViX Premium",
-              "logo": "/logos/channels/vix.com.jpg"
-            }
-          ]
-        },
-        {
-          "label": "US & Canada (Spanish)",
-          "channels": [
-            {
-              "name": "Univision",
-              "logo": "/logos/channels/univision.com.png"
-            }
-          ]
-        },
-        {
-          "label": "US & Canada (English)",
-          "channels": [
-            {
-              "name": "Univision",
-              "logo": "/logos/channels/univision.com.png"
-            },
-            {
-              "name": "ViX",
-              "logo": "/logos/channels/vix.com.jpg"
-            }
-          ]
-        }
-      ],
-      "watchKey": "football:cruz azul|toluca|2026-12-05"
     }
   ],
   "replaySchedule": [
     {
-      "airTimeUTC": "2026-12-12T17:00:00.000Z",
-      "endsAtUTC": "2026-12-12T18:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 17:00",
+      "airTimeUTC": "2026-12-13T02:00:00.000Z",
+      "endsAtUTC": "2026-12-13T04:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 02:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T02:00:00.000Z",
+      "endsAtUTC": "2026-12-13T03:50:00.000Z",
+      "timeUK": "Sun 13 Dec, 02:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T03:50:00.000Z",
+      "endsAtUTC": "2026-12-13T05:40:00.000Z",
+      "timeUK": "Sun 13 Dec, 03:50",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T04:30:00.000Z",
+      "endsAtUTC": "2026-12-13T07:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 04:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T05:40:00.000Z",
+      "endsAtUTC": "2026-12-13T07:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 05:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T07:55:00.000Z",
+      "endsAtUTC": "2026-12-13T08:50:00.000Z",
+      "timeUK": "Sun 13 Dec, 07:55",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Highlights · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T09:00:00.000Z",
+      "endsAtUTC": "2026-12-13T11:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 09:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T11:30:00.000Z",
+      "endsAtUTC": "2026-12-13T13:20:00.000Z",
+      "timeUK": "Sun 13 Dec, 11:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T12:00:00.000Z",
+      "endsAtUTC": "2026-12-13T13:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 12:00",
       "market": "US & Canada (Spanish)",
       "channel": {
         "name": "TUDN",
@@ -1298,26 +1284,77 @@
       "sublabel": "Highlights · Liga MX · played Sun 06 Dec"
     },
     {
-      "airTimeUTC": "2026-12-12T20:00:00.000Z",
-      "endsAtUTC": "2026-12-12T21:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 20:00",
+      "airTimeUTC": "2026-12-13T13:20:00.000Z",
+      "endsAtUTC": "2026-12-13T15:10:00.000Z",
+      "timeUK": "Sun 13 Dec, 13:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T15:10:00.000Z",
+      "endsAtUTC": "2026-12-13T17:40:00.000Z",
+      "timeUK": "Sun 13 Dec, 15:10",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T17:00:00.000Z",
+      "endsAtUTC": "2026-12-13T19:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 17:00",
       "market": "US & Canada (Spanish)",
       "channel": {
-        "name": "TUDN",
-        "logo": "/logos/channels/tudn.com.png"
+        "name": "Fox Deportes",
+        "logo": "/logos/channels/foxdeportes.com.png"
       },
-      "watchKey": "football:cruz azul|toluca|2026-12-05",
-      "label": "Cruz Azul v Toluca",
+      "watchKey": "football:cruz azul|guadalajara|2026-12-10",
+      "label": "Cruz Azul v Chivas Guadalajara",
       "logos": [
         "/logos/teams/24216a391bc6be432ed9.png",
-        "/logos/teams/c8da71ef290dba8ded61.png"
+        "/logos/teams/6b34b00284389a659e36.png"
       ],
-      "sublabel": "Highlights · Liga MX · played Sat 05 Dec"
+      "sublabel": "Full replay · Liga MX · played Thu 10 Dec"
     },
     {
-      "airTimeUTC": "2026-12-12T23:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 23:00",
+      "airTimeUTC": "2026-12-13T17:40:00.000Z",
+      "endsAtUTC": "2026-12-13T19:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 17:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T18:00:00.000Z",
+      "endsAtUTC": "2026-12-13T19:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 18:00",
       "market": "US & Canada (Spanish)",
       "channel": {
         "name": "TUDN",
@@ -1332,9 +1369,9 @@
       "sublabel": "Highlights · Liga MX · played Sun 06 Dec"
     },
     {
-      "airTimeUTC": "2026-12-13T04:00:00.000Z",
-      "endsAtUTC": "2026-12-13T05:00:00.000Z",
-      "timeUK": "Sun 13 Dec, 04:00",
+      "airTimeUTC": "2026-12-13T19:00:00.000Z",
+      "endsAtUTC": "2026-12-13T20:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 19:00",
       "market": "US & Canada (Spanish)",
       "channel": {
         "name": "TUDN",
@@ -1347,45 +1384,740 @@
         "/logos/teams/6b34b00284389a659e36.png"
       ],
       "sublabel": "Highlights · Liga MX · played Thu 10 Dec"
-    }
-  ],
-  "brazilReplaySchedule": [],
-  "brazilGuideSchedule": [],
-  "argentinaReplaySchedule": [],
-  "argentinaGuideSchedule": [
+    },
     {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
+      "airTimeUTC": "2026-12-13T19:30:00.000Z",
+      "endsAtUTC": "2026-12-13T21:20:00.000Z",
+      "timeUK": "Sun 13 Dec, 19:30",
       "market": "Argentina",
       "channel": {
         "name": "ESPN Premium",
         "logo": "/logos/channels/espn.com.png"
       },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
       "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
       ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
     },
     {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
+      "airTimeUTC": "2026-12-13T21:00:00.000Z",
+      "endsAtUTC": "2026-12-13T22:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 21:00",
+      "market": "US & Canada (Spanish)",
+      "channel": {
+        "name": "TUDN",
+        "logo": "/logos/channels/tudn.com.png"
+      },
+      "watchKey": "football:guadalajara|monterrey|2026-12-06",
+      "label": "Chivas Guadalajara v Monterrey",
+      "logos": [
+        "/logos/teams/6b34b00284389a659e36.png",
+        "/logos/teams/6adfc5fdff6a46e7c5c3.png"
+      ],
+      "sublabel": "Highlights · Liga MX · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T21:00:00.000Z",
+      "endsAtUTC": "2026-12-13T23:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 21:00",
+      "market": "US & Canada (Spanish)",
+      "channel": {
+        "name": "Fox Deportes",
+        "logo": "/logos/channels/foxdeportes.com.png"
+      },
+      "watchKey": "football:cruz azul|guadalajara|2026-12-10",
+      "label": "Cruz Azul v Chivas Guadalajara",
+      "logos": [
+        "/logos/teams/24216a391bc6be432ed9.png",
+        "/logos/teams/6b34b00284389a659e36.png"
+      ],
+      "sublabel": "Full replay · Liga MX · played Thu 10 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T21:20:00.000Z",
+      "endsAtUTC": "2026-12-13T23:50:00.000Z",
+      "timeUK": "Sun 13 Dec, 21:20",
       "market": "Argentina",
       "channel": {
-        "name": "TNT Sports",
-        "logo": "/logos/channels/tntsports.co.uk.png"
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
       },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T21:20:00.000Z",
+      "endsAtUTC": "2026-12-13T23:10:00.000Z",
+      "timeUK": "Sun 13 Dec, 21:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
       "logos": [
         "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
+        "/logos/teams/abf76051189f0a3d044d.png"
       ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T23:00:00.000Z",
+      "endsAtUTC": "2026-12-14T00:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 23:00",
+      "market": "US & Canada (Spanish)",
+      "channel": {
+        "name": "TUDN",
+        "logo": "/logos/channels/tudn.com.png"
+      },
+      "watchKey": "football:cruz azul|guadalajara|2026-12-10",
+      "label": "Cruz Azul v Chivas Guadalajara",
+      "logos": [
+        "/logos/teams/24216a391bc6be432ed9.png",
+        "/logos/teams/6b34b00284389a659e36.png"
+      ],
+      "sublabel": "Highlights · Liga MX · played Thu 10 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T23:50:00.000Z",
+      "endsAtUTC": "2026-12-14T01:40:00.000Z",
+      "timeUK": "Sun 13 Dec, 23:50",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T01:00:00.000Z",
+      "endsAtUTC": "2026-12-14T03:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 01:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T02:00:00.000Z",
+      "endsAtUTC": "2026-12-14T03:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 02:00",
+      "market": "US & Canada (Spanish)",
+      "channel": {
+        "name": "TUDN",
+        "logo": "/logos/channels/tudn.com.png"
+      },
+      "watchKey": "football:cruz azul|guadalajara|2026-12-10",
+      "label": "Cruz Azul v Chivas Guadalajara",
+      "logos": [
+        "/logos/teams/24216a391bc6be432ed9.png",
+        "/logos/teams/6b34b00284389a659e36.png"
+      ],
+      "sublabel": "Highlights · Liga MX · played Thu 10 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T02:00:00.000Z",
+      "endsAtUTC": "2026-12-14T04:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 02:00",
+      "market": "US & Canada (Spanish)",
+      "channel": {
+        "name": "Fox Deportes",
+        "logo": "/logos/channels/foxdeportes.com.png"
+      },
+      "watchKey": "football:cruz azul|guadalajara|2026-12-10",
+      "label": "Cruz Azul v Chivas Guadalajara",
+      "logos": [
+        "/logos/teams/24216a391bc6be432ed9.png",
+        "/logos/teams/6b34b00284389a659e36.png"
+      ],
+      "sublabel": "Full replay · Liga MX · played Thu 10 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T03:30:00.000Z",
+      "endsAtUTC": "2026-12-14T06:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 03:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T07:00:00.000Z",
+      "endsAtUTC": "2026-12-14T08:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 07:00",
+      "market": "US & Canada (Spanish)",
+      "channel": {
+        "name": "TUDN",
+        "logo": "/logos/channels/tudn.com.png"
+      },
+      "watchKey": "football:guadalajara|cruz azul|2026-12-13",
+      "label": "Chivas Guadalajara v Cruz Azul",
+      "logos": [
+        "/logos/teams/6b34b00284389a659e36.png",
+        "/logos/teams/24216a391bc6be432ed9.png"
+      ],
+      "sublabel": "Highlights · Liga MX · played Sun 13 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T13:10:00.000Z",
+      "endsAtUTC": "2026-12-14T15:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 13:10",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T13:30:00.000Z",
+      "endsAtUTC": "2026-12-14T15:30:00.000Z",
+      "timeUK": "Mon 14 Dec, 13:30",
+      "market": "Spain",
+      "channel": {
+        "name": "beIN Sports España",
+        "logo": "/logos/channels/beinsports.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-15T01:40:00.000Z",
+      "endsAtUTC": "2026-12-15T04:10:00.000Z",
+      "timeUK": "Tue 15 Dec, 01:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    }
+  ],
+  "brazilReplaySchedule": [],
+  "brazilGuideSchedule": [],
+  "argentinaReplaySchedule": [
+    {
+      "airTimeUTC": "2026-12-13T02:00:00.000Z",
+      "endsAtUTC": "2026-12-13T04:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 02:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T02:00:00.000Z",
+      "endsAtUTC": "2026-12-13T03:50:00.000Z",
+      "timeUK": "Sun 13 Dec, 02:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T03:50:00.000Z",
+      "endsAtUTC": "2026-12-13T05:40:00.000Z",
+      "timeUK": "Sun 13 Dec, 03:50",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T04:30:00.000Z",
+      "endsAtUTC": "2026-12-13T07:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 04:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T05:40:00.000Z",
+      "endsAtUTC": "2026-12-13T07:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 05:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T07:55:00.000Z",
+      "endsAtUTC": "2026-12-13T08:50:00.000Z",
+      "timeUK": "Sun 13 Dec, 07:55",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Highlights · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T09:00:00.000Z",
+      "endsAtUTC": "2026-12-13T11:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 09:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T11:30:00.000Z",
+      "endsAtUTC": "2026-12-13T13:20:00.000Z",
+      "timeUK": "Sun 13 Dec, 11:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T13:20:00.000Z",
+      "endsAtUTC": "2026-12-13T15:10:00.000Z",
+      "timeUK": "Sun 13 Dec, 13:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T15:10:00.000Z",
+      "endsAtUTC": "2026-12-13T17:40:00.000Z",
+      "timeUK": "Sun 13 Dec, 15:10",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T17:40:00.000Z",
+      "endsAtUTC": "2026-12-13T19:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 17:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T19:30:00.000Z",
+      "endsAtUTC": "2026-12-13T21:20:00.000Z",
+      "timeUK": "Sun 13 Dec, 19:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T21:20:00.000Z",
+      "endsAtUTC": "2026-12-13T23:50:00.000Z",
+      "timeUK": "Sun 13 Dec, 21:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T21:20:00.000Z",
+      "endsAtUTC": "2026-12-13T23:10:00.000Z",
+      "timeUK": "Sun 13 Dec, 21:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T23:50:00.000Z",
+      "endsAtUTC": "2026-12-14T01:40:00.000Z",
+      "timeUK": "Sun 13 Dec, 23:50",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T01:00:00.000Z",
+      "endsAtUTC": "2026-12-14T03:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 01:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T03:30:00.000Z",
+      "endsAtUTC": "2026-12-14T06:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 03:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T13:10:00.000Z",
+      "endsAtUTC": "2026-12-14T15:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 13:10",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-15T01:40:00.000Z",
+      "endsAtUTC": "2026-12-15T04:10:00.000Z",
+      "timeUK": "Tue 15 Dec, 01:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    }
+  ],
+  "argentinaGuideSchedule": [
+    {
+      "airTimeUTC": "2026-12-13T02:00:00.000Z",
+      "endsAtUTC": "2026-12-13T04:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 02:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T02:00:00.000Z",
+      "endsAtUTC": "2026-12-13T03:50:00.000Z",
+      "timeUK": "Sun 13 Dec, 02:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T03:50:00.000Z",
+      "endsAtUTC": "2026-12-13T05:40:00.000Z",
+      "timeUK": "Sun 13 Dec, 03:50",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T04:30:00.000Z",
+      "endsAtUTC": "2026-12-13T07:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 04:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T05:40:00.000Z",
+      "endsAtUTC": "2026-12-13T07:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 05:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T07:55:00.000Z",
+      "endsAtUTC": "2026-12-13T08:50:00.000Z",
+      "timeUK": "Sun 13 Dec, 07:55",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Highlights · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T09:00:00.000Z",
+      "endsAtUTC": "2026-12-13T11:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 09:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T10:40:00.000Z",
+      "endsAtUTC": "2026-12-13T12:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 10:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "River Plate v Lanús",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-13T11:30:00.000Z",
+      "endsAtUTC": "2026-12-13T13:20:00.000Z",
+      "timeUK": "Sun 13 Dec, 11:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
     },
     {
       "airTimeUTC": "2026-12-13T12:00:00.000Z",
@@ -1400,166 +2132,764 @@
       "label": "River Plate v Belgrano (Cba.)",
       "logos": [],
       "sublabel": "Live / scheduled"
+    },
+    {
+      "airTimeUTC": "2026-12-13T12:30:00.000Z",
+      "endsAtUTC": "2026-12-13T14:20:00.000Z",
+      "timeUK": "Sun 13 Dec, 12:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Rosario Central v Gimnasia y Esgrima",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-13T13:20:00.000Z",
+      "endsAtUTC": "2026-12-13T15:10:00.000Z",
+      "timeUK": "Sun 13 Dec, 13:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T14:20:00.000Z",
+      "endsAtUTC": "2026-12-13T17:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 14:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Rosario Central v Barracas Central",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-13T15:10:00.000Z",
+      "endsAtUTC": "2026-12-13T17:40:00.000Z",
+      "timeUK": "Sun 13 Dec, 15:10",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T17:00:00.000Z",
+      "endsAtUTC": "2026-12-13T19:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 17:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v Gimnasia",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-13T17:40:00.000Z",
+      "endsAtUTC": "2026-12-13T19:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 17:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T19:30:00.000Z",
+      "endsAtUTC": "2026-12-13T21:20:00.000Z",
+      "timeUK": "Sun 13 Dec, 19:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T19:30:00.000Z",
+      "endsAtUTC": "2026-12-13T21:20:00.000Z",
+      "timeUK": "Sun 13 Dec, 19:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Instituto v River Plate",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-13T21:20:00.000Z",
+      "endsAtUTC": "2026-12-13T23:50:00.000Z",
+      "timeUK": "Sun 13 Dec, 21:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T21:20:00.000Z",
+      "endsAtUTC": "2026-12-13T23:10:00.000Z",
+      "timeUK": "Sun 13 Dec, 21:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T23:10:00.000Z",
+      "endsAtUTC": "2026-12-14T01:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 23:10",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T23:50:00.000Z",
+      "endsAtUTC": "2026-12-14T01:40:00.000Z",
+      "timeUK": "Sun 13 Dec, 23:50",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T00:00:00.000Z",
+      "endsAtUTC": "2026-12-14T02:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 00:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "Fox Sports Argentina",
+        "logo": "/logos/channels/foxsports.com.ar.jpg"
+      },
+      "watchKey": null,
+      "label": "River Plate v Boca Juniors",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-14T01:00:00.000Z",
+      "endsAtUTC": "2026-12-14T03:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 01:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T01:40:00.000Z",
+      "endsAtUTC": "2026-12-14T03:30:00.000Z",
+      "timeUK": "Mon 14 Dec, 01:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T03:00:00.000Z",
+      "endsAtUTC": "2026-12-14T04:50:00.000Z",
+      "timeUK": "Mon 14 Dec, 03:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Talleres v Boca Juniors",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-14T03:30:00.000Z",
+      "endsAtUTC": "2026-12-14T06:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 03:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T06:40:00.000Z",
+      "endsAtUTC": "2026-12-14T08:30:00.000Z",
+      "timeUK": "Mon 14 Dec, 06:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Racing Club v Independiente",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-14T07:05:00.000Z",
+      "endsAtUTC": "2026-12-14T08:55:00.000Z",
+      "timeUK": "Mon 14 Dec, 07:05",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "River Plate v Lanús",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-14T08:55:00.000Z",
+      "endsAtUTC": "2026-12-14T10:45:00.000Z",
+      "timeUK": "Mon 14 Dec, 08:55",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Argentinos Juniors v Independiente",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-14T09:30:00.000Z",
+      "endsAtUTC": "2026-12-14T11:20:00.000Z",
+      "timeUK": "Mon 14 Dec, 09:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Belgrano v Rosario Central",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-14T10:45:00.000Z",
+      "endsAtUTC": "2026-12-14T11:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 10:45",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v River Plate",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-14T11:00:00.000Z",
+      "endsAtUTC": "2026-12-14T12:50:00.000Z",
+      "timeUK": "Mon 14 Dec, 11:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Rosario Central v Gimnasia y Esgrima",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-14T11:20:00.000Z",
+      "endsAtUTC": "2026-12-14T13:10:00.000Z",
+      "timeUK": "Mon 14 Dec, 11:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Talleres v Boca Juniors",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-14T12:50:00.000Z",
+      "endsAtUTC": "2026-12-14T14:40:00.000Z",
+      "timeUK": "Mon 14 Dec, 12:50",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v Independiente Rivadavia",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-14T13:10:00.000Z",
+      "endsAtUTC": "2026-12-14T15:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 13:10",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T14:40:00.000Z",
+      "endsAtUTC": "2026-12-14T16:30:00.000Z",
+      "timeUK": "Mon 14 Dec, 14:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Instituto v River Plate",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-14T16:30:00.000Z",
+      "endsAtUTC": "2026-12-14T18:20:00.000Z",
+      "timeUK": "Mon 14 Dec, 16:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Vélez Sársfield v Independiente",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-14T18:20:00.000Z",
+      "endsAtUTC": "2026-12-14T20:10:00.000Z",
+      "timeUK": "Mon 14 Dec, 18:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Instituto v River Plate",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-14T19:00:00.000Z",
+      "endsAtUTC": "2026-12-14T21:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 19:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "Fox Sports 2 Argentina",
+        "logo": "/logos/channels/foxsports.com.ar.jpg"
+      },
+      "watchKey": null,
+      "label": "River Plate v Boca Juniors",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-14T20:10:00.000Z",
+      "endsAtUTC": "2026-12-14T21:05:00.000Z",
+      "timeUK": "Mon 14 Dec, 20:10",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v Gimansia LP",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-14T21:05:00.000Z",
+      "endsAtUTC": "2026-12-14T22:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 21:05",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Instituto v River Plate",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-14T21:45:00.000Z",
+      "endsAtUTC": "2026-12-14T22:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 21:45",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN 2 Argentina",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Palmeiras v Estudiantes",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-14T22:00:00.000Z",
+      "endsAtUTC": "2026-12-14T23:50:00.000Z",
+      "timeUK": "Mon 14 Dec, 22:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T23:50:00.000Z",
+      "endsAtUTC": "2026-12-15T01:40:00.000Z",
+      "timeUK": "Mon 14 Dec, 23:50",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-15T01:40:00.000Z",
+      "endsAtUTC": "2026-12-15T04:10:00.000Z",
+      "timeUK": "Tue 15 Dec, 01:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-15T02:30:00.000Z",
+      "endsAtUTC": "2026-12-15T04:20:00.000Z",
+      "timeUK": "Tue 15 Dec, 02:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v River Plate",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-15T04:20:00.000Z",
+      "endsAtUTC": "2026-12-15T06:10:00.000Z",
+      "timeUK": "Tue 15 Dec, 04:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v Estudiantes",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-15T05:10:00.000Z",
+      "endsAtUTC": "2026-12-15T07:00:00.000Z",
+      "timeUK": "Tue 15 Dec, 05:10",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-15T06:10:00.000Z",
+      "endsAtUTC": "2026-12-15T08:00:00.000Z",
+      "timeUK": "Tue 15 Dec, 06:10",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Newell's v Boca Juniors",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-15T07:00:00.000Z",
+      "endsAtUTC": "2026-12-15T08:50:00.000Z",
+      "timeUK": "Tue 15 Dec, 07:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Rosario Central v Gimnasia y Esgrima",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-15T08:55:00.000Z",
+      "endsAtUTC": "2026-12-15T10:45:00.000Z",
+      "timeUK": "Tue 15 Dec, 08:55",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v Independiente Rivadavia",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-15T09:30:00.000Z",
+      "endsAtUTC": "2026-12-15T11:20:00.000Z",
+      "timeUK": "Tue 15 Dec, 09:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v Vélez Sarsfield",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-15T10:45:00.000Z",
+      "endsAtUTC": "2026-12-15T12:35:00.000Z",
+      "timeUK": "Tue 15 Dec, 10:45",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "River Plate v Lanús",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-15T12:35:00.000Z",
+      "endsAtUTC": "2026-12-15T14:25:00.000Z",
+      "timeUK": "Tue 15 Dec, 12:35",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Argentinos Juniors v Independiente",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-15T14:25:00.000Z",
+      "endsAtUTC": "2026-12-15T16:15:00.000Z",
+      "timeUK": "Tue 15 Dec, 14:25",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Rosario Central v Gimnasia y Esgrima",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-15T16:15:00.000Z",
+      "endsAtUTC": "2026-12-15T18:05:00.000Z",
+      "timeUK": "Tue 15 Dec, 16:15",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v Independiente Rivadavia",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-15T18:05:00.000Z",
+      "endsAtUTC": "2026-12-15T19:55:00.000Z",
+      "timeUK": "Tue 15 Dec, 18:05",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Rosario Central v Barracas Central",
+      "logos": [],
+      "sublabel": "Argentina guide"
+    },
+    {
+      "airTimeUTC": "2026-12-15T19:55:00.000Z",
+      "endsAtUTC": "2026-12-15T21:45:00.000Z",
+      "timeUK": "Tue 15 Dec, 19:55",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v Gimnasia",
+      "logos": [],
+      "sublabel": "Argentina guide"
     }
   ],
   "mexicoReplaySchedule": [],
-  "mexicoGuideSchedule": [
+  "mexicoGuideSchedule": [],
+  "spainReplaySchedule": [
     {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Mexico",
+      "airTimeUTC": "2026-12-14T13:30:00.000Z",
+      "endsAtUTC": "2026-12-14T15:30:00.000Z",
+      "timeUK": "Mon 14 Dec, 13:30",
+      "market": "Spain",
       "channel": {
-        "name": "Disney+ Premium Mexico",
-        "logo": null
+        "name": "beIN Sports España",
+        "logo": "/logos/channels/beinsports.com.png"
       },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
       "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
       ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Mexico",
-      "channel": {
-        "name": "ViX",
-        "logo": "/logos/channels/vix.com.jpg"
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-13T01:00:00.000Z",
-      "endsAtUTC": "2026-12-13T03:00:00.000Z",
-      "timeUK": "Sun 13 Dec, 01:00",
-      "market": "Mexico",
-      "channel": {
-        "name": "TUDN",
-        "logo": "/logos/channels/tudn.com.png"
-      },
-      "watchKey": "football:guadalajara|monterrey|2026-12-06",
-      "label": "Chivas Guadalajara v Monterrey",
-      "logos": [
-        "/logos/teams/6b34b00284389a659e36.png",
-        "/logos/teams/6adfc5fdff6a46e7c5c3.png"
-      ],
-      "sublabel": "Live / scheduled · Liga MX · played Sun 06 Dec"
-    },
-    {
-      "airTimeUTC": "2026-12-13T01:00:00.000Z",
-      "endsAtUTC": "2026-12-13T03:00:00.000Z",
-      "timeUK": "Sun 13 Dec, 01:00",
-      "market": "Mexico",
-      "channel": {
-        "name": "ViX",
-        "logo": "/logos/channels/vix.com.jpg"
-      },
-      "watchKey": "football:guadalajara|monterrey|2026-12-06",
-      "label": "Chivas Guadalajara v Monterrey",
-      "logos": [
-        "/logos/teams/6b34b00284389a659e36.png",
-        "/logos/teams/6adfc5fdff6a46e7c5c3.png"
-      ],
-      "sublabel": "Live / scheduled · Liga MX · played Sun 06 Dec"
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
     }
   ],
-  "spainReplaySchedule": [],
   "spainGuideSchedule": [
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Spain",
-      "channel": {
-        "name": "M+ Vamos",
-        "logo": "/logos/channels/movistar.es.png"
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Spain",
-      "channel": {
-        "name": "M+ #Vamos Bar",
-        "logo": "/logos/channels/movistar.es.png"
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Spain",
-      "channel": {
-        "name": "Fanatiz",
-        "logo": "/logos/channels/fanatiz.com.png"
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Spain",
-      "channel": {
-        "name": "M+ Liga de Campeones",
-        "logo": "/logos/channels/movistar.es.png"
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Spain",
-      "channel": {
-        "name": "#Vamos",
-        "logo": null
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
     {
       "airTimeUTC": "2026-12-14T02:07:00.000Z",
       "endsAtUTC": "2026-12-14T04:07:00.000Z",
@@ -1576,13 +2906,338 @@
         "/logos/teams/24216a391bc6be432ed9.png"
       ],
       "sublabel": "Live / scheduled · Liga MX"
+    },
+    {
+      "airTimeUTC": "2026-12-14T13:30:00.000Z",
+      "endsAtUTC": "2026-12-14T15:30:00.000Z",
+      "timeUK": "Mon 14 Dec, 13:30",
+      "market": "Spain",
+      "channel": {
+        "name": "beIN Sports España",
+        "logo": "/logos/channels/beinsports.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
     }
   ],
   "allGuideSchedule": [
     {
-      "airTimeUTC": "2026-12-12T16:55:00.000Z",
-      "endsAtUTC": "2026-12-12T19:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 16:55",
+      "airTimeUTC": "2026-12-13T02:00:00.000Z",
+      "endsAtUTC": "2026-12-13T04:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 02:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T02:00:00.000Z",
+      "endsAtUTC": "2026-12-13T03:50:00.000Z",
+      "timeUK": "Sun 13 Dec, 02:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T03:50:00.000Z",
+      "endsAtUTC": "2026-12-13T05:40:00.000Z",
+      "timeUK": "Sun 13 Dec, 03:50",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T04:30:00.000Z",
+      "endsAtUTC": "2026-12-13T07:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 04:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T05:40:00.000Z",
+      "endsAtUTC": "2026-12-13T07:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 05:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T07:55:00.000Z",
+      "endsAtUTC": "2026-12-13T08:50:00.000Z",
+      "timeUK": "Sun 13 Dec, 07:55",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Highlights · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T09:00:00.000Z",
+      "endsAtUTC": "2026-12-13T11:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 09:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T10:40:00.000Z",
+      "endsAtUTC": "2026-12-13T12:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 10:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "River Plate v Lanús",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-13T11:30:00.000Z",
+      "endsAtUTC": "2026-12-13T13:20:00.000Z",
+      "timeUK": "Sun 13 Dec, 11:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T12:00:00.000Z",
+      "endsAtUTC": "2026-12-13T13:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 12:00",
+      "market": "US & Canada (Spanish)",
+      "channel": {
+        "name": "TUDN",
+        "logo": "/logos/channels/tudn.com.png"
+      },
+      "watchKey": "football:guadalajara|monterrey|2026-12-06",
+      "label": "Chivas Guadalajara v Monterrey",
+      "logos": [
+        "/logos/teams/6b34b00284389a659e36.png",
+        "/logos/teams/6adfc5fdff6a46e7c5c3.png"
+      ],
+      "sublabel": "Highlights · Liga MX · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T12:00:00.000Z",
+      "endsAtUTC": "2026-12-13T14:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 12:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "LPF Play",
+        "logo": "/logos/channels/lpfplay.com.png"
+      },
+      "watchKey": null,
+      "label": "River Plate v Belgrano (Cba.)",
+      "logos": [],
+      "sublabel": "Live / scheduled"
+    },
+    {
+      "airTimeUTC": "2026-12-13T12:30:00.000Z",
+      "endsAtUTC": "2026-12-13T14:20:00.000Z",
+      "timeUK": "Sun 13 Dec, 12:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Rosario Central v Gimnasia y Esgrima",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-13T13:20:00.000Z",
+      "endsAtUTC": "2026-12-13T15:10:00.000Z",
+      "timeUK": "Sun 13 Dec, 13:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T14:20:00.000Z",
+      "endsAtUTC": "2026-12-13T17:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 14:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Rosario Central v Barracas Central",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-13T15:10:00.000Z",
+      "endsAtUTC": "2026-12-13T17:40:00.000Z",
+      "timeUK": "Sun 13 Dec, 15:10",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T17:00:00.000Z",
+      "endsAtUTC": "2026-12-13T19:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 17:00",
+      "market": "US & Canada (Spanish)",
+      "channel": {
+        "name": "Fox Deportes",
+        "logo": "/logos/channels/foxdeportes.com.png"
+      },
+      "watchKey": "football:guadalajara|cruz azul|2026-12-13",
+      "label": "Chivas Guadalajara v Cruz Azul",
+      "logos": [
+        "/logos/teams/6b34b00284389a659e36.png",
+        "/logos/teams/24216a391bc6be432ed9.png"
+      ],
+      "sublabel": "Live / scheduled · Liga MX"
+    },
+    {
+      "airTimeUTC": "2026-12-13T17:00:00.000Z",
+      "endsAtUTC": "2026-12-13T19:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 17:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v Gimnasia",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-13T17:40:00.000Z",
+      "endsAtUTC": "2026-12-13T19:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 17:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T18:00:00.000Z",
+      "endsAtUTC": "2026-12-13T19:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 18:00",
+      "market": "US & Canada (Spanish)",
+      "channel": {
+        "name": "TUDN",
+        "logo": "/logos/channels/tudn.com.png"
+      },
+      "watchKey": "football:guadalajara|monterrey|2026-12-06",
+      "label": "Chivas Guadalajara v Monterrey",
+      "logos": [
+        "/logos/teams/6b34b00284389a659e36.png",
+        "/logos/teams/6adfc5fdff6a46e7c5c3.png"
+      ],
+      "sublabel": "Highlights · Liga MX · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T18:30:00.000Z",
+      "endsAtUTC": "2026-12-13T19:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 18:30",
       "market": "US & Canada (Spanish)",
       "channel": {
         "name": "beIN Sports en Español",
@@ -1591,383 +3246,12 @@
       "watchKey": null,
       "label": "Palmeiras v Mamelodi Sundowns",
       "logos": [],
-      "sublabel": "Live / scheduled"
+      "sublabel": "All channels"
     },
     {
-      "airTimeUTC": "2026-12-12T16:55:00.000Z",
-      "endsAtUTC": "2026-12-12T19:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 16:55",
-      "market": "US & Canada (English)",
-      "channel": {
-        "name": "beIN Sports 4",
-        "logo": "/logos/channels/beinsports.com.png"
-      },
-      "watchKey": null,
-      "label": "Palmeiras v Mamelodi Sundowns",
-      "logos": [],
-      "sublabel": "Live / scheduled"
-    },
-    {
-      "airTimeUTC": "2026-12-12T17:00:00.000Z",
-      "endsAtUTC": "2026-12-12T18:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 17:00",
-      "market": "US & Canada (Spanish)",
-      "channel": {
-        "name": "TUDN",
-        "logo": "/logos/channels/tudn.com.png"
-      },
-      "watchKey": "football:guadalajara|monterrey|2026-12-06",
-      "label": "Chivas Guadalajara v Monterrey",
-      "logos": [
-        "/logos/teams/6b34b00284389a659e36.png",
-        "/logos/teams/6adfc5fdff6a46e7c5c3.png"
-      ],
-      "sublabel": "Highlights · Liga MX · played Sun 06 Dec"
-    },
-    {
-      "airTimeUTC": "2026-12-12T20:00:00.000Z",
-      "endsAtUTC": "2026-12-12T21:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 20:00",
-      "market": "US & Canada (Spanish)",
-      "channel": {
-        "name": "TUDN",
-        "logo": "/logos/channels/tudn.com.png"
-      },
-      "watchKey": "football:cruz azul|toluca|2026-12-05",
-      "label": "Cruz Azul v Toluca",
-      "logos": [
-        "/logos/teams/24216a391bc6be432ed9.png",
-        "/logos/teams/c8da71ef290dba8ded61.png"
-      ],
-      "sublabel": "Highlights · Liga MX · played Sat 05 Dec"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "US & Canada (Spanish)",
-      "channel": {
-        "name": "Fox Deportes",
-        "logo": "/logos/channels/foxdeportes.com.png"
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Argentina",
-      "channel": {
-        "name": "ESPN Premium",
-        "logo": "/logos/channels/espn.com.png"
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Argentina",
-      "channel": {
-        "name": "TNT Sports",
-        "logo": "/logos/channels/tntsports.co.uk.png"
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Spain",
-      "channel": {
-        "name": "M+ Vamos",
-        "logo": "/logos/channels/movistar.es.png"
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Spain",
-      "channel": {
-        "name": "M+ #Vamos Bar",
-        "logo": "/logos/channels/movistar.es.png"
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Spain",
-      "channel": {
-        "name": "Fanatiz",
-        "logo": "/logos/channels/fanatiz.com.png"
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Spain",
-      "channel": {
-        "name": "M+ Liga de Campeones",
-        "logo": "/logos/channels/movistar.es.png"
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Germany",
-      "channel": {
-        "name": "DAZN",
-        "logo": "/logos/channels/dazn.com.png"
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Germany",
-      "channel": {
-        "name": "Sportdigital+",
-        "logo": null
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Germany",
-      "channel": {
-        "name": "Sportdigital FUSSBALL",
-        "logo": null
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Spain",
-      "channel": {
-        "name": "#Vamos",
-        "logo": null
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Italy",
-      "channel": {
-        "name": "SportItalia",
-        "logo": null
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Mexico",
-      "channel": {
-        "name": "Disney+ Premium Mexico",
-        "logo": null
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "Mexico",
-      "channel": {
-        "name": "ViX",
-        "logo": "/logos/channels/vix.com.jpg"
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "UK",
-      "channel": {
-        "name": "Premier Sports 1 HD",
-        "logo": null
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "UK",
-      "channel": {
-        "name": "Premier Sports 1 UK",
-        "logo": null
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "UK",
-      "channel": {
-        "name": "Premier Sports Player",
-        "logo": null
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 22:00",
-      "market": "US & Canada (English)",
-      "channel": {
-        "name": "Fanatiz USA",
-        "logo": null
-      },
-      "watchKey": "football:rosario central|river plate|2026-12-12",
-      "label": "Rosario Central v River Plate",
-      "logos": [
-        "/logos/teams/5e964588fe5b11af8cfb.png",
-        "/logos/teams/6af619d1b2a285ecde08.png"
-      ],
-      "sublabel": "Live / scheduled · Liga Profesional de Fútbol"
-    },
-    {
-      "airTimeUTC": "2026-12-12T23:00:00.000Z",
-      "endsAtUTC": "2026-12-13T00:00:00.000Z",
-      "timeUK": "Sat 12 Dec, 23:00",
-      "market": "US & Canada (Spanish)",
-      "channel": {
-        "name": "TUDN",
-        "logo": "/logos/channels/tudn.com.png"
-      },
-      "watchKey": "football:guadalajara|monterrey|2026-12-06",
-      "label": "Chivas Guadalajara v Monterrey",
-      "logos": [
-        "/logos/teams/6b34b00284389a659e36.png",
-        "/logos/teams/6adfc5fdff6a46e7c5c3.png"
-      ],
-      "sublabel": "Highlights · Liga MX · played Sun 06 Dec"
-    },
-    {
-      "airTimeUTC": "2026-12-13T00:00:00.000Z",
-      "endsAtUTC": "2026-12-13T02:00:00.000Z",
-      "timeUK": "Sun 13 Dec, 00:00",
+      "airTimeUTC": "2026-12-13T19:00:00.000Z",
+      "endsAtUTC": "2026-12-13T19:30:00.000Z",
+      "timeUK": "Sun 13 Dec, 19:00",
       "market": "US & Canada (English)",
       "channel": {
         "name": "beIN Sports",
@@ -1979,57 +3263,9 @@
       "sublabel": "All channels"
     },
     {
-      "airTimeUTC": "2026-12-13T01:00:00.000Z",
-      "endsAtUTC": "2026-12-13T03:00:00.000Z",
-      "timeUK": "Sun 13 Dec, 01:00",
-      "market": "US & Canada (Spanish)",
-      "channel": {
-        "name": "TUDN",
-        "logo": "/logos/channels/tudn.com.png"
-      },
-      "watchKey": "football:guadalajara|monterrey|2026-12-06",
-      "label": "Chivas Guadalajara v Monterrey",
-      "logos": [
-        "/logos/teams/6b34b00284389a659e36.png",
-        "/logos/teams/6adfc5fdff6a46e7c5c3.png"
-      ],
-      "sublabel": "Live / scheduled · Liga MX · played Sun 06 Dec"
-    },
-    {
-      "airTimeUTC": "2026-12-13T01:00:00.000Z",
-      "endsAtUTC": "2026-12-13T03:00:00.000Z",
-      "timeUK": "Sun 13 Dec, 01:00",
-      "market": "Mexico",
-      "channel": {
-        "name": "ViX",
-        "logo": "/logos/channels/vix.com.jpg"
-      },
-      "watchKey": "football:guadalajara|monterrey|2026-12-06",
-      "label": "Chivas Guadalajara v Monterrey",
-      "logos": [
-        "/logos/teams/6b34b00284389a659e36.png",
-        "/logos/teams/6adfc5fdff6a46e7c5c3.png"
-      ],
-      "sublabel": "Live / scheduled · Liga MX · played Sun 06 Dec"
-    },
-    {
-      "airTimeUTC": "2026-12-13T02:00:00.000Z",
-      "endsAtUTC": "2026-12-13T04:00:00.000Z",
-      "timeUK": "Sun 13 Dec, 02:00",
-      "market": "US & Canada (Spanish)",
-      "channel": {
-        "name": "beIN Sports en Español",
-        "logo": "/logos/channels/beinsports.com.png"
-      },
-      "watchKey": null,
-      "label": "Palmeiras v Mamelodi Sundowns",
-      "logos": [],
-      "sublabel": "All channels"
-    },
-    {
-      "airTimeUTC": "2026-12-13T04:00:00.000Z",
-      "endsAtUTC": "2026-12-13T05:00:00.000Z",
-      "timeUK": "Sun 13 Dec, 04:00",
+      "airTimeUTC": "2026-12-13T19:00:00.000Z",
+      "endsAtUTC": "2026-12-13T20:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 19:00",
       "market": "US & Canada (Spanish)",
       "channel": {
         "name": "TUDN",
@@ -2044,18 +3280,270 @@
       "sublabel": "Live / scheduled · Liga MX"
     },
     {
-      "airTimeUTC": "2026-12-13T12:00:00.000Z",
-      "endsAtUTC": "2026-12-13T14:00:00.000Z",
-      "timeUK": "Sun 13 Dec, 12:00",
+      "airTimeUTC": "2026-12-13T19:30:00.000Z",
+      "endsAtUTC": "2026-12-13T21:20:00.000Z",
+      "timeUK": "Sun 13 Dec, 19:30",
       "market": "Argentina",
       "channel": {
-        "name": "LPF Play",
-        "logo": "/logos/channels/lpfplay.com.png"
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T19:30:00.000Z",
+      "endsAtUTC": "2026-12-13T21:20:00.000Z",
+      "timeUK": "Sun 13 Dec, 19:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
       },
       "watchKey": null,
-      "label": "River Plate v Belgrano (Cba.)",
+      "label": "Instituto v River Plate",
       "logos": [],
-      "sublabel": "Live / scheduled"
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-13T21:00:00.000Z",
+      "endsAtUTC": "2026-12-13T22:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 21:00",
+      "market": "US & Canada (Spanish)",
+      "channel": {
+        "name": "TUDN",
+        "logo": "/logos/channels/tudn.com.png"
+      },
+      "watchKey": "football:guadalajara|monterrey|2026-12-06",
+      "label": "Chivas Guadalajara v Monterrey",
+      "logos": [
+        "/logos/teams/6b34b00284389a659e36.png",
+        "/logos/teams/6adfc5fdff6a46e7c5c3.png"
+      ],
+      "sublabel": "Highlights · Liga MX · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T21:00:00.000Z",
+      "endsAtUTC": "2026-12-13T23:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 21:00",
+      "market": "US & Canada (Spanish)",
+      "channel": {
+        "name": "Fox Deportes",
+        "logo": "/logos/channels/foxdeportes.com.png"
+      },
+      "watchKey": "football:guadalajara|cruz azul|2026-12-13",
+      "label": "Chivas Guadalajara v Cruz Azul",
+      "logos": [
+        "/logos/teams/6b34b00284389a659e36.png",
+        "/logos/teams/24216a391bc6be432ed9.png"
+      ],
+      "sublabel": "Live / scheduled · Liga MX"
+    },
+    {
+      "airTimeUTC": "2026-12-13T21:20:00.000Z",
+      "endsAtUTC": "2026-12-13T23:50:00.000Z",
+      "timeUK": "Sun 13 Dec, 21:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T21:20:00.000Z",
+      "endsAtUTC": "2026-12-13T23:10:00.000Z",
+      "timeUK": "Sun 13 Dec, 21:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T23:00:00.000Z",
+      "endsAtUTC": "2026-12-14T00:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 23:00",
+      "market": "US & Canada (Spanish)",
+      "channel": {
+        "name": "TUDN",
+        "logo": "/logos/channels/tudn.com.png"
+      },
+      "watchKey": "football:guadalajara|cruz azul|2026-12-13",
+      "label": "Chivas Guadalajara v Cruz Azul",
+      "logos": [
+        "/logos/teams/6b34b00284389a659e36.png",
+        "/logos/teams/24216a391bc6be432ed9.png"
+      ],
+      "sublabel": "Live / scheduled · Liga MX"
+    },
+    {
+      "airTimeUTC": "2026-12-13T23:10:00.000Z",
+      "endsAtUTC": "2026-12-14T01:00:00.000Z",
+      "timeUK": "Sun 13 Dec, 23:10",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-13T23:50:00.000Z",
+      "endsAtUTC": "2026-12-14T01:40:00.000Z",
+      "timeUK": "Sun 13 Dec, 23:50",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T00:00:00.000Z",
+      "endsAtUTC": "2026-12-14T02:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 00:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "Fox Sports Argentina",
+        "logo": "/logos/channels/foxsports.com.ar.jpg"
+      },
+      "watchKey": null,
+      "label": "River Plate v Boca Juniors",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-14T01:00:00.000Z",
+      "endsAtUTC": "2026-12-14T03:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 01:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T01:40:00.000Z",
+      "endsAtUTC": "2026-12-14T03:30:00.000Z",
+      "timeUK": "Mon 14 Dec, 01:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T02:00:00.000Z",
+      "endsAtUTC": "2026-12-14T03:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 02:00",
+      "market": "US & Canada (Spanish)",
+      "channel": {
+        "name": "TUDN",
+        "logo": "/logos/channels/tudn.com.png"
+      },
+      "watchKey": "football:guadalajara|cruz azul|2026-12-13",
+      "label": "Chivas Guadalajara v Cruz Azul",
+      "logos": [
+        "/logos/teams/6b34b00284389a659e36.png",
+        "/logos/teams/24216a391bc6be432ed9.png"
+      ],
+      "sublabel": "Live / scheduled · Liga MX"
+    },
+    {
+      "airTimeUTC": "2026-12-14T02:00:00.000Z",
+      "endsAtUTC": "2026-12-14T04:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 02:00",
+      "market": "US & Canada (Spanish)",
+      "channel": {
+        "name": "Fox Deportes",
+        "logo": "/logos/channels/foxdeportes.com.png"
+      },
+      "watchKey": "football:guadalajara|cruz azul|2026-12-13",
+      "label": "Chivas Guadalajara v Cruz Azul",
+      "logos": [
+        "/logos/teams/6b34b00284389a659e36.png",
+        "/logos/teams/24216a391bc6be432ed9.png"
+      ],
+      "sublabel": "Live / scheduled · Liga MX"
+    },
+    {
+      "airTimeUTC": "2026-12-14T02:05:00.000Z",
+      "endsAtUTC": "2026-12-14T04:05:00.000Z",
+      "timeUK": "Mon 14 Dec, 02:05",
+      "market": "US & Canada (English)",
+      "channel": {
+        "name": "Peacock",
+        "logo": "/logos/channels/peacocktv.com.png"
+      },
+      "watchKey": "football:guadalajara|cruz azul|2026-12-13",
+      "label": "Chivas Guadalajara v Cruz Azul",
+      "logos": [
+        "/logos/teams/6b34b00284389a659e36.png",
+        "/logos/teams/24216a391bc6be432ed9.png"
+      ],
+      "sublabel": "Live / scheduled · Liga MX"
+    },
+    {
+      "airTimeUTC": "2026-12-14T02:05:00.000Z",
+      "endsAtUTC": "2026-12-14T04:05:00.000Z",
+      "timeUK": "Mon 14 Dec, 02:05",
+      "market": "US & Canada (English)",
+      "channel": {
+        "name": "Telemundo",
+        "logo": "/logos/channels/telemundo.com.png"
+      },
+      "watchKey": "football:guadalajara|cruz azul|2026-12-13",
+      "label": "Chivas Guadalajara v Cruz Azul",
+      "logos": [
+        "/logos/teams/6b34b00284389a659e36.png",
+        "/logos/teams/24216a391bc6be432ed9.png"
+      ],
+      "sublabel": "Live / scheduled · Liga MX"
     },
     {
       "airTimeUTC": "2026-12-14T02:07:00.000Z",
@@ -2073,6 +3561,565 @@
         "/logos/teams/24216a391bc6be432ed9.png"
       ],
       "sublabel": "Live / scheduled · Liga MX"
+    },
+    {
+      "airTimeUTC": "2026-12-14T03:00:00.000Z",
+      "endsAtUTC": "2026-12-14T04:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 03:00",
+      "market": "US & Canada (Spanish)",
+      "channel": {
+        "name": "TUDN",
+        "logo": "/logos/channels/tudn.com.png"
+      },
+      "watchKey": null,
+      "label": "Cruz Azul v Toluca",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-14T03:00:00.000Z",
+      "endsAtUTC": "2026-12-14T04:50:00.000Z",
+      "timeUK": "Mon 14 Dec, 03:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Talleres v Boca Juniors",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-14T03:30:00.000Z",
+      "endsAtUTC": "2026-12-14T06:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 03:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T06:40:00.000Z",
+      "endsAtUTC": "2026-12-14T08:30:00.000Z",
+      "timeUK": "Mon 14 Dec, 06:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Racing Club v Independiente",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-14T07:00:00.000Z",
+      "endsAtUTC": "2026-12-14T08:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 07:00",
+      "market": "US & Canada (Spanish)",
+      "channel": {
+        "name": "TUDN",
+        "logo": "/logos/channels/tudn.com.png"
+      },
+      "watchKey": "football:guadalajara|cruz azul|2026-12-13",
+      "label": "Chivas Guadalajara v Cruz Azul",
+      "logos": [
+        "/logos/teams/6b34b00284389a659e36.png",
+        "/logos/teams/24216a391bc6be432ed9.png"
+      ],
+      "sublabel": "Highlights · Liga MX · played Sun 13 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T07:05:00.000Z",
+      "endsAtUTC": "2026-12-14T08:55:00.000Z",
+      "timeUK": "Mon 14 Dec, 07:05",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "River Plate v Lanús",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-14T08:55:00.000Z",
+      "endsAtUTC": "2026-12-14T10:45:00.000Z",
+      "timeUK": "Mon 14 Dec, 08:55",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Argentinos Juniors v Independiente",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-14T09:00:00.000Z",
+      "endsAtUTC": "2026-12-14T10:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 09:00",
+      "market": "US & Canada (Spanish)",
+      "channel": {
+        "name": "TUDN",
+        "logo": "/logos/channels/tudn.com.png"
+      },
+      "watchKey": "football:guadalajara|monterrey|2026-12-06",
+      "label": "Chivas Guadalajara v Monterrey",
+      "logos": [
+        "/logos/teams/6b34b00284389a659e36.png",
+        "/logos/teams/6adfc5fdff6a46e7c5c3.png"
+      ],
+      "sublabel": "Highlights · Liga MX · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T09:30:00.000Z",
+      "endsAtUTC": "2026-12-14T11:20:00.000Z",
+      "timeUK": "Mon 14 Dec, 09:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Belgrano v Rosario Central",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-14T10:45:00.000Z",
+      "endsAtUTC": "2026-12-14T11:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 10:45",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v River Plate",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-14T11:00:00.000Z",
+      "endsAtUTC": "2026-12-14T12:50:00.000Z",
+      "timeUK": "Mon 14 Dec, 11:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Rosario Central v Gimnasia y Esgrima",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-14T11:20:00.000Z",
+      "endsAtUTC": "2026-12-14T13:10:00.000Z",
+      "timeUK": "Mon 14 Dec, 11:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Talleres v Boca Juniors",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-14T12:50:00.000Z",
+      "endsAtUTC": "2026-12-14T14:40:00.000Z",
+      "timeUK": "Mon 14 Dec, 12:50",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v Independiente Rivadavia",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-14T13:10:00.000Z",
+      "endsAtUTC": "2026-12-14T15:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 13:10",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T13:30:00.000Z",
+      "endsAtUTC": "2026-12-14T15:30:00.000Z",
+      "timeUK": "Mon 14 Dec, 13:30",
+      "market": "Spain",
+      "channel": {
+        "name": "beIN Sports España",
+        "logo": "/logos/channels/beinsports.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T14:40:00.000Z",
+      "endsAtUTC": "2026-12-14T16:30:00.000Z",
+      "timeUK": "Mon 14 Dec, 14:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Instituto v River Plate",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-14T16:30:00.000Z",
+      "endsAtUTC": "2026-12-14T18:20:00.000Z",
+      "timeUK": "Mon 14 Dec, 16:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Vélez Sársfield v Independiente",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-14T18:20:00.000Z",
+      "endsAtUTC": "2026-12-14T20:10:00.000Z",
+      "timeUK": "Mon 14 Dec, 18:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Instituto v River Plate",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-14T19:00:00.000Z",
+      "endsAtUTC": "2026-12-14T21:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 19:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "Fox Sports 2 Argentina",
+        "logo": "/logos/channels/foxsports.com.ar.jpg"
+      },
+      "watchKey": null,
+      "label": "River Plate v Boca Juniors",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-14T20:10:00.000Z",
+      "endsAtUTC": "2026-12-14T21:05:00.000Z",
+      "timeUK": "Mon 14 Dec, 20:10",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v Gimansia LP",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-14T21:05:00.000Z",
+      "endsAtUTC": "2026-12-14T22:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 21:05",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Instituto v River Plate",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-14T21:45:00.000Z",
+      "endsAtUTC": "2026-12-14T22:00:00.000Z",
+      "timeUK": "Mon 14 Dec, 21:45",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN 2 Argentina",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Palmeiras v Estudiantes",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-14T22:00:00.000Z",
+      "endsAtUTC": "2026-12-14T23:50:00.000Z",
+      "timeUK": "Mon 14 Dec, 22:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|independiente|2026-12-06",
+      "label": "River Plate v Independiente",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/0adb2156cbed7830f889.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-14T23:50:00.000Z",
+      "endsAtUTC": "2026-12-15T01:40:00.000Z",
+      "timeUK": "Mon 14 Dec, 23:50",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-15T01:40:00.000Z",
+      "endsAtUTC": "2026-12-15T04:10:00.000Z",
+      "timeUK": "Tue 15 Dec, 01:40",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-15T02:30:00.000Z",
+      "endsAtUTC": "2026-12-15T04:20:00.000Z",
+      "timeUK": "Tue 15 Dec, 02:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v River Plate",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-15T04:20:00.000Z",
+      "endsAtUTC": "2026-12-15T06:10:00.000Z",
+      "timeUK": "Tue 15 Dec, 04:20",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v Estudiantes",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-15T05:10:00.000Z",
+      "endsAtUTC": "2026-12-15T07:00:00.000Z",
+      "timeUK": "Tue 15 Dec, 05:10",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:rosario central|boca juniors|2026-12-06",
+      "label": "Rosario Central v Boca Juniors",
+      "logos": [
+        "/logos/teams/5e964588fe5b11af8cfb.png",
+        "/logos/teams/abf76051189f0a3d044d.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sun 06 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-15T06:10:00.000Z",
+      "endsAtUTC": "2026-12-15T08:00:00.000Z",
+      "timeUK": "Tue 15 Dec, 06:10",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Newell's v Boca Juniors",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-15T07:00:00.000Z",
+      "endsAtUTC": "2026-12-15T08:50:00.000Z",
+      "timeUK": "Tue 15 Dec, 07:00",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Rosario Central v Gimnasia y Esgrima",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-15T08:55:00.000Z",
+      "endsAtUTC": "2026-12-15T10:45:00.000Z",
+      "timeUK": "Tue 15 Dec, 08:55",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v Independiente Rivadavia",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-15T09:30:00.000Z",
+      "endsAtUTC": "2026-12-15T11:20:00.000Z",
+      "timeUK": "Tue 15 Dec, 09:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports Argentina",
+        "logo": "/logos/channels/tntsports.com.ar.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v Vélez Sarsfield",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-15T10:45:00.000Z",
+      "endsAtUTC": "2026-12-15T12:35:00.000Z",
+      "timeUK": "Tue 15 Dec, 10:45",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "River Plate v Lanús",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-15T12:35:00.000Z",
+      "endsAtUTC": "2026-12-15T14:25:00.000Z",
+      "timeUK": "Tue 15 Dec, 12:35",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Argentinos Juniors v Independiente",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-15T14:25:00.000Z",
+      "endsAtUTC": "2026-12-15T16:15:00.000Z",
+      "timeUK": "Tue 15 Dec, 14:25",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Rosario Central v Gimnasia y Esgrima",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-15T16:15:00.000Z",
+      "endsAtUTC": "2026-12-15T18:05:00.000Z",
+      "timeUK": "Tue 15 Dec, 16:15",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v Independiente Rivadavia",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-15T18:05:00.000Z",
+      "endsAtUTC": "2026-12-15T19:55:00.000Z",
+      "timeUK": "Tue 15 Dec, 18:05",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Rosario Central v Barracas Central",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-15T19:55:00.000Z",
+      "endsAtUTC": "2026-12-15T21:45:00.000Z",
+      "timeUK": "Tue 15 Dec, 19:55",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Boca Juniors v Gimnasia",
+      "logos": [],
+      "sublabel": "All channels"
     }
   ]
 }

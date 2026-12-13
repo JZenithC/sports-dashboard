@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-13T03:20:47.465Z",
+    "totalEvents": 1,
+    "added": [],
+    "removed": [
+      "River Plate vs Rosario Central (Liga Profesional de Fútbol) — Sat 12 Dec, 18:00",
+      "Rosario Central vs River Plate (Liga Profesional de Fútbol) — Sat 12 Dec, 19:00"
+    ],
+    "channelsChanged": []
+  },
+  {
     "timestamp": "2026-12-12T04:33:37.234Z",
     "totalEvents": 3,
     "added": [],
@@ -36,20 +46,5 @@
     "channelsChanged": [
       "Cruz Azul vs Chivas Guadalajara (Liga MX) — Thu 10 Dec, 20:00: [Azteca 7, Azteca Deportes App, Azteca Deportes Network, Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium, aztecadeportes.com]"
     ]
-  },
-  {
-    "timestamp": "2026-12-08T00:49:59.465Z",
-    "totalEvents": 3,
-    "added": [
-      "Cruz Azul vs Chivas Guadalajara (Liga MX) — Thu 10 Dec, 20:00",
-      "River Plate vs Rosario Central (Liga Profesional de Fútbol) — Sat 12 Dec, 18:00",
-      "Chivas Guadalajara vs Cruz Azul (Liga MX) — Sun 13 Dec, 20:07"
-    ],
-    "removed": [
-      "River Plate vs Independiente (Liga Profesional de Fútbol) — Sun 06 Dec, 19:00",
-      "Rosario Central vs Boca Juniors (Liga Profesional de Fútbol) — Sun 06 Dec, 22:00",
-      "Chivas Guadalajara vs Monterrey (Liga MX) — Sun 06 Dec, 20:07"
-    ],
-    "channelsChanged": []
   }
 ]

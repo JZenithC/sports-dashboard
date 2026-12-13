@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-12T04:35:14.497Z",
+  "generatedAt": "2026-12-13T03:21:54.891Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-13T03:20:47.465Z",
+        "totalEvents": 1,
+        "added": [],
+        "removed": [
+          "River Plate vs Rosario Central (Liga Profesional de Fútbol) — Sat 12 Dec, 18:00",
+          "Rosario Central vs River Plate (Liga Profesional de Fútbol) — Sat 12 Dec, 19:00"
+        ],
+        "channelsChanged": [],
+        "total": 1
+      },
       {
         "timestamp": "2026-12-12T04:33:37.234Z",
         "totalEvents": 3,
@@ -327,28 +338,16 @@
         ],
         "channelsChanged": [],
         "total": 19
-      },
-      {
-        "timestamp": "2026-11-21T18:16:02.937Z",
-        "totalEvents": 26,
-        "added": [
-          "Fluminense vs Cruzeiro (Campeonato Brasileiro Série A) — Fri 27 Nov, 20:00"
-        ],
-        "removed": [
-          "Vélez Sarsfield vs Belgrano (Córdoba) (Liga Profesional de Fútbol) — Fri 20 Nov, 20:00",
-          "Puebla vs Atlético San Luis (Liga MX) — Fri 20 Nov, 19:00",
-          "FC Juárez vs Atlas (Liga MX) — Fri 20 Nov, 21:00",
-          "Tijuana vs Atlante (Liga MX) — Fri 20 Nov, 21:10",
-          "Defensa y Justicia vs Barracas Central (Liga Profesional de Fútbol) — Sat 21 Nov, 15:00"
-        ],
-        "channelsChanged": [
-          "Palmeiras vs Flamengo (Campeonato Brasileiro Série A) — Sat 21 Nov, 16:30: [Azteca Deportes App, Azteca Deportes Network, Fanatiz (Míralo en vivo), Fanatiz YouTube, Flow Sports, Globo Internacional]",
-          "Santos vs Grêmio (Campeonato Brasileiro Série A) — Mon 23 Nov, 21:00: [Fanatiz (Míralo en vivo), Flow Sports]"
-        ],
-        "total": 26
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-13T03:21:16.758Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-12T04:34:18.878Z",
         "total": 0,
@@ -481,16 +480,21 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-21T18:16:32.490Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-13T03:21:54.890Z",
+        "total": 32,
+        "added": [],
+        "removed": [
+          "Michel Soro vs George Liddard (2026-12-12)",
+          "Erislandy Lara vs Tim Tszyu (2026-12-12)",
+          "UFC 335: Oliveira vs. Lopes (2026-12-12)",
+          "Dmitry Bivol-Callum Smith (2026-12-12)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-12T04:35:14.497Z",
         "total": 36,
@@ -737,26 +741,6 @@
           "Oktagon 98: Legierski vs. Buchinger (2026-11-21)",
           "KSW 123: Mircea vs. Held (2026-11-21)",
           "Deep: 134 Impact (2026-11-22)"
-        ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-21T18:17:30.034Z",
-        "total": 52,
-        "added": [
-          "One Friday Fights 180 (2026-11-27)",
-          "ONE 124 (2026-12-12)"
-        ],
-        "removed": [
-          "Amari Jones vs DeAundre Pettus (2026-11-20)",
-          "ARES 45: Zebo vs. Baki 2 (2026-11-20)",
-          "Fury FC: Challenger Series 18 (2026-11-20)",
-          "LFA 247: Breno vs Torres (2026-11-20)",
-          "One Friday Fights 179 (2026-11-20)",
-          "Gabriela Fundora-Jasmina Zapotoczna (2026-11-21)",
-          "UFC Fight Night: Procházka vs. Stirling (2026-11-21)",
-          "One Friday Fights 180 (2026-11-27)",
-          "ONE 124 (2026-12-12)"
         ],
         "channelsChanged": []
       }
