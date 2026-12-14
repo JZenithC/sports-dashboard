@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-13T03:21:54.891Z",
+  "generatedAt": "2026-12-14T02:45:41.850Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-14T02:44:29.382Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [
+          "Chivas Guadalajara vs Cruz Azul (Liga MX) — Sun 13 Dec, 20:07"
+        ],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-13T03:20:47.465Z",
         "totalEvents": 1,
@@ -317,30 +327,16 @@
         ],
         "channelsChanged": [],
         "total": 17
-      },
-      {
-        "timestamp": "2026-11-22T18:41:59.673Z",
-        "totalEvents": 19,
-        "added": [
-          "Palmeiras vs Estudiantes de La Plata (CONMEBOL Libertadores) — Sat 28 Nov, 17:00",
-          "Corinthians vs Grêmio (Campeonato Brasileiro Série A) — Sun 29 Nov, 15:30"
-        ],
-        "removed": [
-          "Palmeiras vs Flamengo (Campeonato Brasileiro Série A) — Sat 21 Nov, 16:30",
-          "Argentinos Juniors vs Independiente (Liga Profesional de Fútbol) — Sat 21 Nov, 17:00",
-          "Bahía vs Coritiba (Campeonato Brasileiro Série A) — Sat 21 Nov, 17:30",
-          "Atlético Mineiro vs Boca Juniors (CONMEBOL Sudamericana) — Sat 21 Nov, 19:30",
-          "Pachuca vs Toluca (Liga MX) — Sat 21 Nov, 16:50",
-          "Santos Laguna vs Club León (Liga MX) — Sat 21 Nov, 17:00",
-          "Chapecoense vs Cruzeiro (Campeonato Brasileiro Série A) — Sat 21 Nov, 21:00",
-          "Pumas UNAM vs Monterrey (Liga MX) — Sat 21 Nov, 19:00",
-          "Tigres UANL vs América (Liga MX) — Sat 21 Nov, 21:00"
-        ],
-        "channelsChanged": [],
-        "total": 19
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-14T02:45:01.957Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-13T03:21:16.758Z",
         "total": 0,
@@ -473,16 +469,24 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-22T18:42:32.308Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-14T02:45:41.850Z",
+        "total": 32,
+        "added": [
+          "IBA Bare Knuckle 7: Diego Brandao vs John Lineker from Miami (2026-12-15)",
+          "UFC 337: Strickland vs. Imavov 2 (2027-02-20)",
+          "UFC Fight Night: Vegas (2027-02-27)"
+        ],
+        "removed": [
+          "Deep: Tokyo Impact 2026 6th Round (2026-12-13)",
+          "Deep: 135 Impact (2026-12-13)",
+          "UFC 337 (2027-02-20)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-13T03:21:54.890Z",
         "total": 32,
@@ -728,19 +732,6 @@
           "Deep: 134 Impact (2026-11-22)",
           "Deep: Tokyo Impact 2026 5th Round (2026-11-23)",
           "Deep: Jewels 55 (2026-11-23)"
-        ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-22T18:43:16.079Z",
-        "total": 50,
-        "added": [
-          "Deep: 134 Impact (2026-11-22)"
-        ],
-        "removed": [
-          "Oktagon 98: Legierski vs. Buchinger (2026-11-21)",
-          "KSW 123: Mircea vs. Held (2026-11-21)",
-          "Deep: 134 Impact (2026-11-22)"
         ],
         "channelsChanged": []
       }

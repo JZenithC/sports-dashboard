@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-14T02:44:29.382Z",
+    "totalEvents": 0,
+    "added": [],
+    "removed": [
+      "Chivas Guadalajara vs Cruz Azul (Liga MX) — Sun 13 Dec, 20:07"
+    ],
+    "channelsChanged": []
+  },
+  {
     "timestamp": "2026-12-13T03:20:47.465Z",
     "totalEvents": 1,
     "added": [],
@@ -34,17 +43,6 @@
     "removed": [],
     "channelsChanged": [
       "Rosario Central vs River Plate (Liga Profesional de Fútbol) — Sat 12 Dec, 19:00: [Disney+ Premium, ESPN 2, ESPN Premium, TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]"
-    ]
-  },
-  {
-    "timestamp": "2026-12-08T22:41:36.046Z",
-    "totalEvents": 4,
-    "added": [
-      "Rosario Central vs River Plate (Liga Profesional de Fútbol) — Sat 12 Dec, 19:00"
-    ],
-    "removed": [],
-    "channelsChanged": [
-      "Cruz Azul vs Chivas Guadalajara (Liga MX) — Thu 10 Dec, 20:00: [Azteca 7, Azteca Deportes App, Azteca Deportes Network, Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium, aztecadeportes.com]"
     ]
   }
 ]

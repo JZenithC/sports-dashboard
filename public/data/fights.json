@@ -1,283 +1,59 @@
 {
-  "generatedAt": "2026-12-13T03:21:54.890Z",
+  "generatedAt": "2026-12-14T02:45:41.850Z",
   "upcoming": [
     {
-      "org": "MMA",
-      "eventName": "Deep: Tokyo Impact 2026 6th Round",
-      "eventTag": "Deep · New Pier Hall, Minato, Tokyo, Japan",
-      "homeTeam": "Taiyo Nakatsukasa",
-      "awayTeam": "Kushi Ishizaka",
+      "org": "Boxing",
+      "eventName": "IBA Bare Knuckle 7: Diego Brandao vs John Lineker from Miami",
+      "eventTag": "Boxing",
+      "homeTeam": "Diego Brandao",
+      "awayTeam": "John Lineker from Miami",
       "cardTitle": null,
       "homeLogo": null,
       "awayLogo": null,
-      "orgName": "MMA",
+      "orgName": "Boxing",
       "orgLogo": null,
-      "undercard": [
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2026-12-15T00:00:00.000Z",
+      "kickoffLocal": null,
+      "kickoffUK": "Tue 15 Dec, 00:00",
+      "localDate": "2026-12-15",
+      "channels": [],
+      "broadcastGroups": [
         {
-          "title": "Daisuke Nakamura v Tokitaka Nakanishi",
-          "weightClass": null
-        },
-        {
-          "title": "Sora Sugiyama v Goal Makino",
-          "weightClass": null
-        },
-        {
-          "title": "Shuhei Sakano v Gaku Sakamoto",
-          "weightClass": null
-        },
-        {
-          "title": "Juki Tsuruoka v Ryosei Takao",
-          "weightClass": null
-        },
-        {
-          "title": "Riki Saito v Kobe Leong",
-          "weightClass": null
-        },
-        {
-          "title": "Haru Suzuki v Tomoaki Arimatsu",
-          "weightClass": null
-        },
-        {
-          "title": "Shuto Sato v Kaito Kawaguchi",
-          "weightClass": null
-        },
-        {
-          "title": "Toshiki Sakurai v Daiki Nanba",
-          "weightClass": null
-        },
-        {
-          "title": "Kenji Sasazaki v Shotaro Uemura",
-          "weightClass": null
-        },
-        {
-          "title": "Kosei Ogasawara v Naota Murayoshi",
-          "weightClass": null
-        },
-        {
-          "title": "Daira Kubota v Sotaro Koizumi",
-          "weightClass": null
-        },
-        {
-          "title": "Taiyo Kubota v Mabo Koizumi",
-          "weightClass": null
-        },
-        {
-          "title": "Fuma Moriya v Riki Takahashi",
-          "weightClass": null
+          "label": "Canada",
+          "channels": [
+            {
+              "name": "Fight Network",
+              "url": "https://www.fightnetwork.com/",
+              "logo": "/logos/channels/fightnetwork.com.jpg"
+            }
+          ]
         }
       ],
-      "poster": null,
-      "kickoffUTC": "2026-12-13T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-13",
-      "channels": [],
-      "broadcastGroups": null,
       "source": {
-        "org": "MMA",
-        "slug": "sherdog-Deep-Tokyo-Impact-2026-6th-Round-115069",
-        "name": "Deep: Tokyo Impact 2026 6th Round",
-        "dateUTC": null,
-        "dateOnly": "2026-12-13",
-        "venue": "New Pier Hall",
-        "city": "Minato, Tokyo, Japan",
-        "href": "/events/Deep-Tokyo-Impact-2026-6th-Round-115069",
+        "org": "Boxing",
+        "slug": "epg-brandao|miami-2026-12-15",
+        "name": "IBA Bare Knuckle 7: Diego Brandao vs John Lineker from Miami",
+        "dateUTC": "2026-12-15T00:00:00.000Z",
+        "dateOnly": "2026-12-15",
+        "venue": null,
+        "city": null,
         "mainEventFighters": [
-          "Taiyo Nakatsukasa",
-          "Kushi Ishizaka"
+          "Diego Brandao",
+          "John Lineker from Miami"
         ],
-        "broadcasts": [],
-        "bouts": [
+        "broadcasts": [
+          "Fight Network"
+        ],
+        "broadcastMarkets": [
           {
-            "a": "Daisuke Nakamura",
-            "b": "Tokitaka Nakanishi"
-          },
-          {
-            "a": "Sora Sugiyama",
-            "b": "Goal Makino"
-          },
-          {
-            "a": "Shuhei Sakano",
-            "b": "Gaku Sakamoto"
-          },
-          {
-            "a": "Juki Tsuruoka",
-            "b": "Ryosei Takao"
-          },
-          {
-            "a": "Riki Saito",
-            "b": "Kobe Leong"
-          },
-          {
-            "a": "Haru Suzuki",
-            "b": "Tomoaki Arimatsu"
-          },
-          {
-            "a": "Shuto Sato",
-            "b": "Kaito Kawaguchi"
-          },
-          {
-            "a": "Toshiki Sakurai",
-            "b": "Daiki Nanba"
-          },
-          {
-            "a": "Kenji Sasazaki",
-            "b": "Shotaro Uemura"
-          },
-          {
-            "a": "Kosei Ogasawara",
-            "b": "Naota Murayoshi"
-          },
-          {
-            "a": "Daira Kubota",
-            "b": "Sotaro Koizumi"
-          },
-          {
-            "a": "Taiyo Kubota",
-            "b": "Mabo Koizumi"
-          },
-          {
-            "a": "Fuma Moriya",
-            "b": "Riki Takahashi"
+            "market": "Canada",
+            "name": "Fight Network"
           }
         ]
       },
-      "watchKey": "fights:MMA|Taiyo Nakatsukasa|Kushi Ishizaka|2026-12-13"
-    },
-    {
-      "org": "MMA",
-      "eventName": "Deep: 135 Impact",
-      "eventTag": "Deep · New Pier Hall, Minato, Tokyo, Japan",
-      "homeTeam": "Juri Ohara",
-      "awayTeam": "Kenshiro Yamamoto",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Machi Fukuda v Nonoka Sakamoto",
-          "weightClass": null
-        },
-        {
-          "title": "Ryogo Takahashi v Allen Sugino",
-          "weightClass": null
-        },
-        {
-          "title": "Yuma Kurooka v Kousei Sugino",
-          "weightClass": null
-        },
-        {
-          "title": "Yuta Hashimoto v Uta Niida",
-          "weightClass": null
-        },
-        {
-          "title": "Vinicius Tsuchihashi Silveira v Kento Shida",
-          "weightClass": null
-        },
-        {
-          "title": "Ginji Arai v Daisuke Nojiri",
-          "weightClass": null
-        },
-        {
-          "title": "Daiya Sato v Hibiki Nakao",
-          "weightClass": null
-        },
-        {
-          "title": "Ren Fujii v Aoi Yamada",
-          "weightClass": null
-        },
-        {
-          "title": "Kanji Matsuura v Kentaro Hachisu",
-          "weightClass": null
-        },
-        {
-          "title": "Shoma Itani v Justin Juif Godjuif",
-          "weightClass": null
-        },
-        {
-          "title": "Sora Nobuhara v Yoshiki Ikemori",
-          "weightClass": null
-        },
-        {
-          "title": "Miku Saito v Masaya Hara",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-13T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-13",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-Deep-135-Impact-115070",
-        "name": "Deep: 135 Impact",
-        "dateUTC": null,
-        "dateOnly": "2026-12-13",
-        "venue": "New Pier Hall",
-        "city": "Minato, Tokyo, Japan",
-        "href": "/events/Deep-135-Impact-115070",
-        "mainEventFighters": [
-          "Juri Ohara",
-          "Kenshiro Yamamoto"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Machi Fukuda",
-            "b": "Nonoka Sakamoto"
-          },
-          {
-            "a": "Ryogo Takahashi",
-            "b": "Allen Sugino"
-          },
-          {
-            "a": "Yuma Kurooka",
-            "b": "Kousei Sugino"
-          },
-          {
-            "a": "Yuta Hashimoto",
-            "b": "Uta Niida"
-          },
-          {
-            "a": "Vinicius Tsuchihashi Silveira",
-            "b": "Kento Shida"
-          },
-          {
-            "a": "Ginji Arai",
-            "b": "Daisuke Nojiri"
-          },
-          {
-            "a": "Daiya Sato",
-            "b": "Hibiki Nakao"
-          },
-          {
-            "a": "Ren Fujii",
-            "b": "Aoi Yamada"
-          },
-          {
-            "a": "Kanji Matsuura",
-            "b": "Kentaro Hachisu"
-          },
-          {
-            "a": "Shoma Itani",
-            "b": "Justin Juif Godjuif"
-          },
-          {
-            "a": "Sora Nobuhara",
-            "b": "Yoshiki Ikemori"
-          },
-          {
-            "a": "Miku Saito",
-            "b": "Masaya Hara"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Juri Ohara|Kenshiro Yamamoto|2026-12-13"
+      "watchKey": "fights:Boxing|Diego Brandao|John Lineker from Miami|2026-12-15"
     },
     {
       "org": "MMA",
@@ -1910,10 +1686,6 @@
           "weightClass": null
         },
         {
-          "title": "Seika Izawa v Unknown Fighter",
-          "weightClass": null
-        },
-        {
           "title": "Kleber Koike Erbst v Hyuma Yasui",
           "weightClass": null
         },
@@ -1999,10 +1771,6 @@
           {
             "a": "Saori Oshima",
             "b": "Natalia Kuziutina"
-          },
-          {
-            "a": "Seika Izawa",
-            "b": "Unknown Fighter"
           },
           {
             "a": "Kleber Koike Erbst",
@@ -3181,16 +2949,29 @@
     },
     {
       "org": "UFC",
-      "eventName": "UFC 337",
-      "eventTag": "UFC 337 · Kia Center, Orlando · 3-fight card · main card Sun 21 Feb, 02:00 UK",
-      "homeTeam": "TBA",
-      "awayTeam": "Opponent TBA",
+      "eventName": "UFC 337: Strickland vs. Imavov 2",
+      "eventTag": "UFC 337 · Kia Center, Orlando · 4-fight card · main card Sun 21 Feb, 02:00 UK",
+      "homeTeam": "Sean Strickland",
+      "awayTeam": "Nassourdine Imavov",
       "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
+      "homeLogo": "/logos/flags/usa.png",
+      "awayLogo": "/logos/flags/fra.png",
       "orgName": "UFC",
       "orgLogo": "/logos/orgs/ufc.png",
-      "undercard": [],
+      "undercard": [
+        {
+          "title": "TBA v Opponent TBA",
+          "weightClass": null
+        },
+        {
+          "title": "TBA v Opponent TBA",
+          "weightClass": null
+        },
+        {
+          "title": "Jorge Masvidal v Mike Perry",
+          "weightClass": "Welterweight"
+        }
+      ],
       "poster": null,
       "kickoffUTC": "2027-02-20T22:00Z",
       "kickoffLocal": null,
@@ -3222,19 +3003,19 @@
       "source": {
         "org": "UFC",
         "espnId": "600062902",
-        "name": "UFC 337",
+        "name": "UFC 337: Strickland vs. Imavov 2",
         "dateUTC": "2027-02-20T22:00Z",
         "mainCardUTC": "2027-02-21T02:00Z",
         "venue": "Kia Center",
         "city": "Orlando",
         "country": "USA",
         "mainEventFighters": [
-          "TBA",
-          "Opponent TBA"
+          "Sean Strickland",
+          "Nassourdine Imavov"
         ],
         "mainEventFlagUrls": [
-          null,
-          null
+          "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+          "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
         ],
         "bouts": [
           {
@@ -3248,18 +3029,23 @@
             "weightClass": null
           },
           {
-            "a": "TBA",
-            "b": "Opponent TBA",
-            "weightClass": null
+            "a": "Jorge Masvidal",
+            "b": "Mike Perry",
+            "weightClass": "Welterweight"
+          },
+          {
+            "a": "Sean Strickland",
+            "b": "Nassourdine Imavov",
+            "weightClass": "Middleweight"
           }
         ],
         "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
-        "boutCount": 3,
+        "boutCount": 4,
         "broadcasts": [
           "Paramount+"
         ]
       },
-      "watchKey": "fights:UFC|TBA|Opponent TBA|2027-02-20"
+      "watchKey": "fights:UFC|Sean Strickland|Nassourdine Imavov|2027-02-20"
     },
     {
       "org": "Boxing",
@@ -3330,9 +3116,364 @@
         "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/jaron-ennis-vs-josh-kelly-2027-02-27"
       },
       "watchKey": "fights:Boxing|Jaron Ennis|Josh Kelly|2027-02-27"
+    },
+    {
+      "org": "UFC",
+      "eventName": "UFC Fight Night: Vegas",
+      "eventTag": "UFC Fight Night · Meta APEX, Las Vegas · 2-fight card · main card Sun 28 Feb, 01:00 UK",
+      "homeTeam": "TBA",
+      "awayTeam": "Opponent TBA",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "UFC",
+      "orgLogo": "/logos/orgs/ufc.png",
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2027-02-27T22:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": "Sat 27 Feb, 22:00",
+      "localDate": "2027-02-27",
+      "channels": [],
+      "broadcastGroups": [
+        {
+          "label": "US",
+          "channels": [
+            {
+              "name": "Paramount+",
+              "url": "https://www.paramountplus.com/",
+              "logo": "/logos/channels/paramountplus.com.png"
+            }
+          ]
+        },
+        {
+          "label": "UK",
+          "channels": [
+            {
+              "name": "TNT Sports",
+              "url": "https://www.tntsports.co.uk/boxing/",
+              "logo": "/logos/channels/tntsports.co.uk.png"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "org": "UFC",
+        "espnId": "600063620",
+        "name": "UFC Fight Night: Vegas",
+        "dateUTC": "2027-02-27T22:00Z",
+        "mainCardUTC": "2027-02-28T01:00Z",
+        "venue": "Meta APEX",
+        "city": "Las Vegas",
+        "country": "USA",
+        "mainEventFighters": [
+          "TBA",
+          "Opponent TBA"
+        ],
+        "mainEventFlagUrls": [
+          null,
+          null
+        ],
+        "bouts": [
+          {
+            "a": "TBA",
+            "b": "Opponent TBA",
+            "weightClass": null
+          },
+          {
+            "a": "TBA",
+            "b": "Opponent TBA",
+            "weightClass": null
+          }
+        ],
+        "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
+        "boutCount": 2,
+        "broadcasts": [
+          "Paramount+"
+        ]
+      },
+      "watchKey": "fights:UFC|TBA|Opponent TBA|2027-02-27"
     }
   ],
   "recent": [
+    {
+      "org": "MMA",
+      "eventName": "Deep: 135 Impact",
+      "eventTag": "Deep · New Pier Hall, Minato, Tokyo, Japan",
+      "homeTeam": "Kenshiro Yamamoto",
+      "awayTeam": "Juri Ohara",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Nonoka Sakamoto v Machi Fukuda",
+          "weightClass": null
+        },
+        {
+          "title": "Allen Sugino v Ryogo Takahashi",
+          "weightClass": null
+        },
+        {
+          "title": "Yuma Kurooka v Kousei Sugino",
+          "weightClass": null
+        },
+        {
+          "title": "Uta Niida v Yuta Hashimoto",
+          "weightClass": null
+        },
+        {
+          "title": "Kento Shida v Vinicius Tsuchihashi Silveira",
+          "weightClass": null
+        },
+        {
+          "title": "Ren Fujii v Aoi Yamada",
+          "weightClass": null
+        },
+        {
+          "title": "Daiya Sato v Hibiki Nakao",
+          "weightClass": null
+        },
+        {
+          "title": "Ginji Arai v Daisuke Nojiri",
+          "weightClass": null
+        },
+        {
+          "title": "Kanji Matsuura v Kentaro Hachisu",
+          "weightClass": null
+        },
+        {
+          "title": "Shoma Itani v Justin Juif Godjuif",
+          "weightClass": null
+        },
+        {
+          "title": "Sora Nobuhara v Yoshiki Ikemori",
+          "weightClass": null
+        },
+        {
+          "title": "Miku Saito v Masaya Hara",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-13T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-13",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Deep-135-Impact-115070",
+        "name": "Deep: 135 Impact",
+        "dateUTC": null,
+        "dateOnly": "2026-12-13",
+        "venue": "New Pier Hall",
+        "city": "Minato, Tokyo, Japan",
+        "href": "/events/Deep-135-Impact-115070",
+        "mainEventFighters": [
+          "Kenshiro Yamamoto",
+          "Juri Ohara"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Nonoka Sakamoto",
+            "b": "Machi Fukuda"
+          },
+          {
+            "a": "Allen Sugino",
+            "b": "Ryogo Takahashi"
+          },
+          {
+            "a": "Yuma Kurooka",
+            "b": "Kousei Sugino"
+          },
+          {
+            "a": "Uta Niida",
+            "b": "Yuta Hashimoto"
+          },
+          {
+            "a": "Kento Shida",
+            "b": "Vinicius Tsuchihashi Silveira"
+          },
+          {
+            "a": "Ren Fujii",
+            "b": "Aoi Yamada"
+          },
+          {
+            "a": "Daiya Sato",
+            "b": "Hibiki Nakao"
+          },
+          {
+            "a": "Ginji Arai",
+            "b": "Daisuke Nojiri"
+          },
+          {
+            "a": "Kanji Matsuura",
+            "b": "Kentaro Hachisu"
+          },
+          {
+            "a": "Shoma Itani",
+            "b": "Justin Juif Godjuif"
+          },
+          {
+            "a": "Sora Nobuhara",
+            "b": "Yoshiki Ikemori"
+          },
+          {
+            "a": "Miku Saito",
+            "b": "Masaya Hara"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Kenshiro Yamamoto|Juri Ohara|2026-12-13"
+    },
+    {
+      "org": "MMA",
+      "eventName": "Deep: Tokyo Impact 2026 6th Round",
+      "eventTag": "Deep · New Pier Hall, Minato, Tokyo, Japan",
+      "homeTeam": "Taiyo Nakatsukasa",
+      "awayTeam": "Kushi Ishizaka",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Tokitaka Nakanishi v Daisuke Nakamura",
+          "weightClass": null
+        },
+        {
+          "title": "Sora Sugiyama v Goal Makino",
+          "weightClass": null
+        },
+        {
+          "title": "Shuhei Sakano v Gaku Sakamoto",
+          "weightClass": null
+        },
+        {
+          "title": "Ryosei Takao v Juki Tsuruoka",
+          "weightClass": null
+        },
+        {
+          "title": "Riki Saito v Kobe Leong",
+          "weightClass": null
+        },
+        {
+          "title": "Haru Suzuki v Tomoaki Arimatsu",
+          "weightClass": null
+        },
+        {
+          "title": "Shuto Sato v Kaito Kawaguchi",
+          "weightClass": null
+        },
+        {
+          "title": "Daiki Nanba v Toshiki Sakurai",
+          "weightClass": null
+        },
+        {
+          "title": "Kenji Sasazaki v Shotaro Uemura",
+          "weightClass": null
+        },
+        {
+          "title": "Kosei Ogasawara v Naota Murayoshi",
+          "weightClass": null
+        },
+        {
+          "title": "Daira Kubota v Sotaro Koizumi",
+          "weightClass": null
+        },
+        {
+          "title": "Riki Takahashi v Fuma Moriya",
+          "weightClass": null
+        },
+        {
+          "title": "Taiyo Kubota v Mabo Koizumi",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-13T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-13",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Deep-Tokyo-Impact-2026-6th-Round-115069",
+        "name": "Deep: Tokyo Impact 2026 6th Round",
+        "dateUTC": null,
+        "dateOnly": "2026-12-13",
+        "venue": "New Pier Hall",
+        "city": "Minato, Tokyo, Japan",
+        "href": "/events/Deep-Tokyo-Impact-2026-6th-Round-115069",
+        "mainEventFighters": [
+          "Taiyo Nakatsukasa",
+          "Kushi Ishizaka"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Tokitaka Nakanishi",
+            "b": "Daisuke Nakamura"
+          },
+          {
+            "a": "Sora Sugiyama",
+            "b": "Goal Makino"
+          },
+          {
+            "a": "Shuhei Sakano",
+            "b": "Gaku Sakamoto"
+          },
+          {
+            "a": "Ryosei Takao",
+            "b": "Juki Tsuruoka"
+          },
+          {
+            "a": "Riki Saito",
+            "b": "Kobe Leong"
+          },
+          {
+            "a": "Haru Suzuki",
+            "b": "Tomoaki Arimatsu"
+          },
+          {
+            "a": "Shuto Sato",
+            "b": "Kaito Kawaguchi"
+          },
+          {
+            "a": "Daiki Nanba",
+            "b": "Toshiki Sakurai"
+          },
+          {
+            "a": "Kenji Sasazaki",
+            "b": "Shotaro Uemura"
+          },
+          {
+            "a": "Kosei Ogasawara",
+            "b": "Naota Murayoshi"
+          },
+          {
+            "a": "Daira Kubota",
+            "b": "Sotaro Koizumi"
+          },
+          {
+            "a": "Riki Takahashi",
+            "b": "Fuma Moriya"
+          },
+          {
+            "a": "Taiyo Kubota",
+            "b": "Mabo Koizumi"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Taiyo Nakatsukasa|Kushi Ishizaka|2026-12-13"
+    },
     {
       "org": "Boxing",
       "eventName": "Dmitry Bivol-Callum Smith",
@@ -5570,211 +5711,9 @@
         ]
       },
       "watchKey": "fights:MMA|Koha Minowa|Fabio Henrique Dourado|2026-12-02"
-    },
-    {
-      "org": "MMA",
-      "eventName": "Cage Warriors: Amateur Academy 2",
-      "eventTag": "Cage Warriors · BEC Arena, Manchester, Greater Manchester, England",
-      "homeTeam": "Rachel Traverse",
-      "awayTeam": "Amy Timlin",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Aedan Mitchell v Bobby Barker",
-          "weightClass": null
-        },
-        {
-          "title": "Kyle Davies v Ash Shemeld",
-          "weightClass": null
-        },
-        {
-          "title": "Afeez Oderinde v Felipe Albuquerque",
-          "weightClass": null
-        },
-        {
-          "title": "Laurence Charnock v Benjamin Gordon",
-          "weightClass": null
-        },
-        {
-          "title": "Mykyta Buchakchyiskyi v Jake Aldersay",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-11-29T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-11-29",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-Cage-Warriors-Amateur-Academy-2-115247",
-        "name": "Cage Warriors: Amateur Academy 2",
-        "dateUTC": null,
-        "dateOnly": "2026-11-29",
-        "venue": "BEC Arena",
-        "city": "Manchester, Greater Manchester, England",
-        "href": "/events/Cage-Warriors-Amateur-Academy-2-115247",
-        "mainEventFighters": [
-          "Rachel Traverse",
-          "Amy Timlin"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Aedan Mitchell",
-            "b": "Bobby Barker"
-          },
-          {
-            "a": "Kyle Davies",
-            "b": "Ash Shemeld"
-          },
-          {
-            "a": "Afeez Oderinde",
-            "b": "Felipe Albuquerque"
-          },
-          {
-            "a": "Laurence Charnock",
-            "b": "Benjamin Gordon"
-          },
-          {
-            "a": "Mykyta Buchakchyiskyi",
-            "b": "Jake Aldersay"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Rachel Traverse|Amy Timlin|2026-11-29"
-    },
-    {
-      "org": "MMA",
-      "eventName": "Professional Shooto 2026 Vol. 7",
-      "eventTag": "Professional Shooto 2026 Vol. 7 · Korakuen Hall, Bunkyo, Tokyo, Japan",
-      "homeTeam": "Makoa Cooper",
-      "awayTeam": "Marcel de Souza",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Yoshinao Touma v Koki Naito",
-          "weightClass": null
-        },
-        {
-          "title": "Taiga Iwasaki v Sorato Takahashi",
-          "weightClass": null
-        },
-        {
-          "title": "Eito Shoji v Wycolt Henry",
-          "weightClass": null
-        },
-        {
-          "title": "Reo Hitomi v Yuuki Takeda",
-          "weightClass": null
-        },
-        {
-          "title": "Naoteru Urushida v Yutoku Umeki",
-          "weightClass": null
-        },
-        {
-          "title": "Kaisei Matsumura v Yuji Sawae",
-          "weightClass": null
-        },
-        {
-          "title": "Rui Otake v Yamato Urushida",
-          "weightClass": null
-        },
-        {
-          "title": "Kaito Fukaya v Ryoma Yamada",
-          "weightClass": null
-        },
-        {
-          "title": "Ryo Nakagawa v Ryuto Ogawa",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-11-29T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-11-29",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-Shooto-Professional-Shooto-2026-Vol-7-113932",
-        "name": "Professional Shooto 2026 Vol. 7",
-        "dateUTC": null,
-        "dateOnly": "2026-11-29",
-        "venue": "Korakuen Hall",
-        "city": "Bunkyo, Tokyo, Japan",
-        "href": "/events/Shooto-Professional-Shooto-2026-Vol-7-113932",
-        "mainEventFighters": [
-          "Makoa Cooper",
-          "Marcel de Souza"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Yoshinao Touma",
-            "b": "Koki Naito"
-          },
-          {
-            "a": "Taiga Iwasaki",
-            "b": "Sorato Takahashi"
-          },
-          {
-            "a": "Eito Shoji",
-            "b": "Wycolt Henry"
-          },
-          {
-            "a": "Reo Hitomi",
-            "b": "Yuuki Takeda"
-          },
-          {
-            "a": "Naoteru Urushida",
-            "b": "Yutoku Umeki"
-          },
-          {
-            "a": "Kaisei Matsumura",
-            "b": "Yuji Sawae"
-          },
-          {
-            "a": "Rui Otake",
-            "b": "Yamato Urushida"
-          },
-          {
-            "a": "Kaito Fukaya",
-            "b": "Ryoma Yamada"
-          },
-          {
-            "a": "Ryo Nakagawa",
-            "b": "Ryuto Ogawa"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Makoa Cooper|Marcel de Souza|2026-11-29"
     }
   ],
   "replaySchedule": [
-    {
-      "airTimeUTC": "2026-12-13T22:00:00.000Z",
-      "endsAtUTC": "2026-12-13T23:30:00.000Z",
-      "timeUK": "Sun 13 Dec, 22:00",
-      "channel": {
-        "name": "Fight Network",
-        "logo": "/logos/channels/fightnetwork.com.jpg"
-      },
-      "market": "Canada",
-      "label": "180: Chael Sonnen v Wanderlei Silva",
-      "sublabel": "Bellator MMA"
-    },
     {
       "airTimeUTC": "2026-12-14T22:30:00.000Z",
       "endsAtUTC": "2026-12-15T02:30:00.000Z",
@@ -5790,6 +5729,18 @@
         "/logos/orgs/ufc.png"
       ],
       "sublabel": "UFC · Sat 12 Dec, 22:00"
+    },
+    {
+      "airTimeUTC": "2026-12-15T06:30:00.000Z",
+      "endsAtUTC": "2026-12-15T09:30:00.000Z",
+      "timeUK": "Tue 15 Dec, 06:30",
+      "channel": {
+        "name": "Fight Network",
+        "logo": "/logos/channels/fightnetwork.com.jpg"
+      },
+      "market": "Canada",
+      "label": "Pague v Richman",
+      "sublabel": "BKFC Fight Night - Hershey: Pague vs. Ri"
     },
     {
       "airTimeUTC": "2026-12-18T02:00:00.000Z",
