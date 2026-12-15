@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-14T02:45:41.850Z",
+  "generatedAt": "2026-12-15T09:01:15.395Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-15T08:59:47.292Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-14T02:44:29.382Z",
         "totalEvents": 0,
@@ -299,37 +307,16 @@
           "Cruz Azul vs Club León (Liga MX) — Sun 29 Nov, 21:00: [Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]"
         ],
         "total": 15
-      },
-      {
-        "timestamp": "2026-11-23T22:57:57.005Z",
-        "totalEvents": 17,
-        "added": [
-          "Toluca vs Atlas (Liga MX) — Wed 25 Nov, 19:00",
-          "Monterrey vs América (Liga MX) — Wed 25 Nov, 21:10",
-          "Pachuca vs Chivas Guadalajara (Liga MX) — Thu 26 Nov, 19:00",
-          "Club León vs Cruz Azul (Liga MX) — Thu 26 Nov, 21:10",
-          "Atlas vs Toluca (Liga MX) — Sat 28 Nov, 19:00",
-          "América vs Monterrey (Liga MX) — Sat 28 Nov, 21:10",
-          "Chivas Guadalajara vs Pachuca (Liga MX) — Sun 29 Nov, 19:07",
-          "Cruz Azul vs Club León (Liga MX) — Sun 29 Nov, 21:00"
-        ],
-        "removed": [
-          "Athletico Paranaense vs Remo (Campeonato Brasileiro Série A) — Sun 22 Nov, 16:00",
-          "Rosario Central vs Gimnasia y Esgrima de Mendoza (Liga Profesional de Fútbol) — Sun 22 Nov, 16:00",
-          "Fluminense vs Mirassol (Campeonato Brasileiro Série A) — Sun 22 Nov, 18:30",
-          "River Plate vs Lanús (Liga Profesional de Fútbol) — Sun 22 Nov, 19:00",
-          "Red Bull Bragantino vs Vasco da Gama (Campeonato Brasileiro Série A) — Sun 22 Nov, 19:30",
-          "Chivas Guadalajara vs Cruz Azul (Liga MX) — Sun 22 Nov, 17:07",
-          "Instituto (Córdoba) vs Huracán (Liga Profesional de Fútbol) — Sun 22 Nov, 22:00",
-          "Querétaro vs Necaxa (Liga MX) — Sun 22 Nov, 19:10",
-          "Gimnasia y Esgrima La Plata vs Newell's Old Boys (Liga Profesional de Fútbol) — Mon 23 Nov, 17:00",
-          "Internacional vs Vitória (Campeonato Brasileiro Série A) — Mon 23 Nov, 19:30"
-        ],
-        "channelsChanged": [],
-        "total": 17
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-15T09:00:34.848Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-14T02:45:01.957Z",
         "total": 0,
@@ -462,16 +449,21 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-23T22:58:26.403Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-15T09:01:15.395Z",
+        "total": 33,
+        "added": [
+          "Fury Fighting Championship 127 (2027-01-15)",
+          "One Friday Fights 185 (2027-01-15)"
+        ],
+        "removed": [
+          "IBA Bare Knuckle 7: Diego Brandao vs John Lineker from Miami (2026-12-15)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-14T02:45:41.850Z",
         "total": 32,
@@ -714,22 +706,6 @@
           "RCC: Intro 41 (2026-12-05)"
         ],
         "removed": [
-          "Deep: Tokyo Impact 2026 5th Round (2026-11-23)",
-          "Deep: Jewels 55 (2026-11-23)"
-        ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-23T23:00:06.452Z",
-        "total": 51,
-        "added": [
-          "Deep: Tokyo Impact 2026 5th Round (2026-11-23)",
-          "Deep: Jewels 55 (2026-11-23)",
-          "Caroline Dubois vs Stephanie Han (2027-02-20)",
-          "UFC 337 (2027-02-20)"
-        ],
-        "removed": [
-          "Deep: 134 Impact (2026-11-22)",
           "Deep: Tokyo Impact 2026 5th Round (2026-11-23)",
           "Deep: Jewels 55 (2026-11-23)"
         ],

@@ -1,60 +1,6 @@
 {
-  "generatedAt": "2026-12-14T02:45:41.850Z",
+  "generatedAt": "2026-12-15T09:01:15.394Z",
   "upcoming": [
-    {
-      "org": "Boxing",
-      "eventName": "IBA Bare Knuckle 7: Diego Brandao vs John Lineker from Miami",
-      "eventTag": "Boxing",
-      "homeTeam": "Diego Brandao",
-      "awayTeam": "John Lineker from Miami",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2026-12-15T00:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Tue 15 Dec, 00:00",
-      "localDate": "2026-12-15",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "Canada",
-          "channels": [
-            {
-              "name": "Fight Network",
-              "url": "https://www.fightnetwork.com/",
-              "logo": "/logos/channels/fightnetwork.com.jpg"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "epg-brandao|miami-2026-12-15",
-        "name": "IBA Bare Knuckle 7: Diego Brandao vs John Lineker from Miami",
-        "dateUTC": "2026-12-15T00:00:00.000Z",
-        "dateOnly": "2026-12-15",
-        "venue": null,
-        "city": null,
-        "mainEventFighters": [
-          "Diego Brandao",
-          "John Lineker from Miami"
-        ],
-        "broadcasts": [
-          "Fight Network"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "Canada",
-            "name": "Fight Network"
-          }
-        ]
-      },
-      "watchKey": "fights:Boxing|Diego Brandao|John Lineker from Miami|2026-12-15"
-    },
     {
       "org": "MMA",
       "eventName": "LFA 248: Costa vs Hartshorn",
@@ -284,7 +230,7 @@
       "orgLogo": "/logos/orgs/pfl.png",
       "undercard": [
         {
-          "title": "Shelda Chipito v Mathilde Aschenbrenner",
+          "title": "Miracle Chipito v Mathilde Aschenbrenner",
           "weightClass": "W Strawweight"
         },
         {
@@ -296,7 +242,7 @@
           "weightClass": null
         },
         {
-          "title": "Ciaran Clarke v Gocha Shainidze",
+          "title": "Ciarán Clarke v Gocha Shainidze",
           "weightClass": "Bantamweight"
         },
         {
@@ -383,7 +329,7 @@
         ],
         "bouts": [
           {
-            "a": "Shelda Chipito",
+            "a": "Miracle Chipito",
             "b": "Mathilde Aschenbrenner",
             "weightClass": "W Strawweight"
           },
@@ -398,7 +344,7 @@
             "weightClass": null
           },
           {
-            "a": "Ciaran Clarke",
+            "a": "Ciarán Clarke",
             "b": "Gocha Shainidze",
             "weightClass": "Bantamweight"
           },
@@ -733,10 +679,6 @@
           "weightClass": null
         },
         {
-          "title": "Cole Barnard v George Lo",
-          "weightClass": null
-        },
-        {
           "title": "Tom Hinz v Sebastian Seagraves",
           "weightClass": null
         },
@@ -745,11 +687,11 @@
           "weightClass": null
         },
         {
-          "title": "Amber Medina v Paige Wilcox",
+          "title": "Giuseppe Milano v Edwin Romero",
           "weightClass": null
         },
         {
-          "title": "Giuseppe Milano v Edwin Romero",
+          "title": "Nikolozi Maisuradze v Ronnie Potts",
           "weightClass": null
         }
       ],
@@ -800,10 +742,6 @@
             "b": "Jose Soto"
           },
           {
-            "a": "Cole Barnard",
-            "b": "George Lo"
-          },
-          {
             "a": "Tom Hinz",
             "b": "Sebastian Seagraves"
           },
@@ -812,12 +750,12 @@
             "b": "Austin Yalowitz"
           },
           {
-            "a": "Amber Medina",
-            "b": "Paige Wilcox"
-          },
-          {
             "a": "Giuseppe Milano",
             "b": "Edwin Romero"
+          },
+          {
+            "a": "Nikolozi Maisuradze",
+            "b": "Ronnie Potts"
           }
         ]
       },
@@ -1935,6 +1873,202 @@
         "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/amanda-serrano-vs-skye-falzon-2027-01-09"
       },
       "watchKey": "fights:Boxing|Amanda Serrano|Skye Falzon|2027-01-09"
+    },
+    {
+      "org": "MMA",
+      "eventName": "Fury Fighting Championship 127",
+      "eventTag": "Fury Fighting Championship 127 · Gilley's Dallas, Dallas, Texas, United States",
+      "homeTeam": "Ricky Rojas",
+      "awayTeam": "Roybert Echeverria",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Elijah Johns v Devon Dixon",
+          "weightClass": null
+        },
+        {
+          "title": "Victor Martinez v Christopher Lalone",
+          "weightClass": null
+        },
+        {
+          "title": "Dallas Dodd v Charles Woods",
+          "weightClass": null
+        },
+        {
+          "title": "Jeremiah Kent v Derek Campos",
+          "weightClass": null
+        },
+        {
+          "title": "Damon Jackson v Derek Babcock",
+          "weightClass": null
+        },
+        {
+          "title": "Chisom Akachi Ennis Ukoha v Tyler Gates",
+          "weightClass": null
+        },
+        {
+          "title": "Tedrick Macklin v Alex Foster",
+          "weightClass": null
+        },
+        {
+          "title": "Jesus Lopez v Reginald Jones",
+          "weightClass": null
+        },
+        {
+          "title": "Devante Anderson v Maverick Becker",
+          "weightClass": null
+        },
+        {
+          "title": "Ricky Romo v Rod Moore",
+          "weightClass": null
+        },
+        {
+          "title": "Nayss Habibi v Saeed Abi-Issa",
+          "weightClass": null
+        },
+        {
+          "title": "Terrell Nixon v Gavin Ceniseros",
+          "weightClass": null
+        },
+        {
+          "title": "Damian Deleon v Samuel Henriquez",
+          "weightClass": null
+        },
+        {
+          "title": "Mutasim Queisi v Unknown Fighter",
+          "weightClass": null
+        },
+        {
+          "title": "Faisal Barakat v Unknown Fighter",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2027-01-15T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2027-01-15",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Fury-FC-127-Fury-Fighting-Championship-127-115188",
+        "name": "Fury Fighting Championship 127",
+        "dateUTC": null,
+        "dateOnly": "2027-01-15",
+        "venue": "Gilley's Dallas",
+        "city": "Dallas, Texas, United States",
+        "href": "/events/Fury-FC-127-Fury-Fighting-Championship-127-115188",
+        "mainEventFighters": [
+          "Ricky Rojas",
+          "Roybert Echeverria"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Elijah Johns",
+            "b": "Devon Dixon"
+          },
+          {
+            "a": "Victor Martinez",
+            "b": "Christopher Lalone"
+          },
+          {
+            "a": "Dallas Dodd",
+            "b": "Charles Woods"
+          },
+          {
+            "a": "Jeremiah Kent",
+            "b": "Derek Campos"
+          },
+          {
+            "a": "Damon Jackson",
+            "b": "Derek Babcock"
+          },
+          {
+            "a": "Chisom Akachi Ennis Ukoha",
+            "b": "Tyler Gates"
+          },
+          {
+            "a": "Tedrick Macklin",
+            "b": "Alex Foster"
+          },
+          {
+            "a": "Jesus Lopez",
+            "b": "Reginald Jones"
+          },
+          {
+            "a": "Devante Anderson",
+            "b": "Maverick Becker"
+          },
+          {
+            "a": "Ricky Romo",
+            "b": "Rod Moore"
+          },
+          {
+            "a": "Nayss Habibi",
+            "b": "Saeed Abi-Issa"
+          },
+          {
+            "a": "Terrell Nixon",
+            "b": "Gavin Ceniseros"
+          },
+          {
+            "a": "Damian Deleon",
+            "b": "Samuel Henriquez"
+          },
+          {
+            "a": "Mutasim Queisi",
+            "b": "Unknown Fighter"
+          },
+          {
+            "a": "Faisal Barakat",
+            "b": "Unknown Fighter"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Ricky Rojas|Roybert Echeverria|2027-01-15"
+    },
+    {
+      "org": "MMA",
+      "eventName": "One Friday Fights 185",
+      "eventTag": "One Friday Fights 185 · Lumpinee Boxing Stadium, Bangkok, Thailand",
+      "homeTeam": "Elbek Alyshov",
+      "awayTeam": "Carlo Bumina-ang",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2027-01-15T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2027-01-15",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-One-Championship-One-Friday-Fights-185-115278",
+        "name": "One Friday Fights 185",
+        "dateUTC": null,
+        "dateOnly": "2027-01-15",
+        "venue": "Lumpinee Boxing Stadium",
+        "city": "Bangkok, Thailand",
+        "href": "/events/One-Championship-One-Friday-Fights-185-115278",
+        "mainEventFighters": [
+          "Elbek Alyshov",
+          "Carlo Bumina-ang"
+        ],
+        "broadcasts": [],
+        "bouts": []
+      },
+      "watchKey": "fights:MMA|Elbek Alyshov|Carlo Bumina-ang|2027-01-15"
     },
     {
       "org": "UFC",
@@ -3197,6 +3331,60 @@
   ],
   "recent": [
     {
+      "org": "Boxing",
+      "eventName": "IBA Bare Knuckle 7: Diego Brandao vs John Lineker from Miami",
+      "eventTag": "Boxing",
+      "homeTeam": "Diego Brandao",
+      "awayTeam": "John Lineker from Miami",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "Boxing",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2026-12-15T00:00:00.000Z",
+      "kickoffLocal": null,
+      "kickoffUK": "Tue 15 Dec, 00:00",
+      "localDate": "2026-12-15",
+      "channels": [],
+      "broadcastGroups": [
+        {
+          "label": "Canada",
+          "channels": [
+            {
+              "name": "Fight Network",
+              "url": "https://www.fightnetwork.com/",
+              "logo": "/logos/channels/fightnetwork.com.jpg"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "org": "Boxing",
+        "slug": "epg-brandao|miami-2026-12-15",
+        "name": "IBA Bare Knuckle 7: Diego Brandao vs John Lineker from Miami",
+        "dateUTC": "2026-12-15T00:00:00.000Z",
+        "dateOnly": "2026-12-15",
+        "venue": null,
+        "city": null,
+        "mainEventFighters": [
+          "Diego Brandao",
+          "John Lineker from Miami"
+        ],
+        "broadcasts": [
+          "Fight Network"
+        ],
+        "broadcastMarkets": [
+          {
+            "market": "Canada",
+            "name": "Fight Network"
+          }
+        ]
+      },
+      "watchKey": "fights:Boxing|Diego Brandao|John Lineker from Miami|2026-12-15"
+    },
+    {
       "org": "MMA",
       "eventName": "Deep: 135 Impact",
       "eventTag": "Deep · New Pier Hall, Minato, Tokyo, Japan",
@@ -3712,20 +3900,7 @@
           "Paramount+"
         ]
       },
-      "watchKey": "fights:UFC|Charles Oliveira|Diego Lopes|2026-12-12",
-      "replayGroups": [
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "TNT Sports 2",
-              "logo": "/logos/channels/tntsports.co.uk.png",
-              "timeUK": "Mon 14 Dec, 22:30",
-              "airTimeUTC": "2026-12-14T22:30:00.000Z"
-            }
-          ]
-        }
-      ]
+      "watchKey": "fights:UFC|Charles Oliveira|Diego Lopes|2026-12-12"
     },
     {
       "org": "Boxing",
@@ -5714,22 +5889,6 @@
     }
   ],
   "replaySchedule": [
-    {
-      "airTimeUTC": "2026-12-14T22:30:00.000Z",
-      "endsAtUTC": "2026-12-15T02:30:00.000Z",
-      "timeUK": "Mon 14 Dec, 22:30",
-      "channel": {
-        "name": "TNT Sports 2",
-        "logo": "/logos/channels/tntsports.co.uk.png"
-      },
-      "market": "UK",
-      "watchKey": "fights:UFC|Charles Oliveira|Diego Lopes|2026-12-12",
-      "label": "UFC 335: Oliveira vs. Lopes",
-      "logos": [
-        "/logos/orgs/ufc.png"
-      ],
-      "sublabel": "UFC · Sat 12 Dec, 22:00"
-    },
     {
       "airTimeUTC": "2026-12-15T06:30:00.000Z",
       "endsAtUTC": "2026-12-15T09:30:00.000Z",
