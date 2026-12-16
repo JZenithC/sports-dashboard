@@ -1,5 +1,12 @@
 [
   {
+    "timestamp": "2026-12-16T20:32:19.332Z",
+    "totalEvents": 0,
+    "added": [],
+    "removed": [],
+    "channelsChanged": []
+  },
+  {
     "timestamp": "2026-12-16T05:17:00.690Z",
     "totalEvents": 0,
     "added": [],
@@ -31,14 +38,5 @@
       "Rosario Central vs River Plate (Liga Profesional de Fútbol) — Sat 12 Dec, 19:00"
     ],
     "channelsChanged": []
-  },
-  {
-    "timestamp": "2026-12-12T04:33:37.234Z",
-    "totalEvents": 3,
-    "added": [],
-    "removed": [],
-    "channelsChanged": [
-      "Rosario Central vs River Plate (Liga Profesional de Fútbol) — Sat 12 Dec, 19:00: [Disney+ Premium, ESPN 2, ESPN Premium, Fanatiz (Míralo en vivo), TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]"
-    ]
   }
 ]

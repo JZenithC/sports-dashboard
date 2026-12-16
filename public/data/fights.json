@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:18:15.233Z",
+  "generatedAt": "2026-12-16T20:33:38.330Z",
   "upcoming": [
     {
       "org": "MMA",
@@ -2419,6 +2419,10 @@
         {
           "title": "Dylan Antoine v Patryk Dubaczynski",
           "weightClass": null
+        },
+        {
+          "title": "Vincent Yerly v Daniele Dell'Otto",
+          "weightClass": null
         }
       ],
       "poster": null,
@@ -2470,6 +2474,10 @@
           {
             "a": "Dylan Antoine",
             "b": "Patryk Dubaczynski"
+          },
+          {
+            "a": "Vincent Yerly",
+            "b": "Daniele Dell'Otto"
           }
         ]
       },

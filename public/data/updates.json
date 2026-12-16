@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-16T05:18:15.233Z",
+  "generatedAt": "2026-12-16T20:33:38.330Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-16T20:32:19.332Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-16T05:17:00.690Z",
         "totalEvents": 0,
@@ -284,19 +292,16 @@
           "Corinthians vs Grêmio (Campeonato Brasileiro Série A) — Sun 29 Nov, 18:30: [Azteca Deportes App, Azteca Deportes Network, Fanatiz (Míralo en vivo)]"
         ],
         "total": 19
-      },
-      {
-        "timestamp": "2026-11-25T20:42:30.631Z",
-        "totalEvents": 16,
-        "added": [
-          "Boca Juniors vs Platense (Copa Argentina) — Tue 01 Dec, 21:00"
-        ],
-        "removed": [],
-        "channelsChanged": [],
-        "total": 16
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-16T20:32:51.865Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-16T05:17:39.280Z",
         "total": 0,
@@ -429,16 +434,16 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-25T20:43:06.628Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-16T20:33:38.330Z",
+        "total": 37,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-16T05:18:15.233Z",
         "total": 37,
@@ -684,18 +689,6 @@
           "Daniel Dubois vs Joseph Parker (2027-01-30)"
         ],
         "removed": [],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-25T20:43:56.795Z",
-        "total": 51,
-        "added": [
-          "Shooto Brazil 142: Guersone vs. Castro (2026-12-04)",
-          "ACA 211: Shlemenko vs. Emeev (2026-12-25)"
-        ],
-        "removed": [
-          "Shooto Brazil 142: Guerson vs. Castro (2026-12-04)"
-        ],
         "channelsChanged": []
       }
     ]
