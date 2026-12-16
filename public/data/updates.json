@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-15T09:01:15.395Z",
+  "generatedAt": "2026-12-16T05:18:15.233Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-16T05:17:00.690Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-15T08:59:47.292Z",
         "totalEvents": 0,
@@ -286,30 +294,16 @@
         "removed": [],
         "channelsChanged": [],
         "total": 16
-      },
-      {
-        "timestamp": "2026-11-24T21:34:04.550Z",
-        "totalEvents": 15,
-        "added": [
-          "Coritiba vs Flamengo (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00"
-        ],
-        "removed": [
-          "Botafogo vs São Paulo (Campeonato Brasileiro Série A) — Mon 23 Nov, 20:00",
-          "Santos vs Grêmio (Campeonato Brasileiro Série A) — Mon 23 Nov, 21:00",
-          "Chapecoense vs Palmeiras (Campeonato Brasileiro Série A) — Tue 24 Nov, 18:00"
-        ],
-        "channelsChanged": [
-          "Monterrey vs América (Liga MX) — Wed 25 Nov, 21:10: [Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
-          "Pachuca vs Chivas Guadalajara (Liga MX) — Thu 26 Nov, 19:00: [FOX One, FOX+]",
-          "Club León vs Cruz Azul (Liga MX) — Thu 26 Nov, 21:10: [FOX One, FOX+]",
-          "Atlas vs Toluca (Liga MX) — Sat 28 Nov, 19:00: [Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
-          "América vs Monterrey (Liga MX) — Sat 28 Nov, 21:10: [Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
-          "Cruz Azul vs Club León (Liga MX) — Sun 29 Nov, 21:00: [Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]"
-        ],
-        "total": 15
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-16T05:17:39.280Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-15T09:00:34.848Z",
         "total": 0,
@@ -442,16 +436,21 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-24T21:34:38.877Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-16T05:18:15.233Z",
+        "total": 37,
+        "added": [
+          "ACA Young Eagles 71 (2026-12-17)",
+          "Oktagon 101: Dalaslan vs. Kinehan (2027-01-16)",
+          "ARES 47: Masmoudi vs. Oudelha (2027-01-16)",
+          "ONE Samurai 7 (2027-01-16)"
+        ],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-15T09:01:15.395Z",
         "total": 33,
@@ -696,18 +695,6 @@
         ],
         "removed": [
           "Shooto Brazil 142: Guerson vs. Castro (2026-12-04)"
-        ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-24T21:35:36.286Z",
-        "total": 50,
-        "added": [
-          "RCC: Intro 41 (2026-12-05)"
-        ],
-        "removed": [
-          "Deep: Tokyo Impact 2026 5th Round (2026-11-23)",
-          "Deep: Jewels 55 (2026-11-23)"
         ],
         "channelsChanged": []
       }

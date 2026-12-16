@@ -1,6 +1,40 @@
 {
-  "generatedAt": "2026-12-15T09:01:15.394Z",
+  "generatedAt": "2026-12-16T05:18:15.233Z",
   "upcoming": [
+    {
+      "org": "MMA",
+      "eventName": "ACA Young Eagles 71",
+      "eventTag": "ACA Young Eagles 71 · Sport Hall Colloseum, Grozny, Chechnya, Russia",
+      "homeTeam": null,
+      "awayTeam": null,
+      "cardTitle": "ACA Young Eagles 71",
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2026-12-17T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-17",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-ACA-YE-71-ACA-Young-Eagles-71-115812",
+        "name": "ACA Young Eagles 71",
+        "dateUTC": null,
+        "dateOnly": "2026-12-17",
+        "venue": "Sport Hall Colloseum",
+        "city": "Grozny, Chechnya, Russia",
+        "href": "/events/ACA-YE-71-ACA-Young-Eagles-71-115812",
+        "mainEventFighters": [],
+        "broadcasts": [],
+        "bouts": []
+      },
+      "watchKey": "fights:MMA|null|null|2026-12-17"
+    },
     {
       "org": "MMA",
       "eventName": "LFA 248: Costa vs Hartshorn",
@@ -840,7 +874,7 @@
           "weightClass": null
         },
         {
-          "title": "Haruaki Motokawa v Carlos Hugo Mozambite",
+          "title": "Masayuki Kikuiri v Shogo Sato",
           "weightClass": null
         },
         {
@@ -852,15 +886,7 @@
           "weightClass": null
         },
         {
-          "title": "Shunma Sasaki v Tomoki Otsuka",
-          "weightClass": null
-        },
-        {
           "title": "Mitsuhiro Taki v Reo Yamaguchi",
-          "weightClass": null
-        },
-        {
-          "title": "Joseph Camacho v Ayumu Kan",
           "weightClass": null
         },
         {
@@ -868,7 +894,15 @@
           "weightClass": null
         },
         {
-          "title": "Joji Shirai v Ayumu Yamamoto",
+          "title": "Joseph Camacho v Ayumu Kan",
+          "weightClass": null
+        },
+        {
+          "title": "Sena Seki v Gaia Fukuzato",
+          "weightClass": null
+        },
+        {
+          "title": "Shunma Sasaki v Tomoki Otsuka",
           "weightClass": null
         },
         {
@@ -876,7 +910,11 @@
           "weightClass": null
         },
         {
-          "title": "Sena Seki v Gaia Fukuzato",
+          "title": "Haruaki Motokawa v Carlos Hugo Mozambite",
+          "weightClass": null
+        },
+        {
+          "title": "Joji Shirai v Ayumu Yamamoto",
           "weightClass": null
         }
       ],
@@ -911,8 +949,8 @@
             "b": "Satoru Enomoto"
           },
           {
-            "a": "Haruaki Motokawa",
-            "b": "Carlos Hugo Mozambite"
+            "a": "Masayuki Kikuiri",
+            "b": "Shogo Sato"
           },
           {
             "a": "Isao Kobayashi",
@@ -923,32 +961,36 @@
             "b": "Suguru Nii"
           },
           {
-            "a": "Shunma Sasaki",
-            "b": "Tomoki Otsuka"
-          },
-          {
             "a": "Mitsuhiro Taki",
             "b": "Reo Yamaguchi"
-          },
-          {
-            "a": "Joseph Camacho",
-            "b": "Ayumu Kan"
           },
           {
             "a": "Mahiro Yamaki",
             "b": "Taiga Tanimura"
           },
           {
-            "a": "Joji Shirai",
-            "b": "Ayumu Yamamoto"
+            "a": "Joseph Camacho",
+            "b": "Ayumu Kan"
+          },
+          {
+            "a": "Sena Seki",
+            "b": "Gaia Fukuzato"
+          },
+          {
+            "a": "Shunma Sasaki",
+            "b": "Tomoki Otsuka"
           },
           {
             "a": "Takuma Okada",
             "b": "Shinsuke Kamei"
           },
           {
-            "a": "Sena Seki",
-            "b": "Gaia Fukuzato"
+            "a": "Haruaki Motokawa",
+            "b": "Carlos Hugo Mozambite"
+          },
+          {
+            "a": "Joji Shirai",
+            "b": "Ayumu Yamamoto"
           }
         ]
       },
@@ -1624,15 +1666,19 @@
           "weightClass": null
         },
         {
+          "title": "Tsuyoshi Kamiyama v King Edokpolo",
+          "weightClass": null
+        },
+        {
+          "title": "Vugar Karamov v Shunki Mitsui",
+          "weightClass": null
+        },
+        {
           "title": "Kleber Koike Erbst v Hyuma Yasui",
           "weightClass": null
         },
         {
           "title": "Jose Torres v Enzo Massami Iamazato",
-          "weightClass": null
-        },
-        {
-          "title": "Tsuyoshi Kamiyama v King Edokpolo",
           "weightClass": null
         },
         {
@@ -1649,6 +1695,10 @@
         },
         {
           "title": "Daichi Tomizawa v Ryo Kawabata",
+          "weightClass": null
+        },
+        {
+          "title": "Genji Umeno v Ryotaro Ihara",
           "weightClass": null
         },
         {
@@ -1711,16 +1761,20 @@
             "b": "Natalia Kuziutina"
           },
           {
+            "a": "Tsuyoshi Kamiyama",
+            "b": "King Edokpolo"
+          },
+          {
+            "a": "Vugar Karamov",
+            "b": "Shunki Mitsui"
+          },
+          {
             "a": "Kleber Koike Erbst",
             "b": "Hyuma Yasui"
           },
           {
             "a": "Jose Torres",
             "b": "Enzo Massami Iamazato"
-          },
-          {
-            "a": "Tsuyoshi Kamiyama",
-            "b": "King Edokpolo"
           },
           {
             "a": "Hiroya Kondo",
@@ -1737,6 +1791,10 @@
           {
             "a": "Daichi Tomizawa",
             "b": "Ryo Kawabata"
+          },
+          {
+            "a": "Genji Umeno",
+            "b": "Ryotaro Ihara"
           },
           {
             "a": "Alan Yamaniha",
@@ -2250,6 +2308,219 @@
         ]
       },
       "watchKey": "fights:UFC|Steve Garcia|Yair Rodriguez|2027-01-16"
+    },
+    {
+      "org": "MMA",
+      "eventName": "Oktagon 101: Dalaslan vs. Kinehan",
+      "eventTag": "Oktagon 101 · Hanns-Martin-Schleyer-Halle, Stuttgart, Germany",
+      "homeTeam": "Dalaslan",
+      "awayTeam": "Kinehan",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Emilio Quissua v Mick Stanton",
+          "weightClass": null
+        },
+        {
+          "title": "Umut Birdal v Jakub Tichota",
+          "weightClass": null
+        },
+        {
+          "title": "Shawn Marcos da Silva v Fayaz Haqparast",
+          "weightClass": null
+        },
+        {
+          "title": "Dilara Kocak v Songul Karatorak",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2027-01-16T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2027-01-16",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Oktagon-MMA-Oktagon-101-Dalaslan-vs-Kinehan-115071",
+        "name": "Oktagon 101: Dalaslan vs. Kinehan",
+        "dateUTC": null,
+        "dateOnly": "2027-01-16",
+        "venue": "Hanns-Martin-Schleyer-Halle",
+        "city": "Stuttgart, Germany",
+        "href": "/events/Oktagon-MMA-Oktagon-101-Dalaslan-vs-Kinehan-115071",
+        "mainEventFighters": [
+          "Dalaslan",
+          "Kinehan"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Emilio Quissua",
+            "b": "Mick Stanton"
+          },
+          {
+            "a": "Umut Birdal",
+            "b": "Jakub Tichota"
+          },
+          {
+            "a": "Shawn Marcos da Silva",
+            "b": "Fayaz Haqparast"
+          },
+          {
+            "a": "Dilara Kocak",
+            "b": "Songul Karatorak"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Dalaslan|Kinehan|2027-01-16"
+    },
+    {
+      "org": "MMA",
+      "eventName": "ARES 47: Masmoudi vs. Oudelha",
+      "eventTag": "ARES 47 · Marseille Sports Palace, Marseille, France",
+      "homeTeam": "Masmoudi",
+      "awayTeam": "Oudelha",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Akhmed Amaev v Sami Yahia",
+          "weightClass": null
+        },
+        {
+          "title": "Vincent del Guerra v Chequina Noso Pedro",
+          "weightClass": null
+        },
+        {
+          "title": "Melissa Nebbache v Clara Ricignuolo",
+          "weightClass": null
+        },
+        {
+          "title": "Abdoulaye Dione v Ulysse Obame Ndong",
+          "weightClass": null
+        },
+        {
+          "title": "Corentin Roux v Ibrahima N'Diaye",
+          "weightClass": null
+        },
+        {
+          "title": "Jimmy Vienot v Phruethukorn Chaichongcharden",
+          "weightClass": null
+        },
+        {
+          "title": "Dylan Antoine v Patryk Dubaczynski",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2027-01-16T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2027-01-16",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-ARES-47-Masmoudi-vs-Oudelha-115377",
+        "name": "ARES 47: Masmoudi vs. Oudelha",
+        "dateUTC": null,
+        "dateOnly": "2027-01-16",
+        "venue": "Marseille Sports Palace",
+        "city": "Marseille, France",
+        "href": "/events/ARES-47-Masmoudi-vs-Oudelha-115377",
+        "mainEventFighters": [
+          "Masmoudi",
+          "Oudelha"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Akhmed Amaev",
+            "b": "Sami Yahia"
+          },
+          {
+            "a": "Vincent del Guerra",
+            "b": "Chequina Noso Pedro"
+          },
+          {
+            "a": "Melissa Nebbache",
+            "b": "Clara Ricignuolo"
+          },
+          {
+            "a": "Abdoulaye Dione",
+            "b": "Ulysse Obame Ndong"
+          },
+          {
+            "a": "Corentin Roux",
+            "b": "Ibrahima N'Diaye"
+          },
+          {
+            "a": "Jimmy Vienot",
+            "b": "Phruethukorn Chaichongcharden"
+          },
+          {
+            "a": "Dylan Antoine",
+            "b": "Patryk Dubaczynski"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Masmoudi|Oudelha|2027-01-16"
+    },
+    {
+      "org": "MMA",
+      "eventName": "ONE Samurai 7",
+      "eventTag": "ONE Samurai 7 · Ebara Wave Arena Ota, Ota, Tokyo, Japan",
+      "homeTeam": "Avazbek Kholmirzaev",
+      "awayTeam": "Yuya Wakamatsu",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Ryohei Kurosawa v Koyuru Tanoue",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2027-01-16T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2027-01-16",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-One-Championship-ONE-Samurai-7-115646",
+        "name": "ONE Samurai 7",
+        "dateUTC": null,
+        "dateOnly": "2027-01-16",
+        "venue": "Ebara Wave Arena Ota",
+        "city": "Ota, Tokyo, Japan",
+        "href": "/events/One-Championship-ONE-Samurai-7-115646",
+        "mainEventFighters": [
+          "Avazbek Kholmirzaev",
+          "Yuya Wakamatsu"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Ryohei Kurosawa",
+            "b": "Koyuru Tanoue"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Avazbek Kholmirzaev|Yuya Wakamatsu|2027-01-16"
     },
     {
       "org": "Boxing",
@@ -2899,7 +3170,7 @@
     {
       "org": "UFC",
       "eventName": "UFC Fight Night: Pyfer vs. Nickal",
-      "eventTag": "UFC Fight Night · Rocket Arena, Cleveland · 7-fight card · main card Sun 14 Feb, 01:00 UK",
+      "eventTag": "UFC Fight Night · Rocket Arena, Cleveland · 8-fight card · main card Sun 14 Feb, 01:00 UK",
       "homeTeam": "Joe Pyfer",
       "awayTeam": "Bo Nickal",
       "cardTitle": null,
@@ -2908,6 +3179,10 @@
       "orgName": "UFC",
       "orgLogo": "/logos/orgs/ufc.png",
       "undercard": [
+        {
+          "title": "Manolo Zecchini v Taner Trembley",
+          "weightClass": "Featherweight"
+        },
         {
           "title": "Ryan Loder v Cezary Oleksiejczuk",
           "weightClass": "Middleweight"
@@ -2921,8 +3196,8 @@
           "weightClass": "Flyweight"
         },
         {
-          "title": "Manolo Zecchini v Taner Trembley",
-          "weightClass": "Featherweight"
+          "title": "Wang Cong v Manon Fiorot",
+          "weightClass": "W Flyweight"
         },
         {
           "title": "Thomas Petersen v Jovan Leka",
@@ -2980,6 +3255,11 @@
         ],
         "bouts": [
           {
+            "a": "Manolo Zecchini",
+            "b": "Taner Trembley",
+            "weightClass": "Featherweight"
+          },
+          {
             "a": "Ryan Loder",
             "b": "Cezary Oleksiejczuk",
             "weightClass": "Middleweight"
@@ -2995,9 +3275,9 @@
             "weightClass": "Flyweight"
           },
           {
-            "a": "Manolo Zecchini",
-            "b": "Taner Trembley",
-            "weightClass": "Featherweight"
+            "a": "Wang Cong",
+            "b": "Manon Fiorot",
+            "weightClass": "W Flyweight"
           },
           {
             "a": "Thomas Petersen",
@@ -3016,7 +3296,7 @@
           }
         ],
         "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
-        "boutCount": 7,
+        "boutCount": 8,
         "broadcasts": [
           "Paramount+"
         ]
@@ -3084,7 +3364,7 @@
     {
       "org": "UFC",
       "eventName": "UFC 337: Strickland vs. Imavov 2",
-      "eventTag": "UFC 337 · Kia Center, Orlando · 4-fight card · main card Sun 21 Feb, 02:00 UK",
+      "eventTag": "UFC 337 · Kia Center, Orlando · 5-fight card · main card Sun 21 Feb, 02:00 UK",
       "homeTeam": "Sean Strickland",
       "awayTeam": "Nassourdine Imavov",
       "cardTitle": null,
@@ -3100,6 +3380,10 @@
         {
           "title": "TBA v Opponent TBA",
           "weightClass": null
+        },
+        {
+          "title": "Rob Font v Charles Jourdain",
+          "weightClass": "Bantamweight"
         },
         {
           "title": "Jorge Masvidal v Mike Perry",
@@ -3163,6 +3447,11 @@
             "weightClass": null
           },
           {
+            "a": "Rob Font",
+            "b": "Charles Jourdain",
+            "weightClass": "Bantamweight"
+          },
+          {
             "a": "Jorge Masvidal",
             "b": "Mike Perry",
             "weightClass": "Welterweight"
@@ -3174,7 +3463,7 @@
           }
         ],
         "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
-        "boutCount": 4,
+        "boutCount": 5,
         "broadcasts": [
           "Paramount+"
         ]
@@ -5324,7 +5613,20 @@
           }
         ]
       },
-      "watchKey": "fights:Boxing|BKFC Fight Night Hershey: Pague|Richman Prelims|2026-12-05"
+      "watchKey": "fights:Boxing|BKFC Fight Night Hershey: Pague|Richman Prelims|2026-12-05",
+      "replayGroups": [
+        {
+          "label": "Canada",
+          "channels": [
+            {
+              "name": "Fight Network",
+              "logo": "/logos/channels/fightnetwork.com.jpg",
+              "timeUK": "Fri 18 Dec, 03:00",
+              "airTimeUTC": "2026-12-18T03:00:00.000Z"
+            }
+          ]
+        }
+      ]
     },
     {
       "org": "MMA",
@@ -5890,16 +6192,16 @@
   ],
   "replaySchedule": [
     {
-      "airTimeUTC": "2026-12-15T06:30:00.000Z",
-      "endsAtUTC": "2026-12-15T09:30:00.000Z",
-      "timeUK": "Tue 15 Dec, 06:30",
+      "airTimeUTC": "2026-12-17T17:00:00.000Z",
+      "endsAtUTC": "2026-12-17T18:30:00.000Z",
+      "timeUK": "Thu 17 Dec, 17:00",
       "channel": {
         "name": "Fight Network",
         "logo": "/logos/channels/fightnetwork.com.jpg"
       },
       "market": "Canada",
-      "label": "Pague v Richman",
-      "sublabel": "BKFC Fight Night - Hershey: Pague vs. Ri"
+      "label": "Bellator 178: Patricio Pitbull v Daniel Straus",
+      "sublabel": "Bellator MMA"
     },
     {
       "airTimeUTC": "2026-12-18T02:00:00.000Z",
@@ -5912,6 +6214,32 @@
       "market": "UK",
       "label": "Oshae Jones v Elia Carranza",
       "sublabel": "MVP Boxing"
+    },
+    {
+      "airTimeUTC": "2026-12-18T03:00:00.000Z",
+      "endsAtUTC": "2026-12-18T04:00:00.000Z",
+      "timeUK": "Fri 18 Dec, 03:00",
+      "channel": {
+        "name": "Fight Network",
+        "logo": "/logos/channels/fightnetwork.com.jpg"
+      },
+      "market": "Canada",
+      "watchKey": "fights:Boxing|BKFC Fight Night Hershey: Pague|Richman Prelims|2026-12-05",
+      "label": "BKFC Fight Night Hershey: Pague vs Richman Prelims",
+      "logos": [],
+      "sublabel": "Boxing · Sat 05 Dec, 01:00"
+    },
+    {
+      "airTimeUTC": "2026-12-18T04:00:00.000Z",
+      "endsAtUTC": "2026-12-18T07:00:00.000Z",
+      "timeUK": "Fri 18 Dec, 04:00",
+      "channel": {
+        "name": "Fight Network",
+        "logo": "/logos/channels/fightnetwork.com.jpg"
+      },
+      "market": "Canada",
+      "label": "Pague v Richman",
+      "sublabel": "BKFC Fight Night - Hershey: Pague vs. Ri"
     },
     {
       "airTimeUTC": "2026-12-18T18:00:00.000Z",

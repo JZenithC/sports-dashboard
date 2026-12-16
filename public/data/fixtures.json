@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:59:47.292Z",
+  "generatedAt": "2026-12-16T05:17:00.690Z",
   "events": [],
   "recentEvents": [
     {
@@ -459,47 +459,13 @@
   ],
   "replaySchedule": [
     {
-      "airTimeUTC": "2026-12-15T17:00:00.000Z",
-      "endsAtUTC": "2026-12-15T18:00:00.000Z",
-      "timeUK": "Tue 15 Dec, 17:00",
-      "market": "US & Canada (Spanish)",
+      "airTimeUTC": "2026-12-18T01:00:00.000Z",
+      "endsAtUTC": "2026-12-18T03:00:00.000Z",
+      "timeUK": "Fri 18 Dec, 01:00",
+      "market": "Mexico",
       "channel": {
-        "name": "TUDN",
-        "logo": "/logos/channels/tudn.com.png"
-      },
-      "watchKey": "football:guadalajara|cruz azul|2026-12-13",
-      "label": "Chivas Guadalajara v Cruz Azul",
-      "logos": [
-        "/logos/teams/6b34b00284389a659e36.png",
-        "/logos/teams/24216a391bc6be432ed9.png"
-      ],
-      "sublabel": "Highlights · Liga MX · played Sun 13 Dec"
-    },
-    {
-      "airTimeUTC": "2026-12-15T19:00:00.000Z",
-      "endsAtUTC": "2026-12-15T21:00:00.000Z",
-      "timeUK": "Tue 15 Dec, 19:00",
-      "market": "US & Canada (Spanish)",
-      "channel": {
-        "name": "Fox Deportes",
-        "logo": "/logos/channels/foxdeportes.com.png"
-      },
-      "watchKey": "football:guadalajara|cruz azul|2026-12-13",
-      "label": "Chivas Guadalajara v Cruz Azul",
-      "logos": [
-        "/logos/teams/6b34b00284389a659e36.png",
-        "/logos/teams/24216a391bc6be432ed9.png"
-      ],
-      "sublabel": "Full replay · Liga MX · played Sun 13 Dec"
-    },
-    {
-      "airTimeUTC": "2026-12-16T02:00:00.000Z",
-      "endsAtUTC": "2026-12-16T04:00:00.000Z",
-      "timeUK": "Wed 16 Dec, 02:00",
-      "market": "US & Canada (Spanish)",
-      "channel": {
-        "name": "Fox Deportes",
-        "logo": "/logos/channels/foxdeportes.com.png"
+        "name": "ESPN México",
+        "logo": "/logos/channels/espn.com.png"
       },
       "watchKey": "football:river plate|rosario central|2026-12-12",
       "label": "River Plate v Rosario Central",
@@ -513,54 +479,45 @@
   "brazilReplaySchedule": [],
   "brazilGuideSchedule": [],
   "argentinaReplaySchedule": [],
-  "argentinaGuideSchedule": [],
-  "mexicoReplaySchedule": [],
-  "mexicoGuideSchedule": [],
-  "spainReplaySchedule": [],
-  "spainGuideSchedule": [],
-  "allGuideSchedule": [
+  "argentinaGuideSchedule": [
     {
-      "airTimeUTC": "2026-12-15T17:00:00.000Z",
-      "endsAtUTC": "2026-12-15T18:00:00.000Z",
-      "timeUK": "Tue 15 Dec, 17:00",
-      "market": "US & Canada (Spanish)",
+      "airTimeUTC": "2026-12-19T22:30:00.000Z",
+      "endsAtUTC": "2026-12-20T00:30:00.000Z",
+      "timeUK": "Sat 19 Dec, 22:30",
+      "market": "Argentina",
       "channel": {
-        "name": "TUDN",
-        "logo": "/logos/channels/tudn.com.png"
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
       },
-      "watchKey": "football:guadalajara|cruz azul|2026-12-13",
-      "label": "Chivas Guadalajara v Cruz Azul",
-      "logos": [
-        "/logos/teams/6b34b00284389a659e36.png",
-        "/logos/teams/24216a391bc6be432ed9.png"
-      ],
-      "sublabel": "Highlights · Liga MX · played Sun 13 Dec"
+      "watchKey": null,
+      "label": "Belgrano v River Plate",
+      "logos": [],
+      "sublabel": "Live / scheduled"
     },
     {
-      "airTimeUTC": "2026-12-15T19:00:00.000Z",
-      "endsAtUTC": "2026-12-15T21:00:00.000Z",
-      "timeUK": "Tue 15 Dec, 19:00",
-      "market": "US & Canada (Spanish)",
+      "airTimeUTC": "2026-12-19T22:30:00.000Z",
+      "endsAtUTC": "2026-12-20T00:30:00.000Z",
+      "timeUK": "Sat 19 Dec, 22:30",
+      "market": "Argentina",
       "channel": {
-        "name": "Fox Deportes",
-        "logo": "/logos/channels/foxdeportes.com.png"
+        "name": "TNT Sports",
+        "logo": "/logos/channels/tntsports.co.uk.png"
       },
-      "watchKey": "football:guadalajara|cruz azul|2026-12-13",
-      "label": "Chivas Guadalajara v Cruz Azul",
-      "logos": [
-        "/logos/teams/6b34b00284389a659e36.png",
-        "/logos/teams/24216a391bc6be432ed9.png"
-      ],
-      "sublabel": "Full replay · Liga MX · played Sun 13 Dec"
-    },
+      "watchKey": null,
+      "label": "Belgrano v River Plate",
+      "logos": [],
+      "sublabel": "Live / scheduled"
+    }
+  ],
+  "mexicoReplaySchedule": [
     {
-      "airTimeUTC": "2026-12-16T02:00:00.000Z",
-      "endsAtUTC": "2026-12-16T04:00:00.000Z",
-      "timeUK": "Wed 16 Dec, 02:00",
-      "market": "US & Canada (Spanish)",
+      "airTimeUTC": "2026-12-18T01:00:00.000Z",
+      "endsAtUTC": "2026-12-18T03:00:00.000Z",
+      "timeUK": "Fri 18 Dec, 01:00",
+      "market": "Mexico",
       "channel": {
-        "name": "Fox Deportes",
-        "logo": "/logos/channels/foxdeportes.com.png"
+        "name": "ESPN México",
+        "logo": "/logos/channels/espn.com.png"
       },
       "watchKey": "football:river plate|rosario central|2026-12-12",
       "label": "River Plate v Rosario Central",
@@ -569,7 +526,30 @@
         "/logos/teams/5e964588fe5b11af8cfb.png"
       ],
       "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
-    },
+    }
+  ],
+  "mexicoGuideSchedule": [
+    {
+      "airTimeUTC": "2026-12-18T01:00:00.000Z",
+      "endsAtUTC": "2026-12-18T03:00:00.000Z",
+      "timeUK": "Fri 18 Dec, 01:00",
+      "market": "Mexico",
+      "channel": {
+        "name": "ESPN México",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    }
+  ],
+  "spainReplaySchedule": [],
+  "spainGuideSchedule": [],
+  "allGuideSchedule": [
     {
       "airTimeUTC": "2026-12-16T09:00:00.000Z",
       "endsAtUTC": "2026-12-16T10:00:00.000Z",
@@ -597,6 +577,65 @@
       "label": "Cruz Azul v Toluca",
       "logos": [],
       "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-17T17:00:00.000Z",
+      "endsAtUTC": "2026-12-17T18:00:00.000Z",
+      "timeUK": "Thu 17 Dec, 17:00",
+      "market": "US & Canada (Spanish)",
+      "channel": {
+        "name": "TUDN",
+        "logo": "/logos/channels/tudn.com.png"
+      },
+      "watchKey": null,
+      "label": "Toluca v Cruz Azul",
+      "logos": [],
+      "sublabel": "All channels"
+    },
+    {
+      "airTimeUTC": "2026-12-18T01:00:00.000Z",
+      "endsAtUTC": "2026-12-18T03:00:00.000Z",
+      "timeUK": "Fri 18 Dec, 01:00",
+      "market": "Mexico",
+      "channel": {
+        "name": "ESPN México",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": "football:river plate|rosario central|2026-12-12",
+      "label": "River Plate v Rosario Central",
+      "logos": [
+        "/logos/teams/6af619d1b2a285ecde08.png",
+        "/logos/teams/5e964588fe5b11af8cfb.png"
+      ],
+      "sublabel": "Full replay · Liga Profesional de Fútbol · played Sat 12 Dec"
+    },
+    {
+      "airTimeUTC": "2026-12-19T22:30:00.000Z",
+      "endsAtUTC": "2026-12-20T00:30:00.000Z",
+      "timeUK": "Sat 19 Dec, 22:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "ESPN Premium",
+        "logo": "/logos/channels/espn.com.png"
+      },
+      "watchKey": null,
+      "label": "Belgrano v River Plate",
+      "logos": [],
+      "sublabel": "Live / scheduled"
+    },
+    {
+      "airTimeUTC": "2026-12-19T22:30:00.000Z",
+      "endsAtUTC": "2026-12-20T00:30:00.000Z",
+      "timeUK": "Sat 19 Dec, 22:30",
+      "market": "Argentina",
+      "channel": {
+        "name": "TNT Sports",
+        "logo": "/logos/channels/tntsports.co.uk.png"
+      },
+      "watchKey": null,
+      "label": "Belgrano v River Plate",
+      "logos": [],
+      "sublabel": "Live / scheduled"
     }
   ]
 }
