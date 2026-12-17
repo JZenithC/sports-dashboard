@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-16T20:33:38.330Z",
+  "generatedAt": "2026-12-17T17:24:52.931Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-17T17:23:42.779Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-16T20:32:19.332Z",
         "totalEvents": 0,
@@ -267,34 +275,16 @@
           "Atlas vs Toluca (Liga MX) — Sat 28 Nov, 19:00: [Azteca 7, Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]"
         ],
         "total": 20
-      },
-      {
-        "timestamp": "2026-11-26T20:34:52.982Z",
-        "totalEvents": 19,
-        "added": [
-          "Botafogo vs Bahía (Campeonato Brasileiro Série A) — Sat 28 Nov, 21:00",
-          "Vitória vs Santos (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00",
-          "Internacional vs Red Bull Bragantino (Campeonato Brasileiro Série A) — Sun 29 Nov, 18:30",
-          "Mirassol vs Athletico Paranaense (Campeonato Brasileiro Série A) — Sun 29 Nov, 18:30",
-          "Atlético Mineiro vs Vasco da Gama (Campeonato Brasileiro Série A) — Sun 29 Nov, 19:30",
-          "Boca Juniors vs Platense (Copa Argentina) — Wed 02 Dec, 20:00",
-          "Flamengo vs Chapecoense (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30"
-        ],
-        "removed": [
-          "Atlético Mineiro vs Corinthians (Campeonato Brasileiro Série A) — Wed 25 Nov, 20:00",
-          "Boca Juniors vs Independiente Rivadavia (Liga Profesional de Fútbol) — Wed 25 Nov, 21:00",
-          "Toluca vs Atlas (Liga MX) — Wed 25 Nov, 19:00",
-          "Monterrey vs América (Liga MX) — Wed 25 Nov, 21:10"
-        ],
-        "channelsChanged": [
-          "América vs Monterrey (Liga MX) — Sat 28 Nov, 21:10: [Azteca 7, Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
-          "Coritiba vs Flamengo (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00: [Fanatiz (Míralo en vivo), Globo Internacional]",
-          "Corinthians vs Grêmio (Campeonato Brasileiro Série A) — Sun 29 Nov, 18:30: [Azteca Deportes App, Azteca Deportes Network, Fanatiz (Míralo en vivo)]"
-        ],
-        "total": 19
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-17T17:24:17.071Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-16T20:32:51.865Z",
         "total": 0,
@@ -427,16 +417,20 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-26T20:35:22.504Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-17T17:24:52.931Z",
+        "total": 37,
+        "added": [
+          "ACA Young Eagles 71 (2026-12-17)"
+        ],
+        "removed": [
+          "ACA Young Eagles 71 (2026-12-17)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-16T20:33:38.330Z",
         "total": 37,
@@ -680,15 +674,6 @@
           "ONE Samurai 6 (2026-12-02)",
           "One on Prime Video 50 (2026-12-18)"
         ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-26T20:37:33.794Z",
-        "total": 52,
-        "added": [
-          "Daniel Dubois vs Joseph Parker (2027-01-30)"
-        ],
-        "removed": [],
         "channelsChanged": []
       }
     ]

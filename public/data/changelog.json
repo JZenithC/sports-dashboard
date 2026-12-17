@@ -1,5 +1,12 @@
 [
   {
+    "timestamp": "2026-12-17T17:23:42.779Z",
+    "totalEvents": 0,
+    "added": [],
+    "removed": [],
+    "channelsChanged": []
+  },
+  {
     "timestamp": "2026-12-16T20:32:19.332Z",
     "totalEvents": 0,
     "added": [],
@@ -26,16 +33,6 @@
     "added": [],
     "removed": [
       "Chivas Guadalajara vs Cruz Azul (Liga MX) — Sun 13 Dec, 20:07"
-    ],
-    "channelsChanged": []
-  },
-  {
-    "timestamp": "2026-12-13T03:20:47.465Z",
-    "totalEvents": 1,
-    "added": [],
-    "removed": [
-      "River Plate vs Rosario Central (Liga Profesional de Fútbol) — Sat 12 Dec, 18:00",
-      "Rosario Central vs River Plate (Liga Profesional de Fútbol) — Sat 12 Dec, 19:00"
     ],
     "channelsChanged": []
   }

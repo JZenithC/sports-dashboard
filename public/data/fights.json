@@ -1,18 +1,27 @@
 {
-  "generatedAt": "2026-12-16T20:33:38.330Z",
+  "generatedAt": "2026-12-17T17:24:52.930Z",
   "upcoming": [
     {
       "org": "MMA",
       "eventName": "ACA Young Eagles 71",
       "eventTag": "ACA Young Eagles 71 · Sport Hall Colloseum, Grozny, Chechnya, Russia",
-      "homeTeam": null,
-      "awayTeam": null,
-      "cardTitle": "ACA Young Eagles 71",
+      "homeTeam": "Maxim Kozhevnikov",
+      "awayTeam": "Aslan Kazaraev",
+      "cardTitle": null,
       "homeLogo": null,
       "awayLogo": null,
       "orgName": "MMA",
       "orgLogo": null,
-      "undercard": [],
+      "undercard": [
+        {
+          "title": "Kazbek Kalabekov v Arbi Akhmadov",
+          "weightClass": null
+        },
+        {
+          "title": "Magomed Abdusalamov v Zelimkhan Yashurkaev",
+          "weightClass": null
+        }
+      ],
       "poster": null,
       "kickoffUTC": "2026-12-17T23:59:00Z",
       "kickoffLocal": null,
@@ -29,11 +38,23 @@
         "venue": "Sport Hall Colloseum",
         "city": "Grozny, Chechnya, Russia",
         "href": "/events/ACA-YE-71-ACA-Young-Eagles-71-115812",
-        "mainEventFighters": [],
+        "mainEventFighters": [
+          "Maxim Kozhevnikov",
+          "Aslan Kazaraev"
+        ],
         "broadcasts": [],
-        "bouts": []
+        "bouts": [
+          {
+            "a": "Kazbek Kalabekov",
+            "b": "Arbi Akhmadov"
+          },
+          {
+            "a": "Magomed Abdusalamov",
+            "b": "Zelimkhan Yashurkaev"
+          }
+        ]
       },
-      "watchKey": "fights:MMA|null|null|2026-12-17"
+      "watchKey": "fights:MMA|Maxim Kozhevnikov|Aslan Kazaraev|2026-12-17"
     },
     {
       "org": "MMA",
@@ -3188,10 +3209,6 @@
       "orgLogo": "/logos/orgs/ufc.png",
       "undercard": [
         {
-          "title": "Manolo Zecchini v Taner Trembley",
-          "weightClass": "Featherweight"
-        },
-        {
           "title": "Ryan Loder v Cezary Oleksiejczuk",
           "weightClass": "Middleweight"
         },
@@ -3202,6 +3219,10 @@
         {
           "title": "Alex Perez v Mitch Raposo",
           "weightClass": "Flyweight"
+        },
+        {
+          "title": "Manolo Zecchini v Taner Trembley",
+          "weightClass": "Featherweight"
         },
         {
           "title": "Wang Cong v Manon Fiorot",
@@ -3263,11 +3284,6 @@
         ],
         "bouts": [
           {
-            "a": "Manolo Zecchini",
-            "b": "Taner Trembley",
-            "weightClass": "Featherweight"
-          },
-          {
             "a": "Ryan Loder",
             "b": "Cezary Oleksiejczuk",
             "weightClass": "Middleweight"
@@ -3281,6 +3297,11 @@
             "a": "Alex Perez",
             "b": "Mitch Raposo",
             "weightClass": "Flyweight"
+          },
+          {
+            "a": "Manolo Zecchini",
+            "b": "Taner Trembley",
+            "weightClass": "Featherweight"
           },
           {
             "a": "Wang Cong",
@@ -6149,53 +6170,6 @@
         "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/aaron-mckenna-vs-jevgenijs-aleksejevs-2026-12-04"
       },
       "watchKey": "fights:Boxing|Aaron McKenna|Jevgenijs Aleksejevs|2026-12-04"
-    },
-    {
-      "org": "MMA",
-      "eventName": "ONE Samurai 6",
-      "eventTag": "ONE Samurai 6 · Yokohama Buntai, Yokohama, Kanagawa, Japan",
-      "homeTeam": "Koha Minowa",
-      "awayTeam": "Fabio Henrique Dourado",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Taiga Orii v Ryo Hirayama",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-02T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-02",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-One-Championship-ONE-Samurai-6-114889",
-        "name": "ONE Samurai 6",
-        "dateUTC": null,
-        "dateOnly": "2026-12-02",
-        "venue": "Yokohama Buntai",
-        "city": "Yokohama, Kanagawa, Japan",
-        "href": "/events/One-Championship-ONE-Samurai-6-114889",
-        "mainEventFighters": [
-          "Koha Minowa",
-          "Fabio Henrique Dourado"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Taiga Orii",
-            "b": "Ryo Hirayama"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Koha Minowa|Fabio Henrique Dourado|2026-12-02"
     }
   ],
   "replaySchedule": [
@@ -6263,6 +6237,18 @@
     },
     {
       "airTimeUTC": "2026-12-18T19:00:00.000Z",
+      "endsAtUTC": "2026-12-18T20:30:00.000Z",
+      "timeUK": "Fri 18 Dec, 19:00",
+      "channel": {
+        "name": "Fight Network",
+        "logo": "/logos/channels/fightnetwork.com.jpg"
+      },
+      "market": "Canada",
+      "label": "Bellator 178: Patricio Pitbull v Daniel Straus",
+      "sublabel": "Bellator MMA"
+    },
+    {
+      "airTimeUTC": "2026-12-18T19:00:00.000Z",
       "endsAtUTC": "2026-12-18T23:00:00.000Z",
       "timeUK": "Fri 18 Dec, 19:00",
       "channel": {
@@ -6272,6 +6258,30 @@
       "market": "UK",
       "label": "Aaron McKenna v Etinosa Oliha",
       "sublabel": "Zuffa Boxing"
+    },
+    {
+      "airTimeUTC": "2026-12-19T05:00:00.000Z",
+      "endsAtUTC": "2026-12-19T08:00:00.000Z",
+      "timeUK": "Sat 19 Dec, 05:00",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "UFC 207: Nunes v Rousey",
+      "sublabel": "UFC Reloaded"
+    },
+    {
+      "airTimeUTC": "2026-12-19T08:00:00.000Z",
+      "endsAtUTC": "2026-12-19T11:00:00.000Z",
+      "timeUK": "Sat 19 Dec, 08:00",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "UFC 316: Dvalishvili v O'Malley 2",
+      "sublabel": "UFC Reloaded"
     }
   ]
 }
