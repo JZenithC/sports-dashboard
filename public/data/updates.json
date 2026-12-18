@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-17T17:24:52.931Z",
+  "generatedAt": "2026-12-18T17:00:15.732Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-18T16:59:03.871Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-17T17:23:42.779Z",
         "totalEvents": 0,
@@ -256,28 +264,16 @@
           "Corinthians vs Grêmio (Campeonato Brasileiro Série A) — Sun 29 Nov, 18:30: [Azteca Deportes App, Azteca Deportes Network, Fanatiz (Míralo en vivo), Fanatiz YouTube]"
         ],
         "total": 19
-      },
-      {
-        "timestamp": "2026-11-27T20:21:25.609Z",
-        "totalEvents": 20,
-        "added": [
-          "Vélez Sarsfield vs Independiente (Liga Profesional de Fútbol) — Sat 28 Nov, 20:00",
-          "Instituto (Córdoba) vs River Plate (Liga Profesional de Fútbol) — Sat 28 Nov, 22:00",
-          "Rosario Central vs Barracas Central (Liga Profesional de Fútbol) — Sun 29 Nov, 17:00",
-          "Boca Juniors vs Gimnasia y Esgrima La Plata (Liga Profesional de Fútbol) — Sun 29 Nov, 20:30"
-        ],
-        "removed": [
-          "São Paulo vs Remo (Campeonato Brasileiro Série A) — Thu 26 Nov, 20:00",
-          "Pachuca vs Chivas Guadalajara (Liga MX) — Thu 26 Nov, 19:00",
-          "Club León vs Cruz Azul (Liga MX) — Thu 26 Nov, 21:10"
-        ],
-        "channelsChanged": [
-          "Atlas vs Toluca (Liga MX) — Sat 28 Nov, 19:00: [Azteca 7, Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]"
-        ],
-        "total": 20
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-18T16:59:38.612Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-17T17:24:17.071Z",
         "total": 0,
@@ -410,16 +406,18 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-27T20:21:55.445Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-18T17:00:15.731Z",
+        "total": 36,
+        "added": [],
+        "removed": [
+          "ACA Young Eagles 71 (2026-12-17)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-17T17:24:52.931Z",
         "total": 37,
@@ -658,21 +656,6 @@
           "One Friday Fights 180 (2026-11-27)",
           "Agit Kabayel-Nelson Hysa  (2026-11-28)",
           "ARES 46: Jorand vs. Jendrasik (2026-12-11)"
-        ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-27T20:23:51.761Z",
-        "total": 54,
-        "added": [
-          "ONE Samurai 6 (2026-12-02)",
-          "One on Prime Video 50 (2026-12-18)",
-          "Deep: Osaka Impact 2026 6th Round (2026-12-26)",
-          "Deep: Osaka Impact 2026 7th Round (2026-12-26)"
-        ],
-        "removed": [
-          "ONE Samurai 6 (2026-12-02)",
-          "One on Prime Video 50 (2026-12-18)"
         ],
         "channelsChanged": []
       }

@@ -1,61 +1,6 @@
 {
-  "generatedAt": "2026-12-17T17:24:52.930Z",
+  "generatedAt": "2026-12-18T17:00:15.731Z",
   "upcoming": [
-    {
-      "org": "MMA",
-      "eventName": "ACA Young Eagles 71",
-      "eventTag": "ACA Young Eagles 71 · Sport Hall Colloseum, Grozny, Chechnya, Russia",
-      "homeTeam": "Maxim Kozhevnikov",
-      "awayTeam": "Aslan Kazaraev",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Kazbek Kalabekov v Arbi Akhmadov",
-          "weightClass": null
-        },
-        {
-          "title": "Magomed Abdusalamov v Zelimkhan Yashurkaev",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-17T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-17",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-ACA-YE-71-ACA-Young-Eagles-71-115812",
-        "name": "ACA Young Eagles 71",
-        "dateUTC": null,
-        "dateOnly": "2026-12-17",
-        "venue": "Sport Hall Colloseum",
-        "city": "Grozny, Chechnya, Russia",
-        "href": "/events/ACA-YE-71-ACA-Young-Eagles-71-115812",
-        "mainEventFighters": [
-          "Maxim Kozhevnikov",
-          "Aslan Kazaraev"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Kazbek Kalabekov",
-            "b": "Arbi Akhmadov"
-          },
-          {
-            "a": "Magomed Abdusalamov",
-            "b": "Zelimkhan Yashurkaev"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Maxim Kozhevnikov|Aslan Kazaraev|2026-12-17"
-    },
     {
       "org": "MMA",
       "eventName": "LFA 248: Costa vs Hartshorn",
@@ -1558,15 +1503,23 @@
           "weightClass": null
         },
         {
-          "title": "Marco Novak v Firas Daud",
-          "weightClass": null
-        },
-        {
           "title": "Marc Doussis v Pawel Biernat",
           "weightClass": null
         },
         {
+          "title": "Marco Novak v Firas Daud",
+          "weightClass": null
+        },
+        {
           "title": "Robin Chaloupka v Jan Holzer",
+          "weightClass": null
+        },
+        {
+          "title": "Jana Lamacova v Eva Erdelyiova",
+          "weightClass": null
+        },
+        {
+          "title": "Michael Obodozie v Vaclav Zemla",
           "weightClass": null
         }
       ],
@@ -1605,16 +1558,24 @@
             "b": "Daniel Skvor"
           },
           {
-            "a": "Marco Novak",
-            "b": "Firas Daud"
-          },
-          {
             "a": "Marc Doussis",
             "b": "Pawel Biernat"
           },
           {
+            "a": "Marco Novak",
+            "b": "Firas Daud"
+          },
+          {
             "a": "Robin Chaloupka",
             "b": "Jan Holzer"
+          },
+          {
+            "a": "Jana Lamacova",
+            "b": "Eva Erdelyiova"
+          },
+          {
+            "a": "Michael Obodozie",
+            "b": "Vaclav Zemla"
           }
         ]
       },
@@ -2343,7 +2304,19 @@
       "orgLogo": null,
       "undercard": [
         {
+          "title": "Matheus Severino v Aaron Aby",
+          "weightClass": null
+        },
+        {
           "title": "Emilio Quissua v Mick Stanton",
+          "weightClass": null
+        },
+        {
+          "title": "Arijan Topallaj v Arbi Mezhidov",
+          "weightClass": null
+        },
+        {
+          "title": "Daniel Schwindt v Marek Bartl",
           "weightClass": null
         },
         {
@@ -2356,6 +2329,10 @@
         },
         {
           "title": "Dilara Kocak v Songul Karatorak",
+          "weightClass": null
+        },
+        {
+          "title": "Furkan Yalcin v Pawel Radziewicz",
           "weightClass": null
         }
       ],
@@ -2382,8 +2359,20 @@
         "broadcasts": [],
         "bouts": [
           {
+            "a": "Matheus Severino",
+            "b": "Aaron Aby"
+          },
+          {
             "a": "Emilio Quissua",
             "b": "Mick Stanton"
+          },
+          {
+            "a": "Arijan Topallaj",
+            "b": "Arbi Mezhidov"
+          },
+          {
+            "a": "Daniel Schwindt",
+            "b": "Marek Bartl"
           },
           {
             "a": "Umut Birdal",
@@ -2396,6 +2385,10 @@
           {
             "a": "Dilara Kocak",
             "b": "Songul Karatorak"
+          },
+          {
+            "a": "Furkan Yalcin",
+            "b": "Pawel Radziewicz"
           }
         ]
       },
@@ -2612,7 +2605,7 @@
     {
       "org": "UFC",
       "eventName": "UFC Fight Night: Brady vs. Bonfim",
-      "eventTag": "UFC Fight Night · Meta APEX, Las Vegas · 11-fight card · main card Sun 24 Jan, 01:00 UK",
+      "eventTag": "UFC Fight Night · Meta APEX, Las Vegas · 12-fight card · main card Sun 24 Jan, 01:00 UK",
       "homeTeam": "Sean Brady",
       "awayTeam": "Gabriel Bonfim",
       "cardTitle": null,
@@ -2621,6 +2614,10 @@
       "orgName": "UFC",
       "orgLogo": "/logos/orgs/ufc.png",
       "undercard": [
+        {
+          "title": "Damian Piwowarczyk v Felipe Franco",
+          "weightClass": "Light Heavyweight"
+        },
         {
           "title": "Melissa Mullins v Smilla Sundell",
           "weightClass": "W Bantamweight"
@@ -2709,6 +2706,11 @@
         ],
         "bouts": [
           {
+            "a": "Damian Piwowarczyk",
+            "b": "Felipe Franco",
+            "weightClass": "Light Heavyweight"
+          },
+          {
             "a": "Melissa Mullins",
             "b": "Smilla Sundell",
             "weightClass": "W Bantamweight"
@@ -2765,7 +2767,7 @@
           }
         ],
         "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
-        "boutCount": 11,
+        "boutCount": 12,
         "broadcasts": [
           "Paramount+"
         ]
@@ -2978,7 +2980,7 @@
     {
       "org": "UFC",
       "eventName": "UFC Fight Night: Salkilld vs. Saint Denis",
-      "eventTag": "UFC Fight Night · Afterpay Arena, Sydney · 11-fight card · main card Sat 06 Feb, 22:00 UK",
+      "eventTag": "UFC Fight Night · Afterpay Arena, Sydney · 13-fight card · main card Sat 06 Feb, 22:00 UK",
       "homeTeam": "Benoît Saint Denis",
       "awayTeam": "Quillan Salkilld",
       "cardTitle": null,
@@ -2987,6 +2989,14 @@
       "orgName": "UFC",
       "orgLogo": "/logos/orgs/ufc.png",
       "undercard": [
+        {
+          "title": "Ismail Naurdiev v Cam Rowston",
+          "weightClass": "Middleweight"
+        },
+        {
+          "title": "Ben Johnston v Preston LaGrange",
+          "weightClass": "Middleweight"
+        },
         {
           "title": "Modestas Bukauskas v Jimmy Crute",
           "weightClass": "Light Heavyweight"
@@ -3075,6 +3085,16 @@
         ],
         "bouts": [
           {
+            "a": "Ismail Naurdiev",
+            "b": "Cam Rowston",
+            "weightClass": "Middleweight"
+          },
+          {
+            "a": "Ben Johnston",
+            "b": "Preston LaGrange",
+            "weightClass": "Middleweight"
+          },
+          {
             "a": "Modestas Bukauskas",
             "b": "Jimmy Crute",
             "weightClass": "Light Heavyweight"
@@ -3131,7 +3151,7 @@
           }
         ],
         "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
-        "boutCount": 11,
+        "boutCount": 13,
         "broadcasts": [
           "Paramount+"
         ]
@@ -3393,7 +3413,7 @@
     {
       "org": "UFC",
       "eventName": "UFC 337: Strickland vs. Imavov 2",
-      "eventTag": "UFC 337 · Kia Center, Orlando · 5-fight card · main card Sun 21 Feb, 02:00 UK",
+      "eventTag": "UFC 337 · Kia Center, Orlando · 11-fight card · main card Sun 21 Feb, 02:00 UK",
       "homeTeam": "Sean Strickland",
       "awayTeam": "Nassourdine Imavov",
       "cardTitle": null,
@@ -3403,12 +3423,36 @@
       "orgLogo": "/logos/orgs/ufc.png",
       "undercard": [
         {
-          "title": "TBA v Opponent TBA",
-          "weightClass": null
+          "title": "Mike Davis v Richie Miranda",
+          "weightClass": "Lightweight"
         },
         {
-          "title": "TBA v Opponent TBA",
-          "weightClass": null
+          "title": "Mickey Gall v Luis Hernandez",
+          "weightClass": "Middleweight"
+        },
+        {
+          "title": "Jessica Andrade v Tina Black",
+          "weightClass": "W Strawweight"
+        },
+        {
+          "title": "Brunno Ferreira v Ryan Gandra",
+          "weightClass": "Middleweight"
+        },
+        {
+          "title": "Billy Quarantillo v Adam Livingston",
+          "weightClass": "Lightweight"
+        },
+        {
+          "title": "Anthony Wint v Allen Frye Jr.",
+          "weightClass": "Heavyweight"
+        },
+        {
+          "title": "Maycee Barber v Carli Judice",
+          "weightClass": "W Flyweight"
+        },
+        {
+          "title": "Gregory Rodrigues v Caio Borralho",
+          "weightClass": "Middleweight"
         },
         {
           "title": "Rob Font v Charles Jourdain",
@@ -3466,14 +3510,44 @@
         ],
         "bouts": [
           {
-            "a": "TBA",
-            "b": "Opponent TBA",
-            "weightClass": null
+            "a": "Mike Davis",
+            "b": "Richie Miranda",
+            "weightClass": "Lightweight"
           },
           {
-            "a": "TBA",
-            "b": "Opponent TBA",
-            "weightClass": null
+            "a": "Mickey Gall",
+            "b": "Luis Hernandez",
+            "weightClass": "Middleweight"
+          },
+          {
+            "a": "Jessica Andrade",
+            "b": "Tina Black",
+            "weightClass": "W Strawweight"
+          },
+          {
+            "a": "Brunno Ferreira",
+            "b": "Ryan Gandra",
+            "weightClass": "Middleweight"
+          },
+          {
+            "a": "Billy Quarantillo",
+            "b": "Adam Livingston",
+            "weightClass": "Lightweight"
+          },
+          {
+            "a": "Anthony Wint",
+            "b": "Allen Frye Jr.",
+            "weightClass": "Heavyweight"
+          },
+          {
+            "a": "Maycee Barber",
+            "b": "Carli Judice",
+            "weightClass": "W Flyweight"
+          },
+          {
+            "a": "Gregory Rodrigues",
+            "b": "Caio Borralho",
+            "weightClass": "Middleweight"
           },
           {
             "a": "Rob Font",
@@ -3492,7 +3566,7 @@
           }
         ],
         "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
-        "boutCount": 5,
+        "boutCount": 11,
         "broadcasts": [
           "Paramount+"
         ]
@@ -3648,6 +3722,141 @@
     }
   ],
   "recent": [
+    {
+      "org": "MMA",
+      "eventName": "ACA Young Eagles 71",
+      "eventTag": "ACA Young Eagles 71 · Sport Hall Colloseum, Grozny, Chechnya, Russia",
+      "homeTeam": "Aslan Kazaraev",
+      "awayTeam": "Maxim Kozhevnikov",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Arbi Akhmadov v Kazbek Kalabekov",
+          "weightClass": null
+        },
+        {
+          "title": "Magomed Abdusalamov v Zelimkhan Yashurkaev",
+          "weightClass": null
+        },
+        {
+          "title": "Muslim Shotaev v Maksatbek uulu Rysbek",
+          "weightClass": null
+        },
+        {
+          "title": "Saidbek Albastov v Rasim Isaev",
+          "weightClass": null
+        },
+        {
+          "title": "Magomed Abdulkhalidov v Dmitriy Kurtugashev",
+          "weightClass": null
+        },
+        {
+          "title": "Magomed Gadzhiev v Akraman Alaev",
+          "weightClass": null
+        },
+        {
+          "title": "Ramazan Musaev v Avturkhan Zakriev",
+          "weightClass": null
+        },
+        {
+          "title": "Khamzat Khachukaev v Nizor Sarfazorov",
+          "weightClass": null
+        },
+        {
+          "title": "Baysangur Israilov v Mikhail Tsyganov",
+          "weightClass": null
+        },
+        {
+          "title": "Marat Abdullabekov v Akhmed Baskhanov",
+          "weightClass": null
+        },
+        {
+          "title": "Anzor Dzhabrailov v Rakhim Matuev",
+          "weightClass": null
+        },
+        {
+          "title": "Dzhambulat Kantayev v Shamil Ampukaev",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-17T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-17",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-ACA-YE-71-ACA-Young-Eagles-71-115812",
+        "name": "ACA Young Eagles 71",
+        "dateUTC": null,
+        "dateOnly": "2026-12-17",
+        "venue": "Sport Hall Colloseum",
+        "city": "Grozny, Chechnya, Russia",
+        "href": "/events/ACA-YE-71-ACA-Young-Eagles-71-115812",
+        "mainEventFighters": [
+          "Aslan Kazaraev",
+          "Maxim Kozhevnikov"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Arbi Akhmadov",
+            "b": "Kazbek Kalabekov"
+          },
+          {
+            "a": "Magomed Abdusalamov",
+            "b": "Zelimkhan Yashurkaev"
+          },
+          {
+            "a": "Muslim Shotaev",
+            "b": "Maksatbek uulu Rysbek"
+          },
+          {
+            "a": "Saidbek Albastov",
+            "b": "Rasim Isaev"
+          },
+          {
+            "a": "Magomed Abdulkhalidov",
+            "b": "Dmitriy Kurtugashev"
+          },
+          {
+            "a": "Magomed Gadzhiev",
+            "b": "Akraman Alaev"
+          },
+          {
+            "a": "Ramazan Musaev",
+            "b": "Avturkhan Zakriev"
+          },
+          {
+            "a": "Khamzat Khachukaev",
+            "b": "Nizor Sarfazorov"
+          },
+          {
+            "a": "Baysangur Israilov",
+            "b": "Mikhail Tsyganov"
+          },
+          {
+            "a": "Marat Abdullabekov",
+            "b": "Akhmed Baskhanov"
+          },
+          {
+            "a": "Anzor Dzhabrailov",
+            "b": "Rakhim Matuev"
+          },
+          {
+            "a": "Dzhambulat Kantayev",
+            "b": "Shamil Ampukaev"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Aslan Kazaraev|Maxim Kozhevnikov|2026-12-17"
+    },
     {
       "org": "Boxing",
       "eventName": "IBA Bare Knuckle 7: Diego Brandao vs John Lineker from Miami",
@@ -5642,20 +5851,7 @@
           }
         ]
       },
-      "watchKey": "fights:Boxing|BKFC Fight Night Hershey: Pague|Richman Prelims|2026-12-05",
-      "replayGroups": [
-        {
-          "label": "Canada",
-          "channels": [
-            {
-              "name": "Fight Network",
-              "logo": "/logos/channels/fightnetwork.com.jpg",
-              "timeUK": "Fri 18 Dec, 03:00",
-              "airTimeUTC": "2026-12-18T03:00:00.000Z"
-            }
-          ]
-        }
-      ]
+      "watchKey": "fights:Boxing|BKFC Fight Night Hershey: Pague|Richman Prelims|2026-12-05"
     },
     {
       "org": "MMA",
@@ -6174,56 +6370,6 @@
   ],
   "replaySchedule": [
     {
-      "airTimeUTC": "2026-12-17T17:00:00.000Z",
-      "endsAtUTC": "2026-12-17T18:30:00.000Z",
-      "timeUK": "Thu 17 Dec, 17:00",
-      "channel": {
-        "name": "Fight Network",
-        "logo": "/logos/channels/fightnetwork.com.jpg"
-      },
-      "market": "Canada",
-      "label": "Bellator 178: Patricio Pitbull v Daniel Straus",
-      "sublabel": "Bellator MMA"
-    },
-    {
-      "airTimeUTC": "2026-12-18T02:00:00.000Z",
-      "endsAtUTC": "2026-12-18T06:00:00.000Z",
-      "timeUK": "Fri 18 Dec, 02:00",
-      "channel": {
-        "name": "Sky Sports Mix",
-        "logo": null
-      },
-      "market": "UK",
-      "label": "Oshae Jones v Elia Carranza",
-      "sublabel": "MVP Boxing"
-    },
-    {
-      "airTimeUTC": "2026-12-18T03:00:00.000Z",
-      "endsAtUTC": "2026-12-18T04:00:00.000Z",
-      "timeUK": "Fri 18 Dec, 03:00",
-      "channel": {
-        "name": "Fight Network",
-        "logo": "/logos/channels/fightnetwork.com.jpg"
-      },
-      "market": "Canada",
-      "watchKey": "fights:Boxing|BKFC Fight Night Hershey: Pague|Richman Prelims|2026-12-05",
-      "label": "BKFC Fight Night Hershey: Pague vs Richman Prelims",
-      "logos": [],
-      "sublabel": "Boxing · Sat 05 Dec, 01:00"
-    },
-    {
-      "airTimeUTC": "2026-12-18T04:00:00.000Z",
-      "endsAtUTC": "2026-12-18T07:00:00.000Z",
-      "timeUK": "Fri 18 Dec, 04:00",
-      "channel": {
-        "name": "Fight Network",
-        "logo": "/logos/channels/fightnetwork.com.jpg"
-      },
-      "market": "Canada",
-      "label": "Pague v Richman",
-      "sublabel": "BKFC Fight Night - Hershey: Pague vs. Ri"
-    },
-    {
       "airTimeUTC": "2026-12-18T18:00:00.000Z",
       "endsAtUTC": "2026-12-18T22:00:00.000Z",
       "timeUK": "Fri 18 Dec, 18:00",
@@ -6282,6 +6428,102 @@
       "market": "United States",
       "label": "UFC 316: Dvalishvili v O'Malley 2",
       "sublabel": "UFC Reloaded"
+    },
+    {
+      "airTimeUTC": "2026-12-20T03:00:00.000Z",
+      "endsAtUTC": "2026-12-20T06:00:00.000Z",
+      "timeUK": "Sun 20 Dec, 03:00",
+      "channel": {
+        "name": "Fight Network",
+        "logo": "/logos/channels/fightnetwork.com.jpg"
+      },
+      "market": "Canada",
+      "label": "Henry v Collard",
+      "sublabel": "BKFC 97 Hollywood: Henry vs. Collard"
+    },
+    {
+      "airTimeUTC": "2026-12-20T03:30:00.000Z",
+      "endsAtUTC": "2026-12-20T04:30:00.000Z",
+      "timeUK": "Sun 20 Dec, 03:30",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "Volkanovski v Holloway 3",
+      "sublabel": "UFC Main Events"
+    },
+    {
+      "airTimeUTC": "2026-12-20T04:30:00.000Z",
+      "endsAtUTC": "2026-12-20T05:30:00.000Z",
+      "timeUK": "Sun 20 Dec, 04:30",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "Namajunas v Zhang 2",
+      "sublabel": "UFC Main Events"
+    },
+    {
+      "airTimeUTC": "2026-12-20T06:30:00.000Z",
+      "endsAtUTC": "2026-12-20T07:00:00.000Z",
+      "timeUK": "Sun 20 Dec, 06:30",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "UFC 246: Conor McGregor v Donald Cerrone",
+      "sublabel": "UFC - The Walk"
+    },
+    {
+      "airTimeUTC": "2026-12-20T07:00:00.000Z",
+      "endsAtUTC": "2026-12-20T08:00:00.000Z",
+      "timeUK": "Sun 20 Dec, 07:00",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "Ferguson v Gaethje",
+      "sublabel": "UFC Main Events"
+    },
+    {
+      "airTimeUTC": "2026-12-20T08:00:00.000Z",
+      "endsAtUTC": "2026-12-20T09:00:00.000Z",
+      "timeUK": "Sun 20 Dec, 08:00",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "Volkanovski v Holloway 3",
+      "sublabel": "UFC Main Events"
+    },
+    {
+      "airTimeUTC": "2026-12-20T08:00:00.000Z",
+      "endsAtUTC": "2026-12-20T09:30:00.000Z",
+      "timeUK": "Sun 20 Dec, 08:00",
+      "channel": {
+        "name": "Fight Network",
+        "logo": "/logos/channels/fightnetwork.com.jpg"
+      },
+      "market": "Canada",
+      "label": "Bellator 178: Patricio Pitbull v Daniel Straus",
+      "sublabel": "Bellator MMA"
+    },
+    {
+      "airTimeUTC": "2026-12-20T09:00:00.000Z",
+      "endsAtUTC": "2026-12-20T10:00:00.000Z",
+      "timeUK": "Sun 20 Dec, 09:00",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "Namajunas v Zhang 2",
+      "sublabel": "UFC Main Events"
     }
   ]
 }
