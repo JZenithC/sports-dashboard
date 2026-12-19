@@ -1,412 +1,6 @@
 {
-  "generatedAt": "2026-12-18T17:00:15.731Z",
+  "generatedAt": "2026-12-19T16:09:58.720Z",
   "upcoming": [
-    {
-      "org": "MMA",
-      "eventName": "LFA 248: Costa vs Hartshorn",
-      "eventTag": "LFA 248 · Pearl Theater at Palms, Las Vegas, Nevada, United States",
-      "homeTeam": "Costa",
-      "awayTeam": "Hartshorn",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Shealor Ladd v Wildemar Souza Santos",
-          "weightClass": null
-        },
-        {
-          "title": "Brahyam Zurcher v Damion Nelson",
-          "weightClass": null
-        },
-        {
-          "title": "Roberto Hernandez v Chris Mecate",
-          "weightClass": null
-        },
-        {
-          "title": "Said Magomed Esembaev v Themba Gorimbo",
-          "weightClass": null
-        },
-        {
-          "title": "Charlie Cleveland v Luther Egerson",
-          "weightClass": null
-        },
-        {
-          "title": "Dzhamal Mavliudov v Justice Cochran",
-          "weightClass": null
-        },
-        {
-          "title": "Artur Gadzhikhanov v Jacob Wiggins",
-          "weightClass": null
-        },
-        {
-          "title": "Adrian Lyons-Lopez v Trever Devestern",
-          "weightClass": null
-        },
-        {
-          "title": "Sidney Blackwood III v Hadxian King",
-          "weightClass": null
-        },
-        {
-          "title": "Alberto Romo v Michael Jamiyandorj",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-18T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-18",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-LFA-248-Costa-vs-Hartshorn-115354",
-        "name": "LFA 248: Costa vs Hartshorn",
-        "dateUTC": null,
-        "dateOnly": "2026-12-18",
-        "venue": "Pearl Theater at Palms",
-        "city": "Las Vegas, Nevada, United States",
-        "href": "/events/LFA-248-Costa-vs-Hartshorn-115354",
-        "mainEventFighters": [
-          "Costa",
-          "Hartshorn"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Shealor Ladd",
-            "b": "Wildemar Souza Santos"
-          },
-          {
-            "a": "Brahyam Zurcher",
-            "b": "Damion Nelson"
-          },
-          {
-            "a": "Roberto Hernandez",
-            "b": "Chris Mecate"
-          },
-          {
-            "a": "Said Magomed Esembaev",
-            "b": "Themba Gorimbo"
-          },
-          {
-            "a": "Charlie Cleveland",
-            "b": "Luther Egerson"
-          },
-          {
-            "a": "Dzhamal Mavliudov",
-            "b": "Justice Cochran"
-          },
-          {
-            "a": "Artur Gadzhikhanov",
-            "b": "Jacob Wiggins"
-          },
-          {
-            "a": "Adrian Lyons-Lopez",
-            "b": "Trever Devestern"
-          },
-          {
-            "a": "Sidney Blackwood III",
-            "b": "Hadxian King"
-          },
-          {
-            "a": "Alberto Romo",
-            "b": "Michael Jamiyandorj"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Costa|Hartshorn|2026-12-18"
-    },
-    {
-      "org": "MMA",
-      "eventName": "One Friday Fights 183",
-      "eventTag": "One Friday Fights 183 · Lumpinee Boxing Stadium, Bangkok, Thailand",
-      "homeTeam": null,
-      "awayTeam": null,
-      "cardTitle": "One Friday Fights 183",
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2026-12-18T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-18",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-One-Championship-One-Friday-Fights-183-115391",
-        "name": "One Friday Fights 183",
-        "dateUTC": null,
-        "dateOnly": "2026-12-18",
-        "venue": "Lumpinee Boxing Stadium",
-        "city": "Bangkok, Thailand",
-        "href": "/events/One-Championship-One-Friday-Fights-183-115391",
-        "mainEventFighters": [],
-        "broadcasts": [],
-        "bouts": []
-      },
-      "watchKey": "fights:MMA|null|null|2026-12-18"
-    },
-    {
-      "org": "MMA",
-      "eventName": "One on Prime Video 50",
-      "eventTag": "One on Prime Video 50 · Lumpinee Boxing Stadium, Bangkok, Thailand",
-      "homeTeam": "Antonio Cesar",
-      "awayTeam": "Viet Anh Do",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Rae Yoon Ok v Enzo Sanchez",
-          "weightClass": null
-        },
-        {
-          "title": "Pedro Dantas v Adlan Umarov",
-          "weightClass": null
-        },
-        {
-          "title": "Maurice Abevi v Dzhabir Dzhabrailov",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-18T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-18",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-One-Championship-One-on-Prime-Video-50-115087",
-        "name": "One on Prime Video 50",
-        "dateUTC": null,
-        "dateOnly": "2026-12-18",
-        "venue": "Lumpinee Boxing Stadium",
-        "city": "Bangkok, Thailand",
-        "href": "/events/One-Championship-One-on-Prime-Video-50-115087",
-        "mainEventFighters": [
-          "Antonio Cesar",
-          "Viet Anh Do"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Rae Yoon Ok",
-            "b": "Enzo Sanchez"
-          },
-          {
-            "a": "Pedro Dantas",
-            "b": "Adlan Umarov"
-          },
-          {
-            "a": "Maurice Abevi",
-            "b": "Dzhabir Dzhabrailov"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Antonio Cesar|Viet Anh Do|2026-12-18"
-    },
-    {
-      "org": "PFL",
-      "eventName": "PFL Lyon: Lapilus vs. McKee",
-      "eventTag": "PFL Lyon · LDLC Arena, Lyon · 14-fight card · main card Sat 19 Dec, 20:00 UK",
-      "homeTeam": "Taylor Lapilus",
-      "awayTeam": "Mitch McKee",
-      "cardTitle": null,
-      "homeLogo": "/logos/flags/fra.png",
-      "awayLogo": "/logos/flags/usa.png",
-      "orgName": "PFL",
-      "orgLogo": "/logos/orgs/pfl.png",
-      "undercard": [
-        {
-          "title": "Miracle Chipito v Mathilde Aschenbrenner",
-          "weightClass": "W Strawweight"
-        },
-        {
-          "title": "Lorenzo Parente v Stiven Shehu",
-          "weightClass": null
-        },
-        {
-          "title": "Zakaria Hamou v Amin Bouazza",
-          "weightClass": null
-        },
-        {
-          "title": "Ciarán Clarke v Gocha Shainidze",
-          "weightClass": "Bantamweight"
-        },
-        {
-          "title": "Adam Meskini v Brandon Brachet",
-          "weightClass": "Featherweight"
-        },
-        {
-          "title": "Luciano Pereira v Mauricio Partida",
-          "weightClass": null
-        },
-        {
-          "title": "Dean Garnett v Bryce Meredith",
-          "weightClass": null
-        },
-        {
-          "title": "Coby Bradford v Bafode Gassama",
-          "weightClass": "Light Heavyweight"
-        },
-        {
-          "title": "Jack Cartwright v Baris Adiguzel",
-          "weightClass": "Bantamweight"
-        },
-        {
-          "title": "Fabian Edwards v Ilian Bouafia",
-          "weightClass": "Middleweight"
-        },
-        {
-          "title": "Alex Lohoré v Oualy Tandia",
-          "weightClass": null
-        },
-        {
-          "title": "Abdoul Abdouraguimov v Andreeas Binder",
-          "weightClass": "Welterweight"
-        },
-        {
-          "title": "Bryan Battle v Boris Mbarga Atangana",
-          "weightClass": "Middleweight"
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-19T16:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sat 19 Dec, 16:00",
-      "localDate": "2026-12-19",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "US",
-          "channels": [
-            {
-              "name": "ESPN+",
-              "url": "https://plus.espn.com/",
-              "logo": "/logos/channels/espn.com.png"
-            }
-          ]
-        },
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "DAZN",
-              "url": "https://www.dazn.com/",
-              "logo": "/logos/channels/dazn.com.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "PFL",
-        "espnId": "600061422",
-        "name": "PFL Lyon: Lapilus vs. McKee",
-        "dateUTC": "2026-12-19T16:00Z",
-        "mainCardUTC": "2026-12-19T20:00Z",
-        "venue": "LDLC Arena",
-        "city": "Lyon",
-        "country": "France",
-        "mainEventFighters": [
-          "Taylor Lapilus",
-          "Mitch McKee"
-        ],
-        "mainEventFlagUrls": [
-          "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
-          "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
-        ],
-        "bouts": [
-          {
-            "a": "Miracle Chipito",
-            "b": "Mathilde Aschenbrenner",
-            "weightClass": "W Strawweight"
-          },
-          {
-            "a": "Lorenzo Parente",
-            "b": "Stiven Shehu",
-            "weightClass": null
-          },
-          {
-            "a": "Zakaria Hamou",
-            "b": "Amin Bouazza",
-            "weightClass": null
-          },
-          {
-            "a": "Ciarán Clarke",
-            "b": "Gocha Shainidze",
-            "weightClass": "Bantamweight"
-          },
-          {
-            "a": "Adam Meskini",
-            "b": "Brandon Brachet",
-            "weightClass": "Featherweight"
-          },
-          {
-            "a": "Luciano Pereira",
-            "b": "Mauricio Partida",
-            "weightClass": null
-          },
-          {
-            "a": "Dean Garnett",
-            "b": "Bryce Meredith",
-            "weightClass": null
-          },
-          {
-            "a": "Coby Bradford",
-            "b": "Bafode Gassama",
-            "weightClass": "Light Heavyweight"
-          },
-          {
-            "a": "Jack Cartwright",
-            "b": "Baris Adiguzel",
-            "weightClass": "Bantamweight"
-          },
-          {
-            "a": "Fabian Edwards",
-            "b": "Ilian Bouafia",
-            "weightClass": "Middleweight"
-          },
-          {
-            "a": "Alex Lohoré",
-            "b": "Oualy Tandia",
-            "weightClass": null
-          },
-          {
-            "a": "Abdoul Abdouraguimov",
-            "b": "Andreeas Binder",
-            "weightClass": "Welterweight"
-          },
-          {
-            "a": "Bryan Battle",
-            "b": "Boris Mbarga Atangana",
-            "weightClass": "Middleweight"
-          },
-          {
-            "a": "Taylor Lapilus",
-            "b": "Mitch McKee",
-            "weightClass": "Bantamweight"
-          }
-        ],
-        "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/pfl.png",
-        "boutCount": 14,
-        "broadcasts": [
-          "ESPN+"
-        ]
-      },
-      "watchKey": "fights:PFL|Taylor Lapilus|Mitch McKee|2026-12-19"
-    },
     {
       "org": "Boxing",
       "eventName": "Anthony Cacace vs Nick Ball",
@@ -3723,6 +3317,396 @@
   ],
   "recent": [
     {
+      "org": "PFL",
+      "eventName": "PFL Lyon: Lapilus vs. McKee",
+      "eventTag": "PFL Lyon · LDLC Arena, Lyon · 14-fight card · main card Sat 19 Dec, 20:00 UK",
+      "homeTeam": "Taylor Lapilus",
+      "awayTeam": "Mitch McKee",
+      "cardTitle": null,
+      "homeLogo": "/logos/flags/fra.png",
+      "awayLogo": "/logos/flags/usa.png",
+      "orgName": "PFL",
+      "orgLogo": "/logos/orgs/pfl.png",
+      "undercard": [
+        {
+          "title": "Miracle Chipito v Mathilde Aschenbrenner",
+          "weightClass": "W Strawweight"
+        },
+        {
+          "title": "Lorenzo Parente v Stiven Shehu",
+          "weightClass": null
+        },
+        {
+          "title": "Zakaria Hamou v Amin Bouazza",
+          "weightClass": null
+        },
+        {
+          "title": "Ciarán Clarke v Gocha Shainidze",
+          "weightClass": "Bantamweight"
+        },
+        {
+          "title": "Adam Meskini v Brandon Brachet",
+          "weightClass": "Featherweight"
+        },
+        {
+          "title": "Luciano Pereira v Mauricio Partida",
+          "weightClass": null
+        },
+        {
+          "title": "Dean Garnett v Bryce Meredith",
+          "weightClass": null
+        },
+        {
+          "title": "Coby Bradford v Bafode Gassama",
+          "weightClass": "Light Heavyweight"
+        },
+        {
+          "title": "Jack Cartwright v Baris Adiguzel",
+          "weightClass": "Bantamweight"
+        },
+        {
+          "title": "Fabian Edwards v Ilian Bouafia",
+          "weightClass": "Middleweight"
+        },
+        {
+          "title": "Alex Lohoré v Oualy Tandia",
+          "weightClass": null
+        },
+        {
+          "title": "Abdoul Abdouraguimov v Andreeas Binder",
+          "weightClass": "Welterweight"
+        },
+        {
+          "title": "Bryan Battle v Boris Mbarga Atangana",
+          "weightClass": "Middleweight"
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-19T16:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": "Sat 19 Dec, 16:00",
+      "localDate": "2026-12-19",
+      "channels": [],
+      "broadcastGroups": [
+        {
+          "label": "US",
+          "channels": [
+            {
+              "name": "ESPN+",
+              "url": "https://plus.espn.com/",
+              "logo": "/logos/channels/espn.com.png"
+            }
+          ]
+        },
+        {
+          "label": "UK",
+          "channels": [
+            {
+              "name": "DAZN",
+              "url": "https://www.dazn.com/",
+              "logo": "/logos/channels/dazn.com.png"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "org": "PFL",
+        "espnId": "600061422",
+        "name": "PFL Lyon: Lapilus vs. McKee",
+        "dateUTC": "2026-12-19T16:00Z",
+        "mainCardUTC": "2026-12-19T20:00Z",
+        "venue": "LDLC Arena",
+        "city": "Lyon",
+        "country": "France",
+        "mainEventFighters": [
+          "Taylor Lapilus",
+          "Mitch McKee"
+        ],
+        "mainEventFlagUrls": [
+          "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+          "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+        ],
+        "bouts": [
+          {
+            "a": "Miracle Chipito",
+            "b": "Mathilde Aschenbrenner",
+            "weightClass": "W Strawweight"
+          },
+          {
+            "a": "Lorenzo Parente",
+            "b": "Stiven Shehu",
+            "weightClass": null
+          },
+          {
+            "a": "Zakaria Hamou",
+            "b": "Amin Bouazza",
+            "weightClass": null
+          },
+          {
+            "a": "Ciarán Clarke",
+            "b": "Gocha Shainidze",
+            "weightClass": "Bantamweight"
+          },
+          {
+            "a": "Adam Meskini",
+            "b": "Brandon Brachet",
+            "weightClass": "Featherweight"
+          },
+          {
+            "a": "Luciano Pereira",
+            "b": "Mauricio Partida",
+            "weightClass": null
+          },
+          {
+            "a": "Dean Garnett",
+            "b": "Bryce Meredith",
+            "weightClass": null
+          },
+          {
+            "a": "Coby Bradford",
+            "b": "Bafode Gassama",
+            "weightClass": "Light Heavyweight"
+          },
+          {
+            "a": "Jack Cartwright",
+            "b": "Baris Adiguzel",
+            "weightClass": "Bantamweight"
+          },
+          {
+            "a": "Fabian Edwards",
+            "b": "Ilian Bouafia",
+            "weightClass": "Middleweight"
+          },
+          {
+            "a": "Alex Lohoré",
+            "b": "Oualy Tandia",
+            "weightClass": null
+          },
+          {
+            "a": "Abdoul Abdouraguimov",
+            "b": "Andreeas Binder",
+            "weightClass": "Welterweight"
+          },
+          {
+            "a": "Bryan Battle",
+            "b": "Boris Mbarga Atangana",
+            "weightClass": "Middleweight"
+          },
+          {
+            "a": "Taylor Lapilus",
+            "b": "Mitch McKee",
+            "weightClass": "Bantamweight"
+          }
+        ],
+        "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/pfl.png",
+        "boutCount": 14,
+        "broadcasts": [
+          "ESPN+"
+        ]
+      },
+      "watchKey": "fights:PFL|Taylor Lapilus|Mitch McKee|2026-12-19"
+    },
+    {
+      "org": "MMA",
+      "eventName": "One on Prime Video 50",
+      "eventTag": "One on Prime Video 50 · Lumpinee Boxing Stadium, Bangkok, Thailand",
+      "homeTeam": "Viet Anh Do",
+      "awayTeam": "Antonio Cesar",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Rae Yoon Ok v Enzo Sanchez",
+          "weightClass": null
+        },
+        {
+          "title": "Adlan Umarov v Pedro Dantas",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-18T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-18",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-One-Championship-One-on-Prime-Video-50-115087",
+        "name": "One on Prime Video 50",
+        "dateUTC": null,
+        "dateOnly": "2026-12-18",
+        "venue": "Lumpinee Boxing Stadium",
+        "city": "Bangkok, Thailand",
+        "href": "/events/One-Championship-One-on-Prime-Video-50-115087",
+        "mainEventFighters": [
+          "Viet Anh Do",
+          "Antonio Cesar"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Rae Yoon Ok",
+            "b": "Enzo Sanchez"
+          },
+          {
+            "a": "Adlan Umarov",
+            "b": "Pedro Dantas"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Viet Anh Do|Antonio Cesar|2026-12-18"
+    },
+    {
+      "org": "MMA",
+      "eventName": "One Friday Fights 183",
+      "eventTag": "One Friday Fights 183 · Lumpinee Boxing Stadium, Bangkok, Thailand",
+      "homeTeam": null,
+      "awayTeam": null,
+      "cardTitle": "One Friday Fights 183",
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2026-12-18T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-18",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-One-Championship-One-Friday-Fights-183-115391",
+        "name": "One Friday Fights 183",
+        "dateUTC": null,
+        "dateOnly": "2026-12-18",
+        "venue": "Lumpinee Boxing Stadium",
+        "city": "Bangkok, Thailand",
+        "href": "/events/One-Championship-One-Friday-Fights-183-115391",
+        "mainEventFighters": [],
+        "broadcasts": [],
+        "bouts": []
+      },
+      "watchKey": "fights:MMA|null|null|2026-12-18"
+    },
+    {
+      "org": "MMA",
+      "eventName": "LFA 248: Costa vs Hartshorn",
+      "eventTag": "LFA 248 · Pearl Theater at Palms, Las Vegas, Nevada, United States",
+      "homeTeam": "Costa",
+      "awayTeam": "Hartshorn",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Shealor Ladd v Wildemar Souza Santos",
+          "weightClass": null
+        },
+        {
+          "title": "Damion Nelson v Brahyam Zurcher",
+          "weightClass": null
+        },
+        {
+          "title": "Roberto Hernandez v Chris Mecate",
+          "weightClass": null
+        },
+        {
+          "title": "Said Magomed Esembaev v Themba Gorimbo",
+          "weightClass": null
+        },
+        {
+          "title": "Charlie Cleveland v Luther Egerson",
+          "weightClass": null
+        },
+        {
+          "title": "Dzhamal Mavliudov v Justice Cochran",
+          "weightClass": null
+        },
+        {
+          "title": "Artur Gadzhikhanov v Jacob Wiggins",
+          "weightClass": null
+        },
+        {
+          "title": "Adrian Lyons-Lopez v Trever Devestern",
+          "weightClass": null
+        },
+        {
+          "title": "Michael Jamiyandorj v Alberto Romo",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-18T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-18",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-LFA-248-Costa-vs-Hartshorn-115354",
+        "name": "LFA 248: Costa vs Hartshorn",
+        "dateUTC": null,
+        "dateOnly": "2026-12-18",
+        "venue": "Pearl Theater at Palms",
+        "city": "Las Vegas, Nevada, United States",
+        "href": "/events/LFA-248-Costa-vs-Hartshorn-115354",
+        "mainEventFighters": [
+          "Costa",
+          "Hartshorn"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Shealor Ladd",
+            "b": "Wildemar Souza Santos"
+          },
+          {
+            "a": "Damion Nelson",
+            "b": "Brahyam Zurcher"
+          },
+          {
+            "a": "Roberto Hernandez",
+            "b": "Chris Mecate"
+          },
+          {
+            "a": "Said Magomed Esembaev",
+            "b": "Themba Gorimbo"
+          },
+          {
+            "a": "Charlie Cleveland",
+            "b": "Luther Egerson"
+          },
+          {
+            "a": "Dzhamal Mavliudov",
+            "b": "Justice Cochran"
+          },
+          {
+            "a": "Artur Gadzhikhanov",
+            "b": "Jacob Wiggins"
+          },
+          {
+            "a": "Adrian Lyons-Lopez",
+            "b": "Trever Devestern"
+          },
+          {
+            "a": "Michael Jamiyandorj",
+            "b": "Alberto Romo"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Costa|Hartshorn|2026-12-18"
+    },
+    {
       "org": "MMA",
       "eventName": "ACA Young Eagles 71",
       "eventTag": "ACA Young Eagles 71 · Sport Hall Colloseum, Grozny, Chechnya, Russia",
@@ -5608,803 +5592,9 @@
         "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/conah-walker-vs-alexis-rocha-2026-12-05"
       },
       "watchKey": "fights:Boxing|Conah Walker|Alexis Rocha|2026-12-05"
-    },
-    {
-      "org": "UFC",
-      "eventName": "UFC Fight Night: Adesanya vs Kopylov",
-      "eventTag": "UFC Fight Night · ANB Arena, Riyadh · 14-fight card · main card Sat 05 Dec, 18:00 UK",
-      "homeTeam": "Israel Adesanya",
-      "awayTeam": "Roman Kopylov",
-      "cardTitle": null,
-      "homeLogo": "/logos/flags/ngr.png",
-      "awayLogo": "/logos/flags/rus.png",
-      "orgName": "UFC",
-      "orgLogo": "/logos/orgs/ufc.png",
-      "undercard": [
-        {
-          "title": "Robert Bryczek v Anvarbek Daniyalbekov",
-          "weightClass": "Middleweight"
-        },
-        {
-          "title": "JunYong Park v Marco Tulio",
-          "weightClass": "Middleweight"
-        },
-        {
-          "title": "Mehemmedeli Osmanli v Pavel Andrusca",
-          "weightClass": "Bantamweight"
-        },
-        {
-          "title": "Bruno Silva v Jafel Filho",
-          "weightClass": "Flyweight"
-        },
-        {
-          "title": "Matthieu Letho Duclos v Modestino Rodrigues",
-          "weightClass": "Middleweight"
-        },
-        {
-          "title": "Mateusz Rębecki v Elves Brener",
-          "weightClass": "Lightweight"
-        },
-        {
-          "title": "Abdul Hussein v Hecher Sosa",
-          "weightClass": "Bantamweight"
-        },
-        {
-          "title": "Uran Satybaldiev v Ivan Gnizditskiy",
-          "weightClass": "Light Heavyweight"
-        },
-        {
-          "title": "Ion Cutelaba v Magomed Tuchalov",
-          "weightClass": "Light Heavyweight"
-        },
-        {
-          "title": "Mairon Santos v Akbar Abdullaev",
-          "weightClass": "Lightweight"
-        },
-        {
-          "title": "Levan Chokheli v Islam Dulatov",
-          "weightClass": "Welterweight"
-        },
-        {
-          "title": "Gabriel Santos v Luke Riley",
-          "weightClass": "Featherweight"
-        },
-        {
-          "title": "Yaroslav Amosov v Ian Machado Garry",
-          "weightClass": "Welterweight"
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-05T15:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sat 05 Dec, 15:00",
-      "localDate": "2026-12-05",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "US",
-          "channels": [
-            {
-              "name": "Paramount+",
-              "url": "https://www.paramountplus.com/",
-              "logo": "/logos/channels/paramountplus.com.png"
-            }
-          ]
-        },
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "TNT Sports",
-              "url": "https://www.tntsports.co.uk/boxing/",
-              "logo": "/logos/channels/tntsports.co.uk.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "UFC",
-        "espnId": "600062700",
-        "name": "UFC Fight Night: Adesanya vs Kopylov",
-        "dateUTC": "2026-12-05T15:00Z",
-        "mainCardUTC": "2026-12-05T18:00Z",
-        "venue": "ANB Arena",
-        "city": "Riyadh",
-        "country": "Saudi Arabia",
-        "mainEventFighters": [
-          "Israel Adesanya",
-          "Roman Kopylov"
-        ],
-        "mainEventFlagUrls": [
-          "https://a.espncdn.com/i/teamlogos/countries/500/ngr.png",
-          "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
-        ],
-        "bouts": [
-          {
-            "a": "Robert Bryczek",
-            "b": "Anvarbek Daniyalbekov",
-            "weightClass": "Middleweight"
-          },
-          {
-            "a": "JunYong Park",
-            "b": "Marco Tulio",
-            "weightClass": "Middleweight"
-          },
-          {
-            "a": "Mehemmedeli Osmanli",
-            "b": "Pavel Andrusca",
-            "weightClass": "Bantamweight"
-          },
-          {
-            "a": "Bruno Silva",
-            "b": "Jafel Filho",
-            "weightClass": "Flyweight"
-          },
-          {
-            "a": "Matthieu Letho Duclos",
-            "b": "Modestino Rodrigues",
-            "weightClass": "Middleweight"
-          },
-          {
-            "a": "Mateusz Rębecki",
-            "b": "Elves Brener",
-            "weightClass": "Lightweight"
-          },
-          {
-            "a": "Abdul Hussein",
-            "b": "Hecher Sosa",
-            "weightClass": "Bantamweight"
-          },
-          {
-            "a": "Uran Satybaldiev",
-            "b": "Ivan Gnizditskiy",
-            "weightClass": "Light Heavyweight"
-          },
-          {
-            "a": "Ion Cutelaba",
-            "b": "Magomed Tuchalov",
-            "weightClass": "Light Heavyweight"
-          },
-          {
-            "a": "Mairon Santos",
-            "b": "Akbar Abdullaev",
-            "weightClass": "Lightweight"
-          },
-          {
-            "a": "Levan Chokheli",
-            "b": "Islam Dulatov",
-            "weightClass": "Welterweight"
-          },
-          {
-            "a": "Gabriel Santos",
-            "b": "Luke Riley",
-            "weightClass": "Featherweight"
-          },
-          {
-            "a": "Yaroslav Amosov",
-            "b": "Ian Machado Garry",
-            "weightClass": "Welterweight"
-          },
-          {
-            "a": "Israel Adesanya",
-            "b": "Roman Kopylov",
-            "weightClass": "Middleweight"
-          }
-        ],
-        "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
-        "boutCount": 14,
-        "broadcasts": [
-          "Paramount+"
-        ]
-      },
-      "watchKey": "fights:UFC|Israel Adesanya|Roman Kopylov|2026-12-05"
-    },
-    {
-      "org": "Boxing",
-      "eventName": "BKFC Fight Night Hershey: Pague vs Richman Prelims",
-      "eventTag": "Boxing",
-      "homeTeam": "BKFC Fight Night Hershey: Pague",
-      "awayTeam": "Richman Prelims",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2026-12-05T01:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sat 05 Dec, 01:00",
-      "localDate": "2026-12-05",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "Canada",
-          "channels": [
-            {
-              "name": "Fight Network",
-              "url": "https://www.fightnetwork.com/",
-              "logo": "/logos/channels/fightnetwork.com.jpg"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "epg-pague|prelims-2026-12-05",
-        "name": "BKFC Fight Night Hershey: Pague vs Richman Prelims",
-        "dateUTC": "2026-12-05T01:00:00.000Z",
-        "dateOnly": "2026-12-05",
-        "venue": null,
-        "city": null,
-        "mainEventFighters": [
-          "BKFC Fight Night Hershey: Pague",
-          "Richman Prelims"
-        ],
-        "broadcasts": [
-          "Fight Network"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "Canada",
-            "name": "Fight Network"
-          }
-        ]
-      },
-      "watchKey": "fights:Boxing|BKFC Fight Night Hershey: Pague|Richman Prelims|2026-12-05"
-    },
-    {
-      "org": "MMA",
-      "eventName": "One Friday Fights 181",
-      "eventTag": "One Friday Fights 181 · Lumpinee Boxing Stadium, Bangkok, Thailand",
-      "homeTeam": "Eduard Khubezhov",
-      "awayTeam": "Oliver Axelsson",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Oscar Marquez v Julian Mayorga",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-04T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-04",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-One-Championship-One-Friday-Fights-181-115393",
-        "name": "One Friday Fights 181",
-        "dateUTC": null,
-        "dateOnly": "2026-12-04",
-        "venue": "Lumpinee Boxing Stadium",
-        "city": "Bangkok, Thailand",
-        "href": "/events/One-Championship-One-Friday-Fights-181-115393",
-        "mainEventFighters": [
-          "Eduard Khubezhov",
-          "Oliver Axelsson"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Oscar Marquez",
-            "b": "Julian Mayorga"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Eduard Khubezhov|Oliver Axelsson|2026-12-04"
-    },
-    {
-      "org": "MMA",
-      "eventName": "Cage Fury Fighting Championships 162",
-      "eventTag": "Cage Fury Fighting Championships 162 · Hard Rock Hotel & Casino Bristol, Bristol, Virginia, United States",
-      "homeTeam": "Vitor Resende",
-      "awayTeam": "Daniel Olajiga",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Jon Cunningham v Farshedi Shamsiddin",
-          "weightClass": null
-        },
-        {
-          "title": "Kestin McClain v Collin Godbout",
-          "weightClass": null
-        },
-        {
-          "title": "Justin Smith v Jackson Stanford",
-          "weightClass": null
-        },
-        {
-          "title": "Drew Cheezum v Imed Eddine Dziri",
-          "weightClass": null
-        },
-        {
-          "title": "Rosalani Ikei v Monique Dodson",
-          "weightClass": null
-        },
-        {
-          "title": "Christian Carr v Deandre Anderson",
-          "weightClass": null
-        },
-        {
-          "title": "Dakota Howard v Jack Sheehan",
-          "weightClass": null
-        },
-        {
-          "title": "Michael Bartolo v Marshall Lee",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-04T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-04",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-CFFC-162-Cage-Fury-Fighting-Championships-162-115073",
-        "name": "Cage Fury Fighting Championships 162",
-        "dateUTC": null,
-        "dateOnly": "2026-12-04",
-        "venue": "Hard Rock Hotel & Casino Bristol",
-        "city": "Bristol, Virginia, United States",
-        "href": "/events/CFFC-162-Cage-Fury-Fighting-Championships-162-115073",
-        "mainEventFighters": [
-          "Vitor Resende",
-          "Daniel Olajiga"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Jon Cunningham",
-            "b": "Farshedi Shamsiddin"
-          },
-          {
-            "a": "Kestin McClain",
-            "b": "Collin Godbout"
-          },
-          {
-            "a": "Justin Smith",
-            "b": "Jackson Stanford"
-          },
-          {
-            "a": "Drew Cheezum",
-            "b": "Imed Eddine Dziri"
-          },
-          {
-            "a": "Rosalani Ikei",
-            "b": "Monique Dodson"
-          },
-          {
-            "a": "Christian Carr",
-            "b": "Deandre Anderson"
-          },
-          {
-            "a": "Dakota Howard",
-            "b": "Jack Sheehan"
-          },
-          {
-            "a": "Michael Bartolo",
-            "b": "Marshall Lee"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Vitor Resende|Daniel Olajiga|2026-12-04"
-    },
-    {
-      "org": "MMA",
-      "eventName": "ACA 210: Bishkek",
-      "eventTag": "ACA 210 · Zhashtyk Arena, Bishkek, Kyrgyzstan",
-      "homeTeam": "Edil Esengulov",
-      "awayTeam": "Ruslan Shamilov",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Khalid Satuev v Vinicius Cruz",
-          "weightClass": null
-        },
-        {
-          "title": "Asylzhan Bakhytzhanuly v Aleksei Butorin",
-          "weightClass": null
-        },
-        {
-          "title": "Altynbek Mamashov v Ibragim Magomedov",
-          "weightClass": null
-        },
-        {
-          "title": "Ruslan Kasymaly uulu v Kairat Akhmetov",
-          "weightClass": null
-        },
-        {
-          "title": "Abdul-Rakhman Temirov v Alexander Matmuratov",
-          "weightClass": null
-        },
-        {
-          "title": "Grigor Matevosyan v Maxim Grishin",
-          "weightClass": null
-        },
-        {
-          "title": "Vladislav Yankovsky v Chris Honeycutt",
-          "weightClass": null
-        },
-        {
-          "title": "Viktor Makarenko v Rustam Asuev",
-          "weightClass": null
-        },
-        {
-          "title": "Turpal Gediev v Kazakbai Tilenov",
-          "weightClass": null
-        },
-        {
-          "title": "Vladimir Vasilyev v Fabio Aguiar",
-          "weightClass": null
-        },
-        {
-          "title": "Michel Silva v Serik Razgaliev",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-04T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-04",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-ACA-210-Bishkek-114579",
-        "name": "ACA 210: Bishkek",
-        "dateUTC": null,
-        "dateOnly": "2026-12-04",
-        "venue": "Zhashtyk Arena",
-        "city": "Bishkek, Kyrgyzstan",
-        "href": "/events/ACA-210-Bishkek-114579",
-        "mainEventFighters": [
-          "Edil Esengulov",
-          "Ruslan Shamilov"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Khalid Satuev",
-            "b": "Vinicius Cruz"
-          },
-          {
-            "a": "Asylzhan Bakhytzhanuly",
-            "b": "Aleksei Butorin"
-          },
-          {
-            "a": "Altynbek Mamashov",
-            "b": "Ibragim Magomedov"
-          },
-          {
-            "a": "Ruslan Kasymaly uulu",
-            "b": "Kairat Akhmetov"
-          },
-          {
-            "a": "Abdul-Rakhman Temirov",
-            "b": "Alexander Matmuratov"
-          },
-          {
-            "a": "Grigor Matevosyan",
-            "b": "Maxim Grishin"
-          },
-          {
-            "a": "Vladislav Yankovsky",
-            "b": "Chris Honeycutt"
-          },
-          {
-            "a": "Viktor Makarenko",
-            "b": "Rustam Asuev"
-          },
-          {
-            "a": "Turpal Gediev",
-            "b": "Kazakbai Tilenov"
-          },
-          {
-            "a": "Vladimir Vasilyev",
-            "b": "Fabio Aguiar"
-          },
-          {
-            "a": "Michel Silva",
-            "b": "Serik Razgaliev"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Edil Esengulov|Ruslan Shamilov|2026-12-04"
-    },
-    {
-      "org": "MMA",
-      "eventName": "Shooto Brazil 142: Guersone vs. Castro",
-      "eventTag": "Shooto Brazil 142 · Upper Arena, Rio de Janeiro, Rio de Janeiro, Brazil",
-      "homeTeam": "Guersone",
-      "awayTeam": "Castro",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Reidney de Oliveira Campos v Ivan Santos",
-          "weightClass": null
-        },
-        {
-          "title": "Gabriel Roque v Lucas Caldas",
-          "weightClass": null
-        },
-        {
-          "title": "Joao Victor Melo v Breno Ribeiro Rangel",
-          "weightClass": null
-        },
-        {
-          "title": "Micael Isaias Braga v Gustavo Henrique",
-          "weightClass": null
-        },
-        {
-          "title": "Joseph Vieira v Ricardo Amador Da Conceicao",
-          "weightClass": null
-        },
-        {
-          "title": "Nathan Alves v Lucas Oliveira de Carvalho",
-          "weightClass": null
-        },
-        {
-          "title": "Jorge Lucas v Atila Lourenco",
-          "weightClass": null
-        },
-        {
-          "title": "Hyago Vieira Silva v Alison Vicente",
-          "weightClass": null
-        },
-        {
-          "title": "Jomy Salvador Nganga v Samuel Batista",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-04T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-04",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-Shooto-Brazil-142-Guersone-vs-Castro-111969",
-        "name": "Shooto Brazil 142: Guersone vs. Castro",
-        "dateUTC": null,
-        "dateOnly": "2026-12-04",
-        "venue": "Upper Arena",
-        "city": "Rio de Janeiro, Rio de Janeiro, Brazil",
-        "href": "/events/Shooto-Brazil-142-Guersone-vs-Castro-111969",
-        "mainEventFighters": [
-          "Guersone",
-          "Castro"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Reidney de Oliveira Campos",
-            "b": "Ivan Santos"
-          },
-          {
-            "a": "Gabriel Roque",
-            "b": "Lucas Caldas"
-          },
-          {
-            "a": "Joao Victor Melo",
-            "b": "Breno Ribeiro Rangel"
-          },
-          {
-            "a": "Micael Isaias Braga",
-            "b": "Gustavo Henrique"
-          },
-          {
-            "a": "Joseph Vieira",
-            "b": "Ricardo Amador Da Conceicao"
-          },
-          {
-            "a": "Nathan Alves",
-            "b": "Lucas Oliveira de Carvalho"
-          },
-          {
-            "a": "Jorge Lucas",
-            "b": "Atila Lourenco"
-          },
-          {
-            "a": "Hyago Vieira Silva",
-            "b": "Alison Vicente"
-          },
-          {
-            "a": "Jomy Salvador Nganga",
-            "b": "Samuel Batista"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Guersone|Castro|2026-12-04"
-    },
-    {
-      "org": "Boxing",
-      "eventName": "Adam Azim vs Gabriel Gollaz Valenzuela",
-      "eventTag": "Boxing · London",
-      "homeTeam": "Adam Azim",
-      "awayTeam": "Gabriel Gollaz Valenzuela",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2026-12-04T20:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Fri 04 Dec, 20:00",
-      "localDate": "2026-12-04",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "DAZN",
-              "url": "https://www.dazn.com/en-GB/",
-              "logo": "/logos/channels/dazn.com.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "gbn-adam-azim-vs-gabriel-gollaz-valenzuela-2026-12-04",
-        "name": "Adam Azim vs Gabriel Gollaz Valenzuela",
-        "dateUTC": "2026-12-04T20:00:00.000Z",
-        "dateOnly": "2026-12-04",
-        "venue": null,
-        "city": "London",
-        "mainEventFighters": [
-          "Adam Azim",
-          "Gabriel Gollaz Valenzuela"
-        ],
-        "bouts": [],
-        "broadcasts": [
-          "DAZN"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "UK",
-            "name": "DAZN",
-            "url": "https://www.dazn.com/en-GB/",
-            "sourceUrl": "https://globalboxingnews.co.uk/events/adam-azim-vs-gabriel-gollaz-valenzuela-2026-12-04"
-          }
-        ],
-        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/adam-azim-vs-gabriel-gollaz-valenzuela-2026-12-04"
-      },
-      "watchKey": "fights:Boxing|Adam Azim|Gabriel Gollaz Valenzuela|2026-12-04"
-    },
-    {
-      "org": "Boxing",
-      "eventName": "Aaron McKenna vs Jevgenijs Aleksejevs",
-      "eventTag": "Boxing · Riyadh",
-      "homeTeam": "Aaron McKenna",
-      "awayTeam": "Jevgenijs Aleksejevs",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2026-12-04T20:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Fri 04 Dec, 20:00",
-      "localDate": "2026-12-04",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "Paramount+",
-              "url": "https://www.paramountplus.com/",
-              "logo": "/logos/channels/paramountplus.com.png"
-            },
-            {
-              "name": "Sky Sports Main Event",
-              "url": "https://www.skysports.com/",
-              "logo": "/logos/channels/skysports.com.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "gbn-aaron-mckenna-vs-jevgenijs-aleksejevs-2026-12-04",
-        "name": "Aaron McKenna vs Jevgenijs Aleksejevs",
-        "dateUTC": "2026-12-04T20:00:00.000Z",
-        "dateOnly": "2026-12-04",
-        "venue": null,
-        "city": "Riyadh",
-        "mainEventFighters": [
-          "Aaron McKenna",
-          "Jevgenijs Aleksejevs"
-        ],
-        "bouts": [],
-        "broadcasts": [
-          "Paramount+",
-          "Sky Sports Main Event"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "UK",
-            "name": "Paramount+",
-            "url": "https://www.paramountplus.com/",
-            "sourceUrl": "https://globalboxingnews.co.uk/events/aaron-mckenna-vs-jevgenijs-aleksejevs-2026-12-04"
-          },
-          {
-            "market": "UK",
-            "name": "Sky Sports Main Event"
-          }
-        ],
-        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/aaron-mckenna-vs-jevgenijs-aleksejevs-2026-12-04"
-      },
-      "watchKey": "fights:Boxing|Aaron McKenna|Jevgenijs Aleksejevs|2026-12-04"
     }
   ],
   "replaySchedule": [
-    {
-      "airTimeUTC": "2026-12-18T18:00:00.000Z",
-      "endsAtUTC": "2026-12-18T22:00:00.000Z",
-      "timeUK": "Fri 18 Dec, 18:00",
-      "channel": {
-        "name": "Sky Sports Mix",
-        "logo": null
-      },
-      "market": "UK",
-      "label": "Cherneka Johnson v Dina Thorslund",
-      "sublabel": "MVP Boxing"
-    },
-    {
-      "airTimeUTC": "2026-12-18T19:00:00.000Z",
-      "endsAtUTC": "2026-12-18T20:30:00.000Z",
-      "timeUK": "Fri 18 Dec, 19:00",
-      "channel": {
-        "name": "Fight Network",
-        "logo": "/logos/channels/fightnetwork.com.jpg"
-      },
-      "market": "Canada",
-      "label": "Bellator 178: Patricio Pitbull v Daniel Straus",
-      "sublabel": "Bellator MMA"
-    },
-    {
-      "airTimeUTC": "2026-12-18T19:00:00.000Z",
-      "endsAtUTC": "2026-12-18T23:00:00.000Z",
-      "timeUK": "Fri 18 Dec, 19:00",
-      "channel": {
-        "name": "Sky Sports Mix",
-        "logo": null
-      },
-      "market": "UK",
-      "label": "Aaron McKenna v Etinosa Oliha",
-      "sublabel": "Zuffa Boxing"
-    },
     {
       "airTimeUTC": "2026-12-19T05:00:00.000Z",
       "endsAtUTC": "2026-12-19T08:00:00.000Z",
@@ -6524,6 +5714,18 @@
       "market": "United States",
       "label": "Namajunas v Zhang 2",
       "sublabel": "UFC Main Events"
+    },
+    {
+      "airTimeUTC": "2026-12-20T21:00:00.000Z",
+      "endsAtUTC": "2026-12-20T22:30:00.000Z",
+      "timeUK": "Sun 20 Dec, 21:00",
+      "channel": {
+        "name": "Fight Network",
+        "logo": "/logos/channels/fightnetwork.com.jpg"
+      },
+      "market": "Canada",
+      "label": "Bellator 178: Patricio Pitbull v Daniel Straus",
+      "sublabel": "Bellator MMA"
     }
   ]
 }

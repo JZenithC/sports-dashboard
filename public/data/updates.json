@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-18T17:00:15.732Z",
+  "generatedAt": "2026-12-19T16:09:58.721Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-19T16:06:25.647Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-18T16:59:03.871Z",
         "totalEvents": 0,
@@ -250,23 +258,16 @@
         ],
         "channelsChanged": [],
         "total": 12
-      },
-      {
-        "timestamp": "2026-11-28T19:10:54.308Z",
-        "totalEvents": 19,
-        "added": [],
-        "removed": [
-          "Fluminense vs Cruzeiro (Campeonato Brasileiro Série A) — Fri 27 Nov, 20:00"
-        ],
-        "channelsChanged": [
-          "Atlas vs Toluca (Liga MX) — Sat 28 Nov, 19:00: [Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
-          "Coritiba vs Flamengo (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00: [Fanatiz (Míralo en vivo), Flow Sports, Globo Internacional]",
-          "Corinthians vs Grêmio (Campeonato Brasileiro Série A) — Sun 29 Nov, 18:30: [Azteca Deportes App, Azteca Deportes Network, Fanatiz (Míralo en vivo), Fanatiz YouTube]"
-        ],
-        "total": 19
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-19T16:09:22.898Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-18T16:59:38.612Z",
         "total": 0,
@@ -399,16 +400,21 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-28T19:11:25.061Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-19T16:09:58.721Z",
+        "total": 32,
+        "added": [],
+        "removed": [
+          "LFA 248: Costa vs Hartshorn (2026-12-18)",
+          "One Friday Fights 183 (2026-12-18)",
+          "One on Prime Video 50 (2026-12-18)",
+          "PFL Lyon: Lapilus vs. McKee (2026-12-19)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-18T17:00:15.731Z",
         "total": 36,
@@ -643,19 +649,6 @@
           "One Friday Fights 181 (2026-12-04)",
           "One Friday Fights 182 (2026-12-11)",
           "One 174: Shanghai (2026-12-12)"
-        ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-28T19:12:16.510Z",
-        "total": 52,
-        "added": [
-          "ARES 46: Barboza vs. Bakhouche-Chareuf (2026-12-11)"
-        ],
-        "removed": [
-          "One Friday Fights 180 (2026-11-27)",
-          "Agit Kabayel-Nelson Hysa  (2026-11-28)",
-          "ARES 46: Jorand vs. Jendrasik (2026-12-11)"
         ],
         "channelsChanged": []
       }

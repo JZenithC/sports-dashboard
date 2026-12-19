@@ -1,5 +1,12 @@
 [
   {
+    "timestamp": "2026-12-19T16:06:25.647Z",
+    "totalEvents": 0,
+    "added": [],
+    "removed": [],
+    "channelsChanged": []
+  },
+  {
     "timestamp": "2026-12-18T16:59:03.871Z",
     "totalEvents": 0,
     "added": [],
@@ -22,13 +29,6 @@
   },
   {
     "timestamp": "2026-12-16T05:17:00.690Z",
-    "totalEvents": 0,
-    "added": [],
-    "removed": [],
-    "channelsChanged": []
-  },
-  {
-    "timestamp": "2026-12-15T08:59:47.292Z",
     "totalEvents": 0,
     "added": [],
     "removed": [],
