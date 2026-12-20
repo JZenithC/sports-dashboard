@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-19T16:09:58.721Z",
+  "generatedAt": "2026-12-20T16:25:06.357Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-20T16:23:32.623Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-19T16:06:25.647Z",
         "totalEvents": 0,
@@ -239,28 +247,16 @@
           "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 16:00: [DGO, DSports (610/1610), Disney+ Premium, ESPN 2]"
         ],
         "total": 16
-      },
-      {
-        "timestamp": "2026-11-29T19:36:13.740Z",
-        "totalEvents": 12,
-        "added": [
-          "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 13:00"
-        ],
-        "removed": [
-          "Palmeiras vs Estudiantes de La Plata (CONMEBOL Libertadores) — Sat 28 Nov, 17:00",
-          "Vélez Sarsfield vs Independiente (Liga Profesional de Fútbol) — Sat 28 Nov, 20:00",
-          "Botafogo vs Bahía (Campeonato Brasileiro Série A) — Sat 28 Nov, 21:00",
-          "Atlas vs Toluca (Liga MX) — Sat 28 Nov, 19:00",
-          "Instituto (Córdoba) vs River Plate (Liga Profesional de Fútbol) — Sat 28 Nov, 22:00",
-          "América vs Monterrey (Liga MX) — Sat 28 Nov, 21:10",
-          "Coritiba vs Flamengo (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00",
-          "Vitória vs Santos (Campeonato Brasileiro Série A) — Sun 29 Nov, 16:00"
-        ],
-        "channelsChanged": [],
-        "total": 12
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-20T16:24:29.884Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-19T16:09:22.898Z",
         "total": 0,
@@ -393,16 +389,24 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-29T19:36:44.139Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-20T16:25:06.357Z",
+        "total": 28,
+        "added": [
+          "Pancrase: 369 (2026-12-20)"
+        ],
+        "removed": [
+          "Anthony Cacace vs Nick Ball (2026-12-19)",
+          "Devin Haney vs Liam Paro (2026-12-19)",
+          "KSW 124: Pawlak vs. Kuberski (2026-12-19)",
+          "Cage Fury Fighting Championships 163 (2026-12-19)",
+          "Pancrase: 369 (2026-12-20)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-19T16:09:58.721Z",
         "total": 32,
@@ -632,23 +636,6 @@
         "removed": [
           "Professional Shooto 2026 Vol. 7 (2026-11-29)",
           "Cage Warriors: Amateur Academy 2 (2026-11-29)"
-        ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-11-29T19:37:32.212Z",
-        "total": 52,
-        "added": [
-          "Professional Shooto 2026 Vol. 7 (2026-11-29)",
-          "One Friday Fights 181 (2026-12-04)",
-          "One Friday Fights 182 (2026-12-11)",
-          "Oktagon 100 (2026-12-29)"
-        ],
-        "removed": [
-          "Professional Shooto 2026 Vol. 7 (2026-11-29)",
-          "One Friday Fights 181 (2026-12-04)",
-          "One Friday Fights 182 (2026-12-11)",
-          "One 174: Shanghai (2026-12-12)"
         ],
         "channelsChanged": []
       }
