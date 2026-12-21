@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-20T16:25:06.357Z",
+  "generatedAt": "2026-12-21T20:31:36.304Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-21T20:30:08.331Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-20T16:23:32.623Z",
         "totalEvents": 0,
@@ -215,41 +223,16 @@
           "Rosario Central vs Boca Juniors (Liga Profesional de Fútbol) — Sun 06 Dec, 22:00: [Disney+ Premium, ESPN Premium, Fanatiz (Míralo en vivo), TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]"
         ],
         "total": 17
-      },
-      {
-        "timestamp": "2026-12-01T00:25:03.032Z",
-        "totalEvents": 16,
-        "added": [
-          "Bahía vs Atlético Mineiro (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-          "Santos vs Botafogo (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-          "Vasco da Gama vs Vitória (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-          "Palmeiras vs Coritiba (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-          "Red Bull Bragantino vs Fluminense (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-          "Athletico Paranaense vs São Paulo (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-          "Toluca vs Cruz Azul (Liga MX) — Wed 02 Dec, 20:00",
-          "Monterrey vs Chivas Guadalajara (Liga MX) — Thu 03 Dec, 21:00",
-          "Cruz Azul vs Toluca (Liga MX) — Sat 05 Dec, 21:00",
-          "River Plate vs Independiente (Liga Profesional de Fútbol) — Sun 06 Dec, 18:00",
-          "Rosario Central vs Boca Juniors (Liga Profesional de Fútbol) — Sun 06 Dec, 18:00",
-          "Chivas Guadalajara vs Monterrey (Liga MX) — Sun 06 Dec, 20:07"
-        ],
-        "removed": [
-          "Rosario Central vs Barracas Central (Liga Profesional de Fútbol) — Sun 29 Nov, 17:00",
-          "Corinthians vs Grêmio (Campeonato Brasileiro Série A) — Sun 29 Nov, 18:30",
-          "Internacional vs Red Bull Bragantino (Campeonato Brasileiro Série A) — Sun 29 Nov, 18:30",
-          "Mirassol vs Athletico Paranaense (Campeonato Brasileiro Série A) — Sun 29 Nov, 18:30",
-          "Atlético Mineiro vs Vasco da Gama (Campeonato Brasileiro Série A) — Sun 29 Nov, 19:30",
-          "Boca Juniors vs Gimnasia y Esgrima La Plata (Liga Profesional de Fútbol) — Sun 29 Nov, 20:30",
-          "Chivas Guadalajara vs Pachuca (Liga MX) — Sun 29 Nov, 19:07",
-          "Cruz Azul vs Club León (Liga MX) — Sun 29 Nov, 21:00"
-        ],
-        "channelsChanged": [
-          "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 16:00: [DGO, DSports (610/1610), Disney+ Premium, ESPN 2]"
-        ],
-        "total": 16
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-21T20:30:42.095Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-20T16:24:29.884Z",
         "total": 0,
@@ -382,16 +365,22 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-01T00:25:35.937Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-21T20:31:36.304Z",
+        "total": 26,
+        "added": [
+          "UFC Fight Night: London (2027-03-20)"
+        ],
+        "removed": [
+          "Jarrell Miller vs Tony Yoka (2026-12-20)",
+          "Pancrase: 369 (2026-12-20)",
+          "Professional Shooto 2026 Final (2026-12-20)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-20T16:25:06.357Z",
         "total": 28,
@@ -623,19 +612,6 @@
         "removed": [
           "ACA 210: Myrzabekov vs. Tumenov (2026-12-05)",
           "ACA 211: Shlemenko vs. Emeev (2026-12-25)"
-        ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-01T00:26:47.502Z",
-        "total": 52,
-        "added": [
-          "Super Rizin 6: Shiwasu no Owarinagoya Gekokujo Matsuri (2026-12-31)",
-          "Jaron Ennis vs Josh Kelly (2027-02-27)"
-        ],
-        "removed": [
-          "Professional Shooto 2026 Vol. 7 (2026-11-29)",
-          "Cage Warriors: Amateur Academy 2 (2026-11-29)"
         ],
         "channelsChanged": []
       }

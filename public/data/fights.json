@@ -1,310 +1,6 @@
 {
-  "generatedAt": "2026-12-20T16:25:06.357Z",
+  "generatedAt": "2026-12-21T20:31:36.303Z",
   "upcoming": [
-    {
-      "org": "Boxing",
-      "eventName": "Jarrell Miller vs Tony Yoka",
-      "eventTag": "Boxing · Accra",
-      "homeTeam": "Jarrell Miller",
-      "awayTeam": "Tony Yoka",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2026-12-20T20:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sun 20 Dec, 20:00",
-      "localDate": "2026-12-20",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "DAZN",
-              "url": "https://www.dazn.com/en-GB/",
-              "logo": "/logos/channels/dazn.com.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "gbn-jarrell-miller-vs-tony-yoka-2026-12-20",
-        "name": "Jarrell Miller vs Tony Yoka",
-        "dateUTC": "2026-12-20T20:00:00.000Z",
-        "dateOnly": "2026-12-20",
-        "venue": null,
-        "city": "Accra",
-        "mainEventFighters": [
-          "Jarrell Miller",
-          "Tony Yoka"
-        ],
-        "bouts": [],
-        "broadcasts": [
-          "DAZN"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "UK",
-            "name": "DAZN",
-            "url": "https://www.dazn.com/en-GB/",
-            "sourceUrl": "https://globalboxingnews.co.uk/events/jarrell-miller-vs-tony-yoka-2026-12-20"
-          }
-        ],
-        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/jarrell-miller-vs-tony-yoka-2026-12-20"
-      },
-      "watchKey": "fights:Boxing|Jarrell Miller|Tony Yoka|2026-12-20"
-    },
-    {
-      "org": "MMA",
-      "eventName": "Pancrase: 369",
-      "eventTag": "Pancrase · Tachikawa Stage Garden, Tachikawa, Tokyo, Japan",
-      "homeTeam": "Otabek Rajabov",
-      "awayTeam": "Yuito Yanagawa",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Daichi Kamiya v Rafael     Barbosa",
-          "weightClass": null
-        },
-        {
-          "title": "Ryusei Tokida v Satoru Enomoto",
-          "weightClass": null
-        },
-        {
-          "title": "Masayuki Kikuiri v Shogo Sato",
-          "weightClass": null
-        },
-        {
-          "title": "Isao Kobayashi v Ryo Goto",
-          "weightClass": null
-        },
-        {
-          "title": "Suguru Nii v Rui Imura",
-          "weightClass": null
-        },
-        {
-          "title": "Mitsuhiro Taki v Reo Yamaguchi",
-          "weightClass": null
-        },
-        {
-          "title": "Mahiro Yamaki v Taiga Tanimura",
-          "weightClass": null
-        },
-        {
-          "title": "Joseph Camacho v Ayumu Kan",
-          "weightClass": null
-        },
-        {
-          "title": "Gaia Fukuzato v Sena Seki",
-          "weightClass": null
-        },
-        {
-          "title": "Tomoki Otsuka v Shunma Sasaki",
-          "weightClass": null
-        },
-        {
-          "title": "Takuma Okada v Shinsuke Kamei",
-          "weightClass": null
-        },
-        {
-          "title": "Haruaki Motokawa v Carlos Hugo Mozambite",
-          "weightClass": null
-        },
-        {
-          "title": "Ayumu Yamamoto v Joji Shirai",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-20T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-20",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-Pancrase-369-114699",
-        "name": "Pancrase: 369",
-        "dateUTC": null,
-        "dateOnly": "2026-12-20",
-        "venue": "Tachikawa Stage Garden",
-        "city": "Tachikawa, Tokyo, Japan",
-        "href": "/events/Pancrase-369-114699",
-        "mainEventFighters": [
-          "Otabek Rajabov",
-          "Yuito Yanagawa"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Daichi Kamiya",
-            "b": "Rafael     Barbosa"
-          },
-          {
-            "a": "Ryusei Tokida",
-            "b": "Satoru Enomoto"
-          },
-          {
-            "a": "Masayuki Kikuiri",
-            "b": "Shogo Sato"
-          },
-          {
-            "a": "Isao Kobayashi",
-            "b": "Ryo Goto"
-          },
-          {
-            "a": "Suguru Nii",
-            "b": "Rui Imura"
-          },
-          {
-            "a": "Mitsuhiro Taki",
-            "b": "Reo Yamaguchi"
-          },
-          {
-            "a": "Mahiro Yamaki",
-            "b": "Taiga Tanimura"
-          },
-          {
-            "a": "Joseph Camacho",
-            "b": "Ayumu Kan"
-          },
-          {
-            "a": "Gaia Fukuzato",
-            "b": "Sena Seki"
-          },
-          {
-            "a": "Tomoki Otsuka",
-            "b": "Shunma Sasaki"
-          },
-          {
-            "a": "Takuma Okada",
-            "b": "Shinsuke Kamei"
-          },
-          {
-            "a": "Haruaki Motokawa",
-            "b": "Carlos Hugo Mozambite"
-          },
-          {
-            "a": "Ayumu Yamamoto",
-            "b": "Joji Shirai"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Otabek Rajabov|Yuito Yanagawa|2026-12-20"
-    },
-    {
-      "org": "MMA",
-      "eventName": "Professional Shooto 2026 Final",
-      "eventTag": "Professional Shooto 2026 Final · Gorilla Hall Osaka, Osaka, Osaka, Japan",
-      "homeTeam": "Ryoga Arimoto",
-      "awayTeam": "Hiroki Takaoka",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Dinesh Nain v Yuma Onishi",
-          "weightClass": null
-        },
-        {
-          "title": "Tomoe Katayama v Emi Yasuda",
-          "weightClass": null
-        },
-        {
-          "title": "Kotaro Ito v Yuta Hasuike",
-          "weightClass": null
-        },
-        {
-          "title": "Mio Shimaya v Shiho Fukai",
-          "weightClass": null
-        },
-        {
-          "title": "Kosuke Eda v Kazuo Miyazawa",
-          "weightClass": null
-        },
-        {
-          "title": "Shinsaku Midori v Nobuyuki Fujii",
-          "weightClass": null
-        },
-        {
-          "title": "Souta Miura v Shun Komiyama",
-          "weightClass": null
-        },
-        {
-          "title": "Masateru Takemura v Takamichi Oku",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-20T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-20",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-Shooto-Professional-Shooto-2026-Final-115378",
-        "name": "Professional Shooto 2026 Final",
-        "dateUTC": null,
-        "dateOnly": "2026-12-20",
-        "venue": "Gorilla Hall Osaka",
-        "city": "Osaka, Osaka, Japan",
-        "href": "/events/Shooto-Professional-Shooto-2026-Final-115378",
-        "mainEventFighters": [
-          "Ryoga Arimoto",
-          "Hiroki Takaoka"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Dinesh Nain",
-            "b": "Yuma Onishi"
-          },
-          {
-            "a": "Tomoe Katayama",
-            "b": "Emi Yasuda"
-          },
-          {
-            "a": "Kotaro Ito",
-            "b": "Yuta Hasuike"
-          },
-          {
-            "a": "Mio Shimaya",
-            "b": "Shiho Fukai"
-          },
-          {
-            "a": "Kosuke Eda",
-            "b": "Kazuo Miyazawa"
-          },
-          {
-            "a": "Shinsaku Midori",
-            "b": "Nobuyuki Fujii"
-          },
-          {
-            "a": "Souta Miura",
-            "b": "Shun Komiyama"
-          },
-          {
-            "a": "Masateru Takemura",
-            "b": "Takamichi Oku"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Ryoga Arimoto|Hiroki Takaoka|2026-12-20"
-    },
     {
       "org": "MMA",
       "eventName": "ACA 211: Tumenov vs. Vartanyan",
@@ -334,11 +30,7 @@
           "weightClass": null
         },
         {
-          "title": "Dauren Ermekov v Nikola Dipchikov",
-          "weightClass": null
-        },
-        {
-          "title": "Alexander Maslov v Vitaly Bigdash",
+          "title": "Mehdi Baydulaev v Gleb Khabibullin",
           "weightClass": null
         },
         {
@@ -346,7 +38,11 @@
           "weightClass": null
         },
         {
-          "title": "Magomed Sardalov v Francisco Figueiredo",
+          "title": "Alexander Maslov v Vitaly Bigdash",
+          "weightClass": null
+        },
+        {
+          "title": "Pavel Gordeev v Mohammad Heibati",
           "weightClass": null
         },
         {
@@ -358,7 +54,15 @@
           "weightClass": null
         },
         {
-          "title": "Mehdi Baydulaev v Gleb Khabibullin",
+          "title": "Thiago Moises v Mehdi Dakaev",
+          "weightClass": null
+        },
+        {
+          "title": "Dauren Ermekov v Nikola Dipchikov",
+          "weightClass": null
+        },
+        {
+          "title": "Ivan Bogdanov v Vitaliy Slipenko",
           "weightClass": null
         },
         {
@@ -366,15 +70,7 @@
           "weightClass": null
         },
         {
-          "title": "Mekhroch Mamadshoev v Enrique Barzola",
-          "weightClass": null
-        },
-        {
-          "title": "Pavel Gordeev v Mohammad Heibati",
-          "weightClass": null
-        },
-        {
-          "title": "Thiago Moises v Mehdi Dakaev",
+          "title": "Magomed Sardalov v Francisco Figueiredo",
           "weightClass": null
         },
         {
@@ -382,7 +78,11 @@
           "weightClass": null
         },
         {
-          "title": "Ivan Bogdanov v Vitaliy Slipenko",
+          "title": "Mekhroch Mamadshoev v Enrique Barzola",
+          "weightClass": null
+        },
+        {
+          "title": "Alexander Grebnev v Oganes Voskanyan",
           "weightClass": null
         }
       ],
@@ -425,20 +125,20 @@
             "b": "Amir Aliakbari"
           },
           {
-            "a": "Dauren Ermekov",
-            "b": "Nikola Dipchikov"
-          },
-          {
-            "a": "Alexander Maslov",
-            "b": "Vitaly Bigdash"
+            "a": "Mehdi Baydulaev",
+            "b": "Gleb Khabibullin"
           },
           {
             "a": "Alexander Grozin",
             "b": "Shamil Basaev"
           },
           {
-            "a": "Magomed Sardalov",
-            "b": "Francisco Figueiredo"
+            "a": "Alexander Maslov",
+            "b": "Vitaly Bigdash"
+          },
+          {
+            "a": "Pavel Gordeev",
+            "b": "Mohammad Heibati"
           },
           {
             "a": "Mansur Khatuev",
@@ -449,32 +149,36 @@
             "b": "Davi Ramos"
           },
           {
-            "a": "Mehdi Baydulaev",
-            "b": "Gleb Khabibullin"
+            "a": "Thiago Moises",
+            "b": "Mehdi Dakaev"
+          },
+          {
+            "a": "Dauren Ermekov",
+            "b": "Nikola Dipchikov"
+          },
+          {
+            "a": "Ivan Bogdanov",
+            "b": "Vitaliy Slipenko"
           },
           {
             "a": "Azamat Pshukov",
             "b": "Saygid Abdulaev"
           },
           {
-            "a": "Mekhroch Mamadshoev",
-            "b": "Enrique Barzola"
-          },
-          {
-            "a": "Pavel Gordeev",
-            "b": "Mohammad Heibati"
-          },
-          {
-            "a": "Thiago Moises",
-            "b": "Mehdi Dakaev"
+            "a": "Magomed Sardalov",
+            "b": "Francisco Figueiredo"
           },
           {
             "a": "Evgeny Galochkin",
             "b": "Alexey Kunchenko"
           },
           {
-            "a": "Ivan Bogdanov",
-            "b": "Vitaliy Slipenko"
+            "a": "Mekhroch Mamadshoev",
+            "b": "Enrique Barzola"
+          },
+          {
+            "a": "Alexander Grebnev",
+            "b": "Oganes Voskanyan"
           }
         ]
       },
@@ -2968,9 +2672,390 @@
         ]
       },
       "watchKey": "fights:UFC|TBA|Opponent TBA|2027-02-27"
+    },
+    {
+      "org": "UFC",
+      "eventName": "UFC Fight Night: London",
+      "eventTag": "UFC Fight Night · The O2, London · 2-fight card · main card Sat 20 Mar, 20:00 UK",
+      "homeTeam": "TBA",
+      "awayTeam": "Opponent TBA",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "UFC",
+      "orgLogo": "/logos/orgs/ufc.png",
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2027-03-20T17:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": "Sat 20 Mar, 17:00",
+      "localDate": "2027-03-20",
+      "channels": [],
+      "broadcastGroups": [
+        {
+          "label": "US",
+          "channels": [
+            {
+              "name": "Paramount+",
+              "url": "https://www.paramountplus.com/",
+              "logo": "/logos/channels/paramountplus.com.png"
+            }
+          ]
+        },
+        {
+          "label": "UK",
+          "channels": [
+            {
+              "name": "TNT Sports",
+              "url": "https://www.tntsports.co.uk/boxing/",
+              "logo": "/logos/channels/tntsports.co.uk.png"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "org": "UFC",
+        "espnId": "600063764",
+        "name": "UFC Fight Night: London",
+        "dateUTC": "2027-03-20T17:00Z",
+        "mainCardUTC": "2027-03-20T20:00Z",
+        "venue": "The O2",
+        "city": "London",
+        "country": "England",
+        "mainEventFighters": [
+          "TBA",
+          "Opponent TBA"
+        ],
+        "mainEventFlagUrls": [
+          null,
+          null
+        ],
+        "bouts": [
+          {
+            "a": "TBA",
+            "b": "Opponent TBA",
+            "weightClass": null
+          },
+          {
+            "a": "TBA",
+            "b": "Opponent TBA",
+            "weightClass": null
+          }
+        ],
+        "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
+        "boutCount": 2,
+        "broadcasts": [
+          "Paramount+"
+        ]
+      },
+      "watchKey": "fights:UFC|TBA|Opponent TBA|2027-03-20"
     }
   ],
   "recent": [
+    {
+      "org": "MMA",
+      "eventName": "Professional Shooto 2026 Final",
+      "eventTag": "Professional Shooto 2026 Final · Gorilla Hall Osaka, Osaka, Osaka, Japan",
+      "homeTeam": "Ryoga Arimoto",
+      "awayTeam": "Hiroki Takaoka",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Dinesh Nain v Yuma Onishi",
+          "weightClass": null
+        },
+        {
+          "title": "Tomoe Katayama v Emi Yasuda",
+          "weightClass": null
+        },
+        {
+          "title": "Kotaro Ito v Yuta Hasuike",
+          "weightClass": null
+        },
+        {
+          "title": "Mio Shimaya v Shiho Fukai",
+          "weightClass": null
+        },
+        {
+          "title": "Kosuke Eda v Kazuo Miyazawa",
+          "weightClass": null
+        },
+        {
+          "title": "Shinsaku Midori v Nobuyuki Fujii",
+          "weightClass": null
+        },
+        {
+          "title": "Souta Miura v Shun Komiyama",
+          "weightClass": null
+        },
+        {
+          "title": "Masateru Takemura v Takamichi Oku",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-20T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-20",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Shooto-Professional-Shooto-2026-Final-115378",
+        "name": "Professional Shooto 2026 Final",
+        "dateUTC": null,
+        "dateOnly": "2026-12-20",
+        "venue": "Gorilla Hall Osaka",
+        "city": "Osaka, Osaka, Japan",
+        "href": "/events/Shooto-Professional-Shooto-2026-Final-115378",
+        "mainEventFighters": [
+          "Ryoga Arimoto",
+          "Hiroki Takaoka"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Dinesh Nain",
+            "b": "Yuma Onishi"
+          },
+          {
+            "a": "Tomoe Katayama",
+            "b": "Emi Yasuda"
+          },
+          {
+            "a": "Kotaro Ito",
+            "b": "Yuta Hasuike"
+          },
+          {
+            "a": "Mio Shimaya",
+            "b": "Shiho Fukai"
+          },
+          {
+            "a": "Kosuke Eda",
+            "b": "Kazuo Miyazawa"
+          },
+          {
+            "a": "Shinsaku Midori",
+            "b": "Nobuyuki Fujii"
+          },
+          {
+            "a": "Souta Miura",
+            "b": "Shun Komiyama"
+          },
+          {
+            "a": "Masateru Takemura",
+            "b": "Takamichi Oku"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Ryoga Arimoto|Hiroki Takaoka|2026-12-20"
+    },
+    {
+      "org": "MMA",
+      "eventName": "Pancrase: 369",
+      "eventTag": "Pancrase · Tachikawa Stage Garden, Tachikawa, Tokyo, Japan",
+      "homeTeam": "Otabek Rajabov",
+      "awayTeam": "Yuito Yanagawa",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Daichi Kamiya v Rafael     Barbosa",
+          "weightClass": null
+        },
+        {
+          "title": "Ryusei Tokida v Satoru Enomoto",
+          "weightClass": null
+        },
+        {
+          "title": "Masayuki Kikuiri v Shogo Sato",
+          "weightClass": null
+        },
+        {
+          "title": "Isao Kobayashi v Ryo Goto",
+          "weightClass": null
+        },
+        {
+          "title": "Suguru Nii v Rui Imura",
+          "weightClass": null
+        },
+        {
+          "title": "Mitsuhiro Taki v Reo Yamaguchi",
+          "weightClass": null
+        },
+        {
+          "title": "Mahiro Yamaki v Taiga Tanimura",
+          "weightClass": null
+        },
+        {
+          "title": "Joseph Camacho v Ayumu Kan",
+          "weightClass": null
+        },
+        {
+          "title": "Gaia Fukuzato v Sena Seki",
+          "weightClass": null
+        },
+        {
+          "title": "Tomoki Otsuka v Shunma Sasaki",
+          "weightClass": null
+        },
+        {
+          "title": "Takuma Okada v Shinsuke Kamei",
+          "weightClass": null
+        },
+        {
+          "title": "Haruaki Motokawa v Carlos Hugo Mozambite",
+          "weightClass": null
+        },
+        {
+          "title": "Ayumu Yamamoto v Joji Shirai",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-20T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-20",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Pancrase-369-114699",
+        "name": "Pancrase: 369",
+        "dateUTC": null,
+        "dateOnly": "2026-12-20",
+        "venue": "Tachikawa Stage Garden",
+        "city": "Tachikawa, Tokyo, Japan",
+        "href": "/events/Pancrase-369-114699",
+        "mainEventFighters": [
+          "Otabek Rajabov",
+          "Yuito Yanagawa"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Daichi Kamiya",
+            "b": "Rafael     Barbosa"
+          },
+          {
+            "a": "Ryusei Tokida",
+            "b": "Satoru Enomoto"
+          },
+          {
+            "a": "Masayuki Kikuiri",
+            "b": "Shogo Sato"
+          },
+          {
+            "a": "Isao Kobayashi",
+            "b": "Ryo Goto"
+          },
+          {
+            "a": "Suguru Nii",
+            "b": "Rui Imura"
+          },
+          {
+            "a": "Mitsuhiro Taki",
+            "b": "Reo Yamaguchi"
+          },
+          {
+            "a": "Mahiro Yamaki",
+            "b": "Taiga Tanimura"
+          },
+          {
+            "a": "Joseph Camacho",
+            "b": "Ayumu Kan"
+          },
+          {
+            "a": "Gaia Fukuzato",
+            "b": "Sena Seki"
+          },
+          {
+            "a": "Tomoki Otsuka",
+            "b": "Shunma Sasaki"
+          },
+          {
+            "a": "Takuma Okada",
+            "b": "Shinsuke Kamei"
+          },
+          {
+            "a": "Haruaki Motokawa",
+            "b": "Carlos Hugo Mozambite"
+          },
+          {
+            "a": "Ayumu Yamamoto",
+            "b": "Joji Shirai"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Otabek Rajabov|Yuito Yanagawa|2026-12-20"
+    },
+    {
+      "org": "Boxing",
+      "eventName": "Jarrell Miller vs Tony Yoka",
+      "eventTag": "Boxing · Accra",
+      "homeTeam": "Jarrell Miller",
+      "awayTeam": "Tony Yoka",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "Boxing",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2026-12-20T20:00:00.000Z",
+      "kickoffLocal": null,
+      "kickoffUK": "Sun 20 Dec, 20:00",
+      "localDate": "2026-12-20",
+      "channels": [],
+      "broadcastGroups": [
+        {
+          "label": "UK",
+          "channels": [
+            {
+              "name": "DAZN",
+              "url": "https://www.dazn.com/en-GB/",
+              "logo": "/logos/channels/dazn.com.png"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "org": "Boxing",
+        "slug": "gbn-jarrell-miller-vs-tony-yoka-2026-12-20",
+        "name": "Jarrell Miller vs Tony Yoka",
+        "dateUTC": "2026-12-20T20:00:00.000Z",
+        "dateOnly": "2026-12-20",
+        "venue": null,
+        "city": "Accra",
+        "mainEventFighters": [
+          "Jarrell Miller",
+          "Tony Yoka"
+        ],
+        "bouts": [],
+        "broadcasts": [
+          "DAZN"
+        ],
+        "broadcastMarkets": [
+          {
+            "market": "UK",
+            "name": "DAZN",
+            "url": "https://www.dazn.com/en-GB/",
+            "sourceUrl": "https://globalboxingnews.co.uk/events/jarrell-miller-vs-tony-yoka-2026-12-20"
+          }
+        ],
+        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/jarrell-miller-vs-tony-yoka-2026-12-20"
+      },
+      "watchKey": "fights:Boxing|Jarrell Miller|Tony Yoka|2026-12-20"
+    },
     {
       "org": "MMA",
       "eventName": "Cage Fury Fighting Championships 163",
@@ -4755,355 +4840,9 @@
         ]
       },
       "watchKey": "fights:MMA|Alexis Nicolas|Bilal Bakhouche-Chareuf|2026-12-11"
-    },
-    {
-      "org": "MMA",
-      "eventName": "Fury Fighting Championship 126",
-      "eventTag": "Fury Fighting Championship 126 · Imagen Venues Escapade 2001, Houston, Texas, United States",
-      "homeTeam": "Reese Watkins",
-      "awayTeam": "Zachary Borrego",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Cody Freeman v Jonathan Astudillo",
-          "weightClass": null
-        },
-        {
-          "title": "Isaac Muluh v Myron Dennis",
-          "weightClass": null
-        },
-        {
-          "title": "Quincy Evans v Shawn Tillman",
-          "weightClass": null
-        },
-        {
-          "title": "Jerry Arreola v Elias Goley",
-          "weightClass": null
-        },
-        {
-          "title": "Kenan Jackson v Marcelo Valadao Jr.",
-          "weightClass": null
-        },
-        {
-          "title": "Jacob Estevez v Niko Kittrell",
-          "weightClass": null
-        },
-        {
-          "title": "Gilberto Melara v Fidel Gramiccia",
-          "weightClass": null
-        },
-        {
-          "title": "Joe Hendershot v Jordan Garcia",
-          "weightClass": null
-        },
-        {
-          "title": "Jorge Regalado v Alan Gonzalez",
-          "weightClass": null
-        },
-        {
-          "title": "Simcha Smolanoff v Joel Barrientos",
-          "weightClass": null
-        },
-        {
-          "title": "Drake Flores v Sebastian Rodriguez",
-          "weightClass": null
-        },
-        {
-          "title": "Mehul Somaroutu v Cristian Vasquez",
-          "weightClass": null
-        },
-        {
-          "title": "Emmanuel Calhoune v Gabriel Macario",
-          "weightClass": null
-        },
-        {
-          "title": "Mark Ramath v Isaac Carranza",
-          "weightClass": null
-        },
-        {
-          "title": "Parker Goswick v Rey Guevara",
-          "weightClass": null
-        },
-        {
-          "title": "Josiah Jones v Jason Tellez",
-          "weightClass": null
-        },
-        {
-          "title": "Devon Bennett v Juan David Silva",
-          "weightClass": null
-        },
-        {
-          "title": "Mario Trujillo v Brian Gutierrez",
-          "weightClass": null
-        },
-        {
-          "title": "Henry Mena v Wesley Johnson",
-          "weightClass": null
-        },
-        {
-          "title": "Melissa Ge v Cindy Pilosi",
-          "weightClass": null
-        },
-        {
-          "title": "William McGehee v Jonah Ribera",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-06T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-06",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-Fury-FC-126-Fury-Fighting-Championship-126-115189",
-        "name": "Fury Fighting Championship 126",
-        "dateUTC": null,
-        "dateOnly": "2026-12-06",
-        "venue": "Imagen Venues Escapade 2001",
-        "city": "Houston, Texas, United States",
-        "href": "/events/Fury-FC-126-Fury-Fighting-Championship-126-115189",
-        "mainEventFighters": [
-          "Reese Watkins",
-          "Zachary Borrego"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Cody Freeman",
-            "b": "Jonathan Astudillo"
-          },
-          {
-            "a": "Isaac Muluh",
-            "b": "Myron Dennis"
-          },
-          {
-            "a": "Quincy Evans",
-            "b": "Shawn Tillman"
-          },
-          {
-            "a": "Jerry Arreola",
-            "b": "Elias Goley"
-          },
-          {
-            "a": "Kenan Jackson",
-            "b": "Marcelo Valadao Jr."
-          },
-          {
-            "a": "Jacob Estevez",
-            "b": "Niko Kittrell"
-          },
-          {
-            "a": "Gilberto Melara",
-            "b": "Fidel Gramiccia"
-          },
-          {
-            "a": "Joe Hendershot",
-            "b": "Jordan Garcia"
-          },
-          {
-            "a": "Jorge Regalado",
-            "b": "Alan Gonzalez"
-          },
-          {
-            "a": "Simcha Smolanoff",
-            "b": "Joel Barrientos"
-          },
-          {
-            "a": "Drake Flores",
-            "b": "Sebastian Rodriguez"
-          },
-          {
-            "a": "Mehul Somaroutu",
-            "b": "Cristian Vasquez"
-          },
-          {
-            "a": "Emmanuel Calhoune",
-            "b": "Gabriel Macario"
-          },
-          {
-            "a": "Mark Ramath",
-            "b": "Isaac Carranza"
-          },
-          {
-            "a": "Parker Goswick",
-            "b": "Rey Guevara"
-          },
-          {
-            "a": "Josiah Jones",
-            "b": "Jason Tellez"
-          },
-          {
-            "a": "Devon Bennett",
-            "b": "Juan David Silva"
-          },
-          {
-            "a": "Mario Trujillo",
-            "b": "Brian Gutierrez"
-          },
-          {
-            "a": "Henry Mena",
-            "b": "Wesley Johnson"
-          },
-          {
-            "a": "Melissa Ge",
-            "b": "Cindy Pilosi"
-          },
-          {
-            "a": "William McGehee",
-            "b": "Jonah Ribera"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Reese Watkins|Zachary Borrego|2026-12-06"
-    },
-    {
-      "org": "MMA",
-      "eventName": "Shooto: Torao 41",
-      "eventTag": "Shooto · KDDI Ishin Hall, Yamaguchi, Yamaguchi, Japan",
-      "homeTeam": "Daiki Yuki",
-      "awayTeam": "Kenzo Miyake",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Ryunosuke Matsuoka v Nobuhiro Katayama",
-          "weightClass": null
-        },
-        {
-          "title": "Kensuke Morimoto v Sanshiro Suzuki",
-          "weightClass": null
-        },
-        {
-          "title": "Kyohei Kurose v Hitoshi Okamoto",
-          "weightClass": null
-        },
-        {
-          "title": "Issa Moroishi v Mamiya Matsuura",
-          "weightClass": null
-        },
-        {
-          "title": "Kenjiro Taira v Sora Takemoto",
-          "weightClass": null
-        },
-        {
-          "title": "Yuya Tokunaga v Kohei Akagi",
-          "weightClass": null
-        },
-        {
-          "title": "Satoshi Hatamura v Kenta Ide",
-          "weightClass": null
-        },
-        {
-          "title": "Phillip Chakanyuka v Yuki Ueno",
-          "weightClass": null
-        },
-        {
-          "title": "Yuuga Mizumoto v Takara Ishihara",
-          "weightClass": null
-        },
-        {
-          "title": "Ryuki Shibata v Shuto Mori",
-          "weightClass": null
-        },
-        {
-          "title": "Jyotaro Koyama v Taichi Oumi",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-06T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-06",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-Shooto-Torao-41-114512",
-        "name": "Shooto: Torao 41",
-        "dateUTC": null,
-        "dateOnly": "2026-12-06",
-        "venue": "KDDI Ishin Hall",
-        "city": "Yamaguchi, Yamaguchi, Japan",
-        "href": "/events/Shooto-Torao-41-114512",
-        "mainEventFighters": [
-          "Daiki Yuki",
-          "Kenzo Miyake"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Ryunosuke Matsuoka",
-            "b": "Nobuhiro Katayama"
-          },
-          {
-            "a": "Kensuke Morimoto",
-            "b": "Sanshiro Suzuki"
-          },
-          {
-            "a": "Kyohei Kurose",
-            "b": "Hitoshi Okamoto"
-          },
-          {
-            "a": "Issa Moroishi",
-            "b": "Mamiya Matsuura"
-          },
-          {
-            "a": "Kenjiro Taira",
-            "b": "Sora Takemoto"
-          },
-          {
-            "a": "Yuya Tokunaga",
-            "b": "Kohei Akagi"
-          },
-          {
-            "a": "Satoshi Hatamura",
-            "b": "Kenta Ide"
-          },
-          {
-            "a": "Phillip Chakanyuka",
-            "b": "Yuki Ueno"
-          },
-          {
-            "a": "Yuuga Mizumoto",
-            "b": "Takara Ishihara"
-          },
-          {
-            "a": "Ryuki Shibata",
-            "b": "Shuto Mori"
-          },
-          {
-            "a": "Jyotaro Koyama",
-            "b": "Taichi Oumi"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Daiki Yuki|Kenzo Miyake|2026-12-06"
     }
   ],
   "replaySchedule": [
-    {
-      "airTimeUTC": "2026-12-20T21:00:00.000Z",
-      "endsAtUTC": "2026-12-20T22:30:00.000Z",
-      "timeUK": "Sun 20 Dec, 21:00",
-      "channel": {
-        "name": "Fight Network",
-        "logo": "/logos/channels/fightnetwork.com.jpg"
-      },
-      "market": "Canada",
-      "label": "Bellator 178: Patricio Pitbull v Daniel Straus",
-      "sublabel": "Bellator MMA"
-    },
     {
       "airTimeUTC": "2026-12-22T05:00:00.000Z",
       "endsAtUTC": "2026-12-22T06:00:00.000Z",
@@ -5163,6 +4902,42 @@
       "market": "United States",
       "label": "Volkanovski v Holloway 3",
       "sublabel": "UFC Main Events"
+    },
+    {
+      "airTimeUTC": "2026-12-22T23:00:00.000Z",
+      "endsAtUTC": "2026-12-23T02:00:00.000Z",
+      "timeUK": "Tue 22 Dec, 23:00",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "UFC 284: Makhachev v Volkanovski",
+      "sublabel": "UFC Reloaded"
+    },
+    {
+      "airTimeUTC": "2026-12-23T07:00:00.000Z",
+      "endsAtUTC": "2026-12-23T08:00:00.000Z",
+      "timeUK": "Wed 23 Dec, 07:00",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "Ferguson v Gaethje",
+      "sublabel": "UFC Main Events"
+    },
+    {
+      "airTimeUTC": "2026-12-23T08:00:00.000Z",
+      "endsAtUTC": "2026-12-23T11:00:00.000Z",
+      "timeUK": "Wed 23 Dec, 08:00",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "UFC 284: Makhachev v Volkanovski",
+      "sublabel": "UFC Reloaded"
     }
   ]
 }
