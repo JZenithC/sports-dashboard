@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:20:24.185Z",
+  "generatedAt": "2026-12-23T18:17:57.776Z",
   "upcoming": [
     {
       "org": "MMA",
@@ -907,7 +907,7 @@
           "weightClass": null
         },
         {
-          "title": "Ricky Romo v Rod Moore",
+          "title": "Pena Allamov v Rod Moore",
           "weightClass": null
         },
         {
@@ -923,11 +923,11 @@
           "weightClass": null
         },
         {
-          "title": "Mutasim Queisi v Unknown Fighter",
+          "title": "Mutasim Queisi v Jackson Nwokeoma",
           "weightClass": null
         },
         {
-          "title": "Faisal Barakat v Unknown Fighter",
+          "title": "Faisal Barakatt v Evian Rodriguez",
           "weightClass": null
         }
       ],
@@ -990,7 +990,7 @@
             "b": "Maverick Becker"
           },
           {
-            "a": "Ricky Romo",
+            "a": "Pena Allamov",
             "b": "Rod Moore"
           },
           {
@@ -1007,11 +1007,11 @@
           },
           {
             "a": "Mutasim Queisi",
-            "b": "Unknown Fighter"
+            "b": "Jackson Nwokeoma"
           },
           {
-            "a": "Faisal Barakat",
-            "b": "Unknown Fighter"
+            "a": "Faisal Barakatt",
+            "b": "Evian Rodriguez"
           }
         ]
       },
@@ -1714,6 +1714,77 @@
         ]
       },
       "watchKey": "fights:UFC|Sean Brady|Gabriel Bonfim|2027-01-23"
+    },
+    {
+      "org": "MMA",
+      "eventName": "KSW 125: Lesko vs. Rożanski",
+      "eventTag": "KSW 125 · ATM Studio, Warszawa, Poland",
+      "homeTeam": "Lesko",
+      "awayTeam": "Rożanski",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Sara Luzar-Smajic v Myllena Messias",
+          "weightClass": null
+        },
+        {
+          "title": "Bartosz Kurek v Radoslaw Paczuski",
+          "weightClass": null
+        },
+        {
+          "title": "Ibragim Chuzhigaev v Mariusz Ksiazkiewicz",
+          "weightClass": null
+        },
+        {
+          "title": "Jan Masek v Slimen Hassaini",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2027-01-23T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2027-01-23",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-KSW-125-Lesko-vs-Roanski-115521",
+        "name": "KSW 125: Lesko vs. Rożanski",
+        "dateUTC": null,
+        "dateOnly": "2027-01-23",
+        "venue": "ATM Studio",
+        "city": "Warszawa, Poland",
+        "href": "/events/KSW-125-Lesko-vs-Roanski-115521",
+        "mainEventFighters": [
+          "Lesko",
+          "Rożanski"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Sara Luzar-Smajic",
+            "b": "Myllena Messias"
+          },
+          {
+            "a": "Bartosz Kurek",
+            "b": "Radoslaw Paczuski"
+          },
+          {
+            "a": "Ibragim Chuzhigaev",
+            "b": "Mariusz Ksiazkiewicz"
+          },
+          {
+            "a": "Jan Masek",
+            "b": "Slimen Hassaini"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Lesko|Rożanski|2027-01-23"
     },
     {
       "org": "Boxing",
@@ -4841,18 +4912,6 @@
   ],
   "replaySchedule": [
     {
-      "airTimeUTC": "2026-12-22T23:00:00.000Z",
-      "endsAtUTC": "2026-12-23T02:00:00.000Z",
-      "timeUK": "Tue 22 Dec, 23:00",
-      "channel": {
-        "name": "CBS Sports Network",
-        "logo": "/logos/channels/cbssports.com.png"
-      },
-      "market": "United States",
-      "label": "UFC 284: Makhachev v Volkanovski",
-      "sublabel": "UFC Reloaded"
-    },
-    {
       "airTimeUTC": "2026-12-23T07:00:00.000Z",
       "endsAtUTC": "2026-12-23T08:00:00.000Z",
       "timeUK": "Wed 23 Dec, 07:00",
@@ -4875,6 +4934,18 @@
       "market": "United States",
       "label": "UFC 284: Makhachev v Volkanovski",
       "sublabel": "UFC Reloaded"
+    },
+    {
+      "airTimeUTC": "2026-12-25T04:00:00.000Z",
+      "endsAtUTC": "2026-12-25T07:00:00.000Z",
+      "timeUK": "Fri 25 Dec, 04:00",
+      "channel": {
+        "name": "Fight Network",
+        "logo": "/logos/channels/fightnetwork.com.jpg"
+      },
+      "market": "Canada",
+      "label": "Henry v Collard",
+      "sublabel": "BKFC 97 Hollywood: Henry vs. Collard"
     }
   ]
 }

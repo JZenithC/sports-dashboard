@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-22T18:20:24.186Z",
+  "generatedAt": "2026-12-23T18:17:57.777Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-23T18:16:45.748Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-22T18:19:00.574Z",
         "totalEvents": 0,
@@ -188,29 +196,16 @@
           "Chivas Guadalajara vs Monterrey (Liga MX) — Sun 06 Dec, 20:07: [Amazon Prime Video (Míralo en vivo), FOX, FOX One]"
         ],
         "total": 5
-      },
-      {
-        "timestamp": "2026-12-03T13:54:04.289Z",
-        "totalEvents": 6,
-        "added": [],
-        "removed": [
-          "Grêmio vs Mirassol (Campeonato Brasileiro Série A) — Wed 02 Dec, 18:30",
-          "Boca Juniors vs Platense (Copa Argentina) — Wed 02 Dec, 20:00",
-          "Flamengo vs Chapecoense (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-          "Bahía vs Atlético Mineiro (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-          "Santos vs Botafogo (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-          "Vasco da Gama vs Vitória (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-          "Palmeiras vs Coritiba (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-          "Red Bull Bragantino vs Fluminense (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-          "Athletico Paranaense vs São Paulo (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-          "Cruzeiro vs Internacional (Campeonato Brasileiro Série A) — Wed 02 Dec, 21:30",
-          "Toluca vs Cruz Azul (Liga MX) — Wed 02 Dec, 20:00"
-        ],
-        "channelsChanged": [],
-        "total": 6
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-23T18:17:17.134Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-22T18:19:34.222Z",
         "total": 0,
@@ -343,16 +338,18 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-03T13:54:33.304Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-23T18:17:57.777Z",
+        "total": 27,
+        "added": [
+          "KSW 125: Lesko vs. Rożanski (2027-01-23)"
+        ],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-22T18:20:24.186Z",
         "total": 26,
@@ -576,25 +573,6 @@
           "ACA 210: Bishkek (2026-12-05)"
         ],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-03T13:55:17.002Z",
-        "total": 54,
-        "added": [
-          "BKFC Fight Night Hershey: Pague vs Richman Prelims (2026-12-05)",
-          "ACA 210: Bishkek (2026-12-05)",
-          "RCC: Intro 41 (2026-12-05)",
-          "Oktagon 100: Jotko vs. Muradov (2026-12-29)"
-        ],
-        "removed": [
-          "ONE Samurai 6 (2026-12-02)",
-          "ACA 210: Abdykarov vs. Karginov (2026-12-05)",
-          "RCC: Intro 41 (2026-12-05)",
-          "Oktagon 100 (2026-12-29)"
-        ],
-        "channelsChanged": [
-          "Aaron McKenna vs Jevgenijs Aleksejevs (2026-12-04): [Paramount+, Sky Sports Main Event]"
-        ]
       }
     ]
   }
