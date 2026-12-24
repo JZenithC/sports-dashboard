@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-23T18:17:57.777Z",
+  "generatedAt": "2026-12-24T18:00:42.176Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-24T17:59:17.928Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-23T18:16:45.748Z",
         "totalEvents": 0,
@@ -181,24 +189,16 @@
           "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 16:00: [Amazon Prime Video (Ver en vivo), DGO, DSports (610/1610), Disney+ Premium, ESPN 2, Globo Internacional, Paramount+]"
         ],
         "total": 5
-      },
-      {
-        "timestamp": "2026-12-04T19:56:56.384Z",
-        "totalEvents": 5,
-        "added": [],
-        "removed": [
-          "Monterrey vs Chivas Guadalajara (Liga MX) — Thu 03 Dec, 21:00"
-        ],
-        "channelsChanged": [
-          "Cruz Azul vs Toluca (Liga MX) — Sat 05 Dec, 21:00: [Azteca 7, Azteca Deportes App, Azteca Deportes Network, Canal 5, Disney+ Premium, Layvtime, Layvtime YouTube, TUDN, ViX Premium]",
-          "River Plate vs Independiente (Liga Profesional de Fútbol) — Sun 06 Dec, 19:00: [Disney+ Premium, ESPN 3, ESPN Premium, Fanatiz (Míralo en vivo), TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]",
-          "Rosario Central vs Boca Juniors (Liga Profesional de Fútbol) — Sun 06 Dec, 22:00: [Disney+ Premium, ESPN 3, ESPN Premium, Fanatiz (Míralo en vivo), TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]",
-          "Chivas Guadalajara vs Monterrey (Liga MX) — Sun 06 Dec, 20:07: [Amazon Prime Video (Míralo en vivo), FOX, FOX One]"
-        ],
-        "total": 5
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-24T17:59:55.381Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-23T18:17:17.134Z",
         "total": 0,
@@ -331,16 +331,19 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-04T19:57:31.536Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-24T18:00:42.176Z",
+        "total": 29,
+        "added": [
+          "Pancrase: 370 (2027-01-24)",
+          "Fury Fighting Championship 128 (2027-01-24)"
+        ],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-23T18:17:57.777Z",
         "total": 27,
@@ -556,21 +559,6 @@
           "BKFC Fight Night Hershey: Pague vs Richman Prelims (2026-12-05)",
           "UFC Fight Night: Adesanya vs Kopylov (2026-12-05)",
           "RCC: Intro 41 (2026-12-05)"
-        ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-04T19:58:35.554Z",
-        "total": 54,
-        "added": [
-          "ACA 210: Bishkek (2026-12-04)",
-          "One Friday Fights 181 (2026-12-04)",
-          "UFC Fight Night: Adesanya vs Kopylov (2026-12-05)"
-        ],
-        "removed": [
-          "One Friday Fights 181 (2026-12-04)",
-          "UFC Fight Night: Adesanya vs Magomedov (2026-12-05)",
-          "ACA 210: Bishkek (2026-12-05)"
         ],
         "channelsChanged": []
       }

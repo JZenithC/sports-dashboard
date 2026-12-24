@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:17:57.776Z",
+  "generatedAt": "2026-12-24T18:00:42.176Z",
   "upcoming": [
     {
       "org": "MMA",
@@ -38,7 +38,7 @@
           "weightClass": null
         },
         {
-          "title": "Alexander Maslov v Vitaly Bigdash",
+          "title": "Alexander Maslov v Sergey Starodub",
           "weightClass": null
         },
         {
@@ -70,15 +70,11 @@
           "weightClass": null
         },
         {
-          "title": "Magomed Sardalov v Francisco Figueiredo",
+          "title": "Magomed Sardalov v Baymen Nurzhigit",
           "weightClass": null
         },
         {
           "title": "Evgeny Galochkin v Alexey Kunchenko",
-          "weightClass": null
-        },
-        {
-          "title": "Mekhroch Mamadshoev v Enrique Barzola",
           "weightClass": null
         },
         {
@@ -134,7 +130,7 @@
           },
           {
             "a": "Alexander Maslov",
-            "b": "Vitaly Bigdash"
+            "b": "Sergey Starodub"
           },
           {
             "a": "Pavel Gordeev",
@@ -166,15 +162,11 @@
           },
           {
             "a": "Magomed Sardalov",
-            "b": "Francisco Figueiredo"
+            "b": "Baymen Nurzhigit"
           },
           {
             "a": "Evgeny Galochkin",
             "b": "Alexey Kunchenko"
-          },
-          {
-            "a": "Mekhroch Mamadshoev",
-            "b": "Enrique Barzola"
           },
           {
             "a": "Alexander Grebnev",
@@ -1785,6 +1777,284 @@
         ]
       },
       "watchKey": "fights:MMA|Lesko|Rożanski|2027-01-23"
+    },
+    {
+      "org": "MMA",
+      "eventName": "Pancrase: 370",
+      "eventTag": "Pancrase · New Pier Hall, Minato, Tokyo, Japan",
+      "homeTeam": "Qosim Sardorov",
+      "awayTeam": "Yura Naito",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Nahoru Miyagi v Daiki Arata",
+          "weightClass": null
+        },
+        {
+          "title": "Akira Hirata v Kosei Takahashi",
+          "weightClass": null
+        },
+        {
+          "title": "Shinichi Taira v Kengo Fujimura",
+          "weightClass": null
+        },
+        {
+          "title": "Kisugi Endo v Yuusuke Hatakeyama",
+          "weightClass": null
+        },
+        {
+          "title": "Tenya Yoshimura v Min Gyu Kim",
+          "weightClass": null
+        },
+        {
+          "title": "Barakatullo Asadulloev v Arashi Yamanobe",
+          "weightClass": null
+        },
+        {
+          "title": "Emiko Raika v Miyabi Yamamuro",
+          "weightClass": null
+        },
+        {
+          "title": "Jumpei Chikusa v Reo Masuda",
+          "weightClass": null
+        },
+        {
+          "title": "Ryohei Kobayashi v Hiroki Uematsu",
+          "weightClass": null
+        },
+        {
+          "title": "Kazuki Okamura v Shota Watanabe",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2027-01-24T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2027-01-24",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Pancrase-370-115598",
+        "name": "Pancrase: 370",
+        "dateUTC": null,
+        "dateOnly": "2027-01-24",
+        "venue": "New Pier Hall",
+        "city": "Minato, Tokyo, Japan",
+        "href": "/events/Pancrase-370-115598",
+        "mainEventFighters": [
+          "Qosim Sardorov",
+          "Yura Naito"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Nahoru Miyagi",
+            "b": "Daiki Arata"
+          },
+          {
+            "a": "Akira Hirata",
+            "b": "Kosei Takahashi"
+          },
+          {
+            "a": "Shinichi Taira",
+            "b": "Kengo Fujimura"
+          },
+          {
+            "a": "Kisugi Endo",
+            "b": "Yuusuke Hatakeyama"
+          },
+          {
+            "a": "Tenya Yoshimura",
+            "b": "Min Gyu Kim"
+          },
+          {
+            "a": "Barakatullo Asadulloev",
+            "b": "Arashi Yamanobe"
+          },
+          {
+            "a": "Emiko Raika",
+            "b": "Miyabi Yamamuro"
+          },
+          {
+            "a": "Jumpei Chikusa",
+            "b": "Reo Masuda"
+          },
+          {
+            "a": "Ryohei Kobayashi",
+            "b": "Hiroki Uematsu"
+          },
+          {
+            "a": "Kazuki Okamura",
+            "b": "Shota Watanabe"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Qosim Sardorov|Yura Naito|2027-01-24"
+    },
+    {
+      "org": "MMA",
+      "eventName": "Fury Fighting Championship 128",
+      "eventTag": "Fury Fighting Championship 128 · Imagen Venues Escapade 2001, Houston, Texas, United States",
+      "homeTeam": "Nick Piccininni",
+      "awayTeam": "Colton Loud",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Sam Kilmer v Alan Salamov",
+          "weightClass": null
+        },
+        {
+          "title": "Juan Gutierrez v Marcelo Reyes",
+          "weightClass": null
+        },
+        {
+          "title": "Kenneth Thomas v Edmilson Freitas",
+          "weightClass": null
+        },
+        {
+          "title": "Cameron Smotherman v Unknown Fighter",
+          "weightClass": null
+        },
+        {
+          "title": "Hayden Briers v Johnny Gonzalez",
+          "weightClass": null
+        },
+        {
+          "title": "James Ford v Finn Martin",
+          "weightClass": null
+        },
+        {
+          "title": "Ayden Bell v Jacob Estevez",
+          "weightClass": null
+        },
+        {
+          "title": "Micah White v Aaron Beltran",
+          "weightClass": null
+        },
+        {
+          "title": "Jeremy Robles Gomez v Cade Foradory",
+          "weightClass": null
+        },
+        {
+          "title": "Kristiany Carvalho v Gabriella Gulfin",
+          "weightClass": null
+        },
+        {
+          "title": "Aaron Phillips v Shane Wright",
+          "weightClass": null
+        },
+        {
+          "title": "Devon McDonald v Madeline Schellman",
+          "weightClass": null
+        },
+        {
+          "title": "Amisadai Sepulveda v Cesar Diego Sandoval",
+          "weightClass": null
+        },
+        {
+          "title": "Ethan Aflleje v Dearion Stokes",
+          "weightClass": null
+        },
+        {
+          "title": "Sebastian Quevedo v Bryce Woerner",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2027-01-24T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2027-01-24",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Fury-FC-128-Fury-Fighting-Championship-128-115798",
+        "name": "Fury Fighting Championship 128",
+        "dateUTC": null,
+        "dateOnly": "2027-01-24",
+        "venue": "Imagen Venues Escapade 2001",
+        "city": "Houston, Texas, United States",
+        "href": "/events/Fury-FC-128-Fury-Fighting-Championship-128-115798",
+        "mainEventFighters": [
+          "Nick Piccininni",
+          "Colton Loud"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Sam Kilmer",
+            "b": "Alan Salamov"
+          },
+          {
+            "a": "Juan Gutierrez",
+            "b": "Marcelo Reyes"
+          },
+          {
+            "a": "Kenneth Thomas",
+            "b": "Edmilson Freitas"
+          },
+          {
+            "a": "Cameron Smotherman",
+            "b": "Unknown Fighter"
+          },
+          {
+            "a": "Hayden Briers",
+            "b": "Johnny Gonzalez"
+          },
+          {
+            "a": "James Ford",
+            "b": "Finn Martin"
+          },
+          {
+            "a": "Ayden Bell",
+            "b": "Jacob Estevez"
+          },
+          {
+            "a": "Micah White",
+            "b": "Aaron Beltran"
+          },
+          {
+            "a": "Jeremy Robles Gomez",
+            "b": "Cade Foradory"
+          },
+          {
+            "a": "Kristiany Carvalho",
+            "b": "Gabriella Gulfin"
+          },
+          {
+            "a": "Aaron Phillips",
+            "b": "Shane Wright"
+          },
+          {
+            "a": "Devon McDonald",
+            "b": "Madeline Schellman"
+          },
+          {
+            "a": "Amisadai Sepulveda",
+            "b": "Cesar Diego Sandoval"
+          },
+          {
+            "a": "Ethan Aflleje",
+            "b": "Dearion Stokes"
+          },
+          {
+            "a": "Sebastian Quevedo",
+            "b": "Bryce Woerner"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Nick Piccininni|Colton Loud|2027-01-24"
     },
     {
       "org": "Boxing",
@@ -4911,30 +5181,6 @@
     }
   ],
   "replaySchedule": [
-    {
-      "airTimeUTC": "2026-12-23T07:00:00.000Z",
-      "endsAtUTC": "2026-12-23T08:00:00.000Z",
-      "timeUK": "Wed 23 Dec, 07:00",
-      "channel": {
-        "name": "CBS Sports Network",
-        "logo": "/logos/channels/cbssports.com.png"
-      },
-      "market": "United States",
-      "label": "Ferguson v Gaethje",
-      "sublabel": "UFC Main Events"
-    },
-    {
-      "airTimeUTC": "2026-12-23T08:00:00.000Z",
-      "endsAtUTC": "2026-12-23T11:00:00.000Z",
-      "timeUK": "Wed 23 Dec, 08:00",
-      "channel": {
-        "name": "CBS Sports Network",
-        "logo": "/logos/channels/cbssports.com.png"
-      },
-      "market": "United States",
-      "label": "UFC 284: Makhachev v Volkanovski",
-      "sublabel": "UFC Reloaded"
-    },
     {
       "airTimeUTC": "2026-12-25T04:00:00.000Z",
       "endsAtUTC": "2026-12-25T07:00:00.000Z",
