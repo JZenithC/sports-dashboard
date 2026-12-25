@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:00:42.176Z",
+  "generatedAt": "2026-12-25T18:00:49.233Z",
   "upcoming": [
     {
       "org": "MMA",
@@ -34,7 +34,7 @@
           "weightClass": null
         },
         {
-          "title": "Alexander Grozin v Shamil Basaev",
+          "title": "Shamil Basaev v Alexander Grozin",
           "weightClass": null
         },
         {
@@ -42,11 +42,11 @@
           "weightClass": null
         },
         {
-          "title": "Pavel Gordeev v Mohammad Heibati",
+          "title": "Mohammad Heibati v Pavel Gordeev",
           "weightClass": null
         },
         {
-          "title": "Mansur Khatuev v Oleg Borisov",
+          "title": "Oleg Borisov v Mansur Khatuev",
           "weightClass": null
         },
         {
@@ -54,19 +54,19 @@
           "weightClass": null
         },
         {
-          "title": "Thiago Moises v Mehdi Dakaev",
+          "title": "Mehdi Dakaev v Thiago Moises",
           "weightClass": null
         },
         {
-          "title": "Dauren Ermekov v Nikola Dipchikov",
+          "title": "Nikola Dipchikov v Dauren Ermekov",
           "weightClass": null
         },
         {
-          "title": "Ivan Bogdanov v Vitaliy Slipenko",
+          "title": "Vitaliy Slipenko v Ivan Bogdanov",
           "weightClass": null
         },
         {
-          "title": "Azamat Pshukov v Saygid Abdulaev",
+          "title": "Saygid Abdulaev v Azamat Pshukov",
           "weightClass": null
         },
         {
@@ -74,11 +74,11 @@
           "weightClass": null
         },
         {
-          "title": "Evgeny Galochkin v Alexey Kunchenko",
+          "title": "Alexey Kunchenko v Evgeny Galochkin",
           "weightClass": null
         },
         {
-          "title": "Alexander Grebnev v Oganes Voskanyan",
+          "title": "Oganes Voskanyan v Alexander Grebnev",
           "weightClass": null
         }
       ],
@@ -125,52 +125,52 @@
             "b": "Gleb Khabibullin"
           },
           {
-            "a": "Alexander Grozin",
-            "b": "Shamil Basaev"
+            "a": "Shamil Basaev",
+            "b": "Alexander Grozin"
           },
           {
             "a": "Alexander Maslov",
             "b": "Sergey Starodub"
           },
           {
-            "a": "Pavel Gordeev",
-            "b": "Mohammad Heibati"
+            "a": "Mohammad Heibati",
+            "b": "Pavel Gordeev"
           },
           {
-            "a": "Mansur Khatuev",
-            "b": "Oleg Borisov"
+            "a": "Oleg Borisov",
+            "b": "Mansur Khatuev"
           },
           {
             "a": "Vener Galiev",
             "b": "Davi Ramos"
           },
           {
-            "a": "Thiago Moises",
-            "b": "Mehdi Dakaev"
+            "a": "Mehdi Dakaev",
+            "b": "Thiago Moises"
           },
           {
-            "a": "Dauren Ermekov",
-            "b": "Nikola Dipchikov"
+            "a": "Nikola Dipchikov",
+            "b": "Dauren Ermekov"
           },
           {
-            "a": "Ivan Bogdanov",
-            "b": "Vitaliy Slipenko"
+            "a": "Vitaliy Slipenko",
+            "b": "Ivan Bogdanov"
           },
           {
-            "a": "Azamat Pshukov",
-            "b": "Saygid Abdulaev"
+            "a": "Saygid Abdulaev",
+            "b": "Azamat Pshukov"
           },
           {
             "a": "Magomed Sardalov",
             "b": "Baymen Nurzhigit"
           },
           {
-            "a": "Evgeny Galochkin",
-            "b": "Alexey Kunchenko"
+            "a": "Alexey Kunchenko",
+            "b": "Evgeny Galochkin"
           },
           {
-            "a": "Alexander Grebnev",
-            "b": "Oganes Voskanyan"
+            "a": "Oganes Voskanyan",
+            "b": "Alexander Grebnev"
           }
         ]
       },
@@ -5180,18 +5180,5 @@
       "watchKey": "fights:MMA|Alexis Nicolas|Bilal Bakhouche-Chareuf|2026-12-11"
     }
   ],
-  "replaySchedule": [
-    {
-      "airTimeUTC": "2026-12-25T04:00:00.000Z",
-      "endsAtUTC": "2026-12-25T07:00:00.000Z",
-      "timeUK": "Fri 25 Dec, 04:00",
-      "channel": {
-        "name": "Fight Network",
-        "logo": "/logos/channels/fightnetwork.com.jpg"
-      },
-      "market": "Canada",
-      "label": "Henry v Collard",
-      "sublabel": "BKFC 97 Hollywood: Henry vs. Collard"
-    }
-  ]
+  "replaySchedule": []
 }

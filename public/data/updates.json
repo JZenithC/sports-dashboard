@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-24T18:00:42.176Z",
+  "generatedAt": "2026-12-25T18:00:49.234Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-25T17:59:23.312Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-24T17:59:17.928Z",
         "totalEvents": 0,
@@ -179,19 +187,16 @@
         ],
         "channelsChanged": [],
         "total": 3
-      },
-      {
-        "timestamp": "2026-12-05T19:33:05.472Z",
-        "totalEvents": 5,
-        "added": [],
-        "removed": [],
-        "channelsChanged": [
-          "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 16:00: [Amazon Prime Video (Ver en vivo), DGO, DSports (610/1610), Disney+ Premium, ESPN 2, Globo Internacional, Paramount+]"
-        ],
-        "total": 5
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-25T17:59:57.924Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-24T17:59:55.381Z",
         "total": 0,
@@ -324,16 +329,16 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-05T19:33:36.934Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-25T18:00:49.233Z",
+        "total": 29,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-24T18:00:42.176Z",
         "total": 29,
@@ -540,25 +545,6 @@
           "Braveheart 4 (2026-12-05)",
           "Litzy Vazquez- Stephanie Pineiro (2026-12-06)",
           "Shooto: Torao 41 (2026-12-06)"
-        ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-05T19:34:51.645Z",
-        "total": 46,
-        "added": [
-          "RCC: Intro 41 (2026-12-05)"
-        ],
-        "removed": [
-          "Adam Azim vs Gabriel Gollaz Valenzuela (2026-12-04)",
-          "Aaron McKenna vs Jevgenijs Aleksejevs (2026-12-04)",
-          "Shooto Brazil 142: Guersone vs. Castro (2026-12-04)",
-          "ACA 210: Bishkek (2026-12-04)",
-          "Cage Fury Fighting Championships 162 (2026-12-04)",
-          "One Friday Fights 181 (2026-12-04)",
-          "BKFC Fight Night Hershey: Pague vs Richman Prelims (2026-12-05)",
-          "UFC Fight Night: Adesanya vs Kopylov (2026-12-05)",
-          "RCC: Intro 41 (2026-12-05)"
         ],
         "channelsChanged": []
       }
