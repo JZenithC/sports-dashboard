@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-25T18:00:49.234Z",
+  "generatedAt": "2026-12-26T17:02:50.810Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-26T17:01:40.332Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-25T17:59:23.312Z",
         "totalEvents": 0,
@@ -176,20 +184,16 @@
         ],
         "channelsChanged": [],
         "total": 3
-      },
-      {
-        "timestamp": "2026-12-06T19:33:27.310Z",
-        "totalEvents": 3,
-        "added": [],
-        "removed": [
-          "Cruz Azul vs Toluca (Liga MX) — Sat 05 Dec, 21:00",
-          "Grêmio vs Palmeiras (Copa do Brasil) — Sun 06 Dec, 16:00"
-        ],
-        "channelsChanged": [],
-        "total": 3
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-26T17:02:17.423Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-25T17:59:57.924Z",
         "total": 0,
@@ -322,16 +326,22 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-06T19:34:02.159Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-26T17:02:50.810Z",
+        "total": 29,
+        "added": [
+          "Deep: Osaka Impact 2026 6th Round (2026-12-26)",
+          "UFC Fight Night: Vegas (2027-03-06)"
+        ],
+        "removed": [
+          "ACA 211: Tumenov vs. Vartanyan (2026-12-25)",
+          "Deep: Osaka Impact 2026 6th Round (2026-12-26)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-25T18:00:49.233Z",
         "total": 29,
@@ -528,23 +538,6 @@
         "removed": [
           "Shooto: Torao 41 (2026-12-06)",
           "Fury Fighting Championship 126 (2026-12-06)"
-        ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-06T19:34:50.946Z",
-        "total": 40,
-        "added": [
-          "Shooto: Torao 41 (2026-12-06)"
-        ],
-        "removed": [
-          "David Benavidez vs Michal Cieslak (2026-12-05)",
-          "Conah Walker vs Alexis Rocha (2026-12-05)",
-          "Oktagon 99: Aras vs. Flores (2026-12-05)",
-          "RCC: Intro 41 (2026-12-05)",
-          "Braveheart 4 (2026-12-05)",
-          "Litzy Vazquez- Stephanie Pineiro (2026-12-06)",
-          "Shooto: Torao 41 (2026-12-06)"
         ],
         "channelsChanged": []
       }

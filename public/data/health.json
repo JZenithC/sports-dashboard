@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:00:49.236Z",
+  "generatedAt": "2026-12-26T17:02:50.811Z",
   "sources": [
     {
       "id": "fights-boxing",
@@ -11,7 +11,7 @@
       "channelsOk": null,
       "channelsTotal": null,
       "degraded": false,
-      "checkedAt": "2026-12-25T18:00:49.236Z",
+      "checkedAt": "2026-12-26T17:02:50.811Z",
       "lastOkAt": "2026-10-27T16:55:50.487Z"
     },
     {
@@ -24,8 +24,8 @@
       "channelsOk": null,
       "channelsTotal": null,
       "degraded": false,
-      "checkedAt": "2026-12-25T18:00:49.236Z",
-      "lastOkAt": "2026-12-25T18:00:49.236Z"
+      "checkedAt": "2026-12-26T17:02:50.811Z",
+      "lastOkAt": "2026-12-26T17:02:50.811Z"
     },
     {
       "id": "fights-replays",
@@ -33,12 +33,12 @@
       "group": "Fights",
       "ok": true,
       "error": null,
-      "items": 4,
+      "items": 8,
       "channelsOk": null,
       "channelsTotal": null,
       "degraded": false,
-      "checkedAt": "2026-12-25T18:00:49.236Z",
-      "lastOkAt": "2026-12-25T18:00:49.236Z"
+      "checkedAt": "2026-12-26T17:02:50.811Z",
+      "lastOkAt": "2026-12-26T17:02:50.811Z"
     },
     {
       "id": "fights-boxing-global",
@@ -50,7 +50,7 @@
       "channelsOk": null,
       "channelsTotal": null,
       "degraded": false,
-      "checkedAt": "2026-12-25T18:00:49.236Z",
+      "checkedAt": "2026-12-26T17:02:50.811Z",
       "lastOkAt": "2026-12-13T03:21:54.893Z"
     },
     {
@@ -63,8 +63,8 @@
       "channelsOk": null,
       "channelsTotal": null,
       "degraded": false,
-      "checkedAt": "2026-12-25T18:00:49.236Z",
-      "lastOkAt": "2026-12-25T18:00:49.236Z"
+      "checkedAt": "2026-12-26T17:02:50.811Z",
+      "lastOkAt": "2026-12-26T17:02:50.811Z"
     },
     {
       "id": "fights-mma",
@@ -72,12 +72,12 @@
       "group": "Fights",
       "ok": true,
       "error": null,
-      "items": 21,
+      "items": 18,
       "channelsOk": null,
       "channelsTotal": null,
       "degraded": false,
-      "checkedAt": "2026-12-25T18:00:49.236Z",
-      "lastOkAt": "2026-12-25T18:00:49.236Z"
+      "checkedAt": "2026-12-26T17:02:50.811Z",
+      "lastOkAt": "2026-12-26T17:02:50.811Z"
     },
     {
       "id": "fights-ufc",
@@ -85,12 +85,12 @@
       "group": "Fights",
       "ok": true,
       "error": null,
-      "items": 9,
+      "items": 10,
       "channelsOk": null,
       "channelsTotal": null,
       "degraded": false,
-      "checkedAt": "2026-12-25T18:00:49.236Z",
-      "lastOkAt": "2026-12-25T18:00:49.236Z"
+      "checkedAt": "2026-12-26T17:02:50.811Z",
+      "lastOkAt": "2026-12-26T17:02:50.811Z"
     },
     {
       "id": "fights-zuffa-worldwide",
@@ -102,7 +102,7 @@
       "channelsOk": null,
       "channelsTotal": null,
       "degraded": false,
-      "checkedAt": "2026-12-25T18:00:49.236Z",
+      "checkedAt": "2026-12-26T17:02:50.811Z",
       "lastOkAt": "2026-09-23T05:42:54.091Z"
     },
     {
@@ -111,12 +111,12 @@
       "group": "Football fixtures",
       "ok": true,
       "error": null,
-      "items": 150,
+      "items": 168,
       "channelsOk": null,
       "channelsTotal": null,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:23.315Z",
-      "lastOkAt": "2026-12-25T17:59:23.315Z"
+      "checkedAt": "2026-12-26T17:01:40.333Z",
+      "lastOkAt": "2026-12-26T17:01:40.333Z"
     },
     {
       "id": "fixtures-brazil",
@@ -128,8 +128,8 @@
       "channelsOk": null,
       "channelsTotal": null,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:23.315Z",
-      "lastOkAt": "2026-12-25T17:59:23.315Z"
+      "checkedAt": "2026-12-26T17:01:40.333Z",
+      "lastOkAt": "2026-12-26T17:01:40.333Z"
     },
     {
       "id": "standings-brackets",
@@ -141,8 +141,8 @@
       "channelsOk": null,
       "channelsTotal": null,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:24.852Z",
-      "lastOkAt": "2026-12-25T17:59:24.852Z"
+      "checkedAt": "2026-12-26T17:01:45.078Z",
+      "lastOkAt": "2026-12-26T17:01:45.078Z"
     },
     {
       "id": "fixtures-europe",
@@ -154,8 +154,8 @@
       "channelsOk": null,
       "channelsTotal": null,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:23.315Z",
-      "lastOkAt": "2026-12-25T17:59:23.315Z"
+      "checkedAt": "2026-12-26T17:01:40.333Z",
+      "lastOkAt": "2026-12-26T17:01:40.333Z"
     },
     {
       "id": "standings-tables",
@@ -163,12 +163,12 @@
       "group": "Football fixtures",
       "ok": true,
       "error": null,
-      "items": 0,
+      "items": 5,
       "channelsOk": null,
       "channelsTotal": null,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:24.852Z",
-      "lastOkAt": "2026-12-25T17:59:24.852Z"
+      "checkedAt": "2026-12-26T17:01:45.078Z",
+      "lastOkAt": "2026-12-26T17:01:45.078Z"
     },
     {
       "id": "fixtures-mexico",
@@ -176,24 +176,24 @@
       "group": "Football fixtures",
       "ok": true,
       "error": null,
-      "items": 161,
+      "items": 187,
       "channelsOk": null,
       "channelsTotal": null,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:23.315Z",
-      "lastOkAt": "2026-12-25T17:59:23.315Z"
+      "checkedAt": "2026-12-26T17:01:40.333Z",
+      "lastOkAt": "2026-12-26T17:01:40.333Z"
     },
     {
       "id": "football-sa-directv-ar",
       "label": "Argentina listings (DirecTV)",
       "group": "Football replays",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "ESPN Premium: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON; Fox Sports Argentina: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON; TNT Sports Argentina: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON; Fox Sports 2 Argentina: Unexpected token '<', \"<!DOCTYPE \"... is not va",
       "items": null,
-      "channelsOk": 13,
+      "channelsOk": 0,
       "channelsTotal": 13,
-      "degraded": false,
-      "checkedAt": "2026-12-25T17:59:23.315Z",
+      "degraded": true,
+      "checkedAt": "2026-12-26T17:01:40.333Z",
       "lastOkAt": "2026-12-25T17:59:23.315Z"
     },
     {
@@ -202,12 +202,12 @@
       "group": "Football replays",
       "ok": true,
       "error": null,
-      "items": 20,
+      "items": 21,
       "channelsOk": 1,
       "channelsTotal": 1,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:23.315Z",
-      "lastOkAt": "2026-12-25T17:59:23.315Z"
+      "checkedAt": "2026-12-26T17:01:40.333Z",
+      "lastOkAt": "2026-12-26T17:01:40.333Z"
     },
     {
       "id": "football-sa-guiadetv",
@@ -219,7 +219,7 @@
       "channelsOk": 0,
       "channelsTotal": 17,
       "degraded": true,
-      "checkedAt": "2026-12-25T17:59:23.315Z",
+      "checkedAt": "2026-12-26T17:01:40.333Z",
       "lastOkAt": "2026-10-26T17:42:02.791Z"
     },
     {
@@ -232,8 +232,8 @@
       "channelsOk": 5,
       "channelsTotal": 5,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:23.315Z",
-      "lastOkAt": "2026-12-25T17:59:23.315Z"
+      "checkedAt": "2026-12-26T17:01:40.333Z",
+      "lastOkAt": "2026-12-26T17:01:40.333Z"
     },
     {
       "id": "football-it-superguidatv",
@@ -245,8 +245,8 @@
       "channelsOk": 8,
       "channelsTotal": 8,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:23.315Z",
-      "lastOkAt": "2026-12-25T17:59:23.315Z"
+      "checkedAt": "2026-12-26T17:01:40.333Z",
+      "lastOkAt": "2026-12-26T17:01:40.333Z"
     },
     {
       "id": "football-global-footyontv",
@@ -258,8 +258,8 @@
       "channelsOk": 11,
       "channelsTotal": 11,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:23.315Z",
-      "lastOkAt": "2026-12-25T17:59:23.315Z"
+      "checkedAt": "2026-12-26T17:01:40.333Z",
+      "lastOkAt": "2026-12-26T17:01:40.333Z"
     },
     {
       "id": "football-pt-sporttv",
@@ -271,8 +271,8 @@
       "channelsOk": 6,
       "channelsTotal": 6,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:23.315Z",
-      "lastOkAt": "2026-12-25T17:59:23.315Z"
+      "checkedAt": "2026-12-26T17:01:40.333Z",
+      "lastOkAt": "2026-12-26T17:01:40.333Z"
     },
     {
       "id": "football-es-laliga-api",
@@ -284,8 +284,8 @@
       "channelsOk": 1,
       "channelsTotal": 1,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:23.315Z",
-      "lastOkAt": "2026-12-25T17:59:23.315Z"
+      "checkedAt": "2026-12-26T17:01:40.333Z",
+      "lastOkAt": "2026-12-26T17:01:40.333Z"
     },
     {
       "id": "football-es-elpais",
@@ -297,8 +297,8 @@
       "channelsOk": 3,
       "channelsTotal": 3,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:23.315Z",
-      "lastOkAt": "2026-12-25T17:59:23.315Z"
+      "checkedAt": "2026-12-26T17:01:40.333Z",
+      "lastOkAt": "2026-12-26T17:01:40.333Z"
     },
     {
       "id": "football-es-formulatv",
@@ -310,8 +310,8 @@
       "channelsOk": 12,
       "channelsTotal": 12,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:23.315Z",
-      "lastOkAt": "2026-12-25T17:59:23.315Z"
+      "checkedAt": "2026-12-26T17:01:40.333Z",
+      "lastOkAt": "2026-12-26T17:01:40.333Z"
     },
     {
       "id": "football-es-futbolenlatv",
@@ -323,8 +323,8 @@
       "channelsOk": 12,
       "channelsTotal": 12,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:23.315Z",
-      "lastOkAt": "2026-12-25T17:59:23.315Z"
+      "checkedAt": "2026-12-26T17:01:40.333Z",
+      "lastOkAt": "2026-12-26T17:01:40.333Z"
     },
     {
       "id": "football-uk-tvguide",
@@ -336,8 +336,8 @@
       "channelsOk": 9,
       "channelsTotal": 9,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:23.315Z",
-      "lastOkAt": "2026-12-25T17:59:23.315Z"
+      "checkedAt": "2026-12-26T17:01:40.333Z",
+      "lastOkAt": "2026-12-26T17:01:40.333Z"
     },
     {
       "id": "football-na-tvpassport",
@@ -349,8 +349,8 @@
       "channelsOk": 17,
       "channelsTotal": 17,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:23.315Z",
-      "lastOkAt": "2026-12-25T17:59:23.315Z"
+      "checkedAt": "2026-12-26T17:01:40.333Z",
+      "lastOkAt": "2026-12-26T17:01:40.333Z"
     },
     {
       "id": "mlb-replays",
@@ -362,8 +362,8 @@
       "channelsOk": 17,
       "channelsTotal": 18,
       "degraded": true,
-      "checkedAt": "2026-12-25T17:59:57.926Z",
-      "lastOkAt": "2026-12-25T17:59:57.926Z"
+      "checkedAt": "2026-12-26T17:02:17.423Z",
+      "lastOkAt": "2026-12-26T17:02:17.423Z"
     },
     {
       "id": "mlb-schedule",
@@ -375,8 +375,8 @@
       "channelsOk": null,
       "channelsTotal": null,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:57.926Z",
-      "lastOkAt": "2026-12-25T17:59:57.926Z"
+      "checkedAt": "2026-12-26T17:02:17.423Z",
+      "lastOkAt": "2026-12-26T17:02:17.423Z"
     },
     {
       "id": "mlb-standings",
@@ -388,11 +388,21 @@
       "channelsOk": null,
       "channelsTotal": null,
       "degraded": false,
-      "checkedAt": "2026-12-25T17:59:57.926Z",
-      "lastOkAt": "2026-12-25T17:59:57.926Z"
+      "checkedAt": "2026-12-26T17:02:17.423Z",
+      "lastOkAt": "2026-12-26T17:02:17.423Z"
     }
   ],
   "incidents": [
+    {
+      "id": "football-sa-directv-ar",
+      "label": "Argentina listings (DirecTV)",
+      "group": "Football replays",
+      "state": "down",
+      "error": "ESPN Premium: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON; Fox Sports Argentina: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON; TNT Sports Argentina: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON; Fox Sports 2 Argentina: Unexpected token '<', \"<!DOCTYPE \"... is not va",
+      "startedAt": "2026-12-26T17:01:40.333Z",
+      "lastSeenAt": "2026-12-26T17:01:40.333Z",
+      "resolvedAt": null
+    },
     {
       "id": "football-sa-directv-ar",
       "label": "Argentina listings (DirecTV)",
@@ -430,7 +440,7 @@
       "state": "down",
       "error": "HTTP 429",
       "startedAt": "2026-12-14T02:45:41.852Z",
-      "lastSeenAt": "2026-12-25T18:00:49.236Z",
+      "lastSeenAt": "2026-12-26T17:02:50.811Z",
       "resolvedAt": null
     },
     {
@@ -500,7 +510,7 @@
       "state": "down",
       "error": "UFC watch article has no parseable Zuffa card",
       "startedAt": "2026-11-14T17:23:34.639Z",
-      "lastSeenAt": "2026-12-25T18:00:49.236Z",
+      "lastSeenAt": "2026-12-26T17:02:50.811Z",
       "resolvedAt": null
     },
     {
@@ -520,7 +530,7 @@
       "state": "degraded",
       "error": "Chicago White Sox: fetch failed",
       "startedAt": "2026-10-29T17:36:05.282Z",
-      "lastSeenAt": "2026-12-25T17:59:57.926Z",
+      "lastSeenAt": "2026-12-26T17:02:17.423Z",
       "resolvedAt": null
     },
     {
@@ -530,7 +540,7 @@
       "state": "down",
       "error": "every schedule page failed",
       "startedAt": "2026-10-28T17:28:11.519Z",
-      "lastSeenAt": "2026-12-25T18:00:49.236Z",
+      "lastSeenAt": "2026-12-26T17:02:50.811Z",
       "resolvedAt": null
     },
     {
@@ -540,7 +550,7 @@
       "state": "down",
       "error": "Premiere: HTTP 403; Premiere 2: HTTP 403; Premiere 3: HTTP 403; Premiere 4: HTTP 403; Premiere 5: HTTP 403; Premiere 6: HTTP 403; SporTV: HTTP 403; SporTV 2: HTTP 403; SporTV 3: HTTP 403; ESPN Brasil: HTTP 403; ESPN 2 Brasil: HTTP 403; ESPN 3 Brasil: HTTP 403; ESPN 4 Brasil: HTTP 403; Globo: HTTP 40",
       "startedAt": "2026-10-27T16:54:34.525Z",
-      "lastSeenAt": "2026-12-25T17:59:23.315Z",
+      "lastSeenAt": "2026-12-26T17:01:40.333Z",
       "resolvedAt": null
     },
     {
@@ -697,690 +707,593 @@
     {
       "channel": "DAZN Italia",
       "source": "football-it-superguidatv",
-      "fetched": 202,
-      "parsed": 147,
+      "fetched": 216,
+      "parsed": 160,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
         "notFootball": 54,
-        "unparsed": 1,
-        "untracked": 294
+        "unparsed": 2,
+        "untracked": 320
       }
     },
     {
       "channel": "Sky Sports Football",
       "source": "football-uk-tvguide",
-      "fetched": 107,
-      "parsed": 72,
+      "fetched": 138,
+      "parsed": 98,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "unparsed": 21,
-        "notFootball": 14,
-        "untracked": 125,
+        "notFootball": 12,
+        "unparsed": 28,
+        "untracked": 178,
         "archive": 10,
-        "live": 1
+        "live": 2
       }
     },
     {
       "channel": "Sky Sports Premier League",
       "source": "football-uk-tvguide",
-      "fetched": 98,
-      "parsed": 22,
+      "fetched": 99,
+      "parsed": 36,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "notFootball": 52,
-        "unparsed": 24,
-        "untracked": 44
+        "notFootball": 42,
+        "unparsed": 21,
+        "untracked": 70,
+        "archive": 1
       }
     },
     {
       "channel": "TNT Sports 4",
       "source": "football-uk-tvguide",
-      "fetched": 87,
-      "parsed": 1,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 85,
-        "unparsed": 1,
-        "archive": 1
-      }
-    },
-    {
-      "channel": "TNT Sports 2",
-      "source": "football-uk-tvguide",
-      "fetched": 84,
+      "fetched": 94,
       "parsed": 0,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "notFootball": 52,
-        "unparsed": 32
-      }
-    },
-    {
-      "channel": "Esport3",
-      "source": "football-es-elpais",
-      "fetched": 83,
-      "parsed": 0,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 77,
-        "unparsed": 6
-      }
-    },
-    {
-      "channel": "TyC agenda",
-      "source": "football-ar-tycagenda",
-      "fetched": 82,
-      "parsed": 20,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 62
-      }
-    },
-    {
-      "channel": "Sky Fussball Bundesliga",
-      "source": "football-de-tvinfo",
-      "fetched": 82,
-      "parsed": 25,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "unparsed": 53,
-        "notFootball": 4,
-        "untracked": 50
-      }
-    },
-    {
-      "channel": "SPORT TV+",
-      "source": "football-pt-sporttv",
-      "fetched": 78,
-      "parsed": 4,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 73,
-        "unparsed": 1,
-        "untracked": 8
+        "notFootball": 87,
+        "unparsed": 7
       }
     },
     {
       "channel": "Sky Sport Uno",
       "source": "football-it-superguidatv",
-      "fetched": 77,
-      "parsed": 14,
+      "fetched": 87,
+      "parsed": 17,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "notFootball": 56,
-        "unparsed": 7,
-        "untracked": 23,
-        "live": 7
+        "notFootball": 59,
+        "unparsed": 11,
+        "live": 7,
+        "untracked": 29
+      }
+    },
+    {
+      "channel": "UK",
+      "source": "football-global-footyontv",
+      "fetched": 86,
+      "parsed": 86,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {}
+    },
+    {
+      "channel": "TNT Sports 2",
+      "source": "football-uk-tvguide",
+      "fetched": 85,
+      "parsed": 1,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "unparsed": 15,
+        "notFootball": 69,
+        "untracked": 3,
+        "live": 1
+      }
+    },
+    {
+      "channel": "TyC agenda",
+      "source": "football-ar-tycagenda",
+      "fetched": 85,
+      "parsed": 21,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "notFootball": 64
+      }
+    },
+    {
+      "channel": "Esport3",
+      "source": "football-es-elpais",
+      "fetched": 81,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "notFootball": 69,
+        "unparsed": 12
+      }
+    },
+    {
+      "channel": "Sky Fussball Bundesliga",
+      "source": "football-de-tvinfo",
+      "fetched": 79,
+      "parsed": 36,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "unparsed": 37,
+        "notFootball": 6,
+        "untracked": 72
       }
     },
     {
       "channel": "TNT Sports 3",
       "source": "football-uk-tvguide",
-      "fetched": 75,
-      "parsed": 6,
+      "fetched": 77,
+      "parsed": 10,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "notFootball": 45,
         "unparsed": 24,
-        "untracked": 4,
-        "archive": 4
+        "notFootball": 43,
+        "untracked": 10,
+        "archive": 5
       }
     },
     {
-      "channel": "ESPN Argentina",
-      "source": "football-sa-directv-ar",
-      "fetched": 74,
-      "parsed": 7,
+      "channel": "SPORT TV+",
+      "source": "football-pt-sporttv",
+      "fetched": 76,
+      "parsed": 4,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "notFootball": 50,
-        "unparsed": 17,
-        "untracked": 14
+        "notFootball": 70,
+        "unparsed": 2,
+        "untracked": 8
       }
     },
     {
       "channel": "Sky Sport Arena",
       "source": "football-it-superguidatv",
       "fetched": 73,
-      "parsed": 15,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 58,
-        "untracked": 28,
-        "live": 2
-      }
-    },
-    {
-      "channel": "Sky Sport Calcio",
-      "source": "football-it-superguidatv",
-      "fetched": 72,
-      "parsed": 20,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 30,
-        "unparsed": 22,
-        "untracked": 38,
-        "live": 10
-      }
-    },
-    {
-      "channel": "SPORT TV 4",
-      "source": "football-pt-sporttv",
-      "fetched": 69,
-      "parsed": 0,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 69
-      }
-    },
-    {
-      "channel": "Sky Sport Austria",
-      "source": "football-de-tvinfo",
-      "fetched": 69,
-      "parsed": 32,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "unparsed": 22,
-        "notFootball": 15,
-        "untracked": 54,
-        "archive": 5
-      }
-    },
-    {
-      "channel": "UK",
-      "source": "football-global-footyontv",
-      "fetched": 68,
-      "parsed": 68,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {}
-    },
-    {
-      "channel": "ESPN 2 Argentina",
-      "source": "football-sa-directv-ar",
-      "fetched": 65,
       "parsed": 17,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "notFootball": 44,
-        "unparsed": 4,
-        "untracked": 34
-      }
-    },
-    {
-      "channel": "DSports",
-      "source": "football-sa-directv-ar",
-      "fetched": 64,
-      "parsed": 29,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 35,
-        "archive": 2,
-        "untracked": 54
-      }
-    },
-    {
-      "channel": "Sky Sport Football",
-      "source": "football-it-superguidatv",
-      "fetched": 64,
-      "parsed": 7,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 52,
-        "unparsed": 5,
-        "untracked": 14
-      }
-    },
-    {
-      "channel": "Premier Sports 1",
-      "source": "football-uk-tvguide",
-      "fetched": 62,
-      "parsed": 22,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 40,
-        "untracked": 44
-      }
-    },
-    {
-      "channel": "Premier Sports 2",
-      "source": "football-uk-tvguide",
-      "fetched": 57,
-      "parsed": 4,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "unparsed": 11,
-        "notFootball": 42,
-        "untracked": 8
-      }
-    },
-    {
-      "channel": "ESPN 3 Argentina",
-      "source": "football-sa-directv-ar",
-      "fetched": 56,
-      "parsed": 21,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 34,
+        "notFootball": 55,
         "unparsed": 1,
-        "untracked": 42
-      }
-    },
-    {
-      "channel": "SPORT TV 1",
-      "source": "football-pt-sporttv",
-      "fetched": 56,
-      "parsed": 21,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 35,
-        "untracked": 39,
-        "live": 3
-      }
-    },
-    {
-      "channel": "SPORT TV 2",
-      "source": "football-pt-sporttv",
-      "fetched": 54,
-      "parsed": 16,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 38,
-        "untracked": 32
-      }
-    },
-    {
-      "channel": "Fox Sports 2 Argentina",
-      "source": "football-sa-directv-ar",
-      "fetched": 53,
-      "parsed": 3,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 47,
-        "unparsed": 3,
-        "untracked": 6
-      }
-    },
-    {
-      "channel": "Fox Deportes",
-      "source": "football-na-tvpassport",
-      "fetched": 52,
-      "parsed": 2,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 46,
-        "unparsed": 4,
-        "untracked": 4
-      }
-    },
-    {
-      "channel": "beIN Sports",
-      "source": "football-na-tvpassport",
-      "fetched": 51,
-      "parsed": 8,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 43,
-        "untracked": 16
-      }
-    },
-    {
-      "channel": "TyC Sports",
-      "source": "football-na-tvpassport",
-      "fetched": 51,
-      "parsed": 28,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 22,
-        "unparsed": 1,
-        "untracked": 56
-      }
-    },
-    {
-      "channel": "CBS Sports Network",
-      "source": "football-na-tvpassport",
-      "fetched": 51,
-      "parsed": 3,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 47,
-        "unparsed": 1,
-        "live": 6,
-        "untracked": 6
-      }
-    },
-    {
-      "channel": "Sky Sports Main Event",
-      "source": "football-uk-tvguide",
-      "fetched": 50,
-      "parsed": 7,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 37,
-        "unparsed": 6,
-        "untracked": 14
-      }
-    },
-    {
-      "channel": "TNT Sports 1",
-      "source": "football-uk-tvguide",
-      "fetched": 50,
-      "parsed": 2,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "unparsed": 11,
-        "notFootball": 37,
-        "untracked": 6,
+        "untracked": 32,
         "live": 2
       }
     },
     {
       "channel": "Italy",
       "source": "football-global-footyontv",
-      "fetched": 50,
-      "parsed": 50,
+      "fetched": 67,
+      "parsed": 67,
       "attributed": 0,
       "supplemented": 0,
       "drops": {}
     },
     {
-      "channel": "ESPN Premium",
-      "source": "football-sa-directv-ar",
-      "fetched": 49,
-      "parsed": 43,
+      "channel": "Sky Sport Calcio",
+      "source": "football-it-superguidatv",
+      "fetched": 65,
+      "parsed": 26,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "notFootball": 6,
-        "untracked": 86
+        "notFootball": 18,
+        "unparsed": 21,
+        "untracked": 53,
+        "live": 13
       }
     },
     {
-      "channel": "beIN Sports España",
-      "source": "football-es-elpais",
-      "fetched": 49,
-      "parsed": 25,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "unparsed": 14,
-        "notFootball": 10,
-        "untracked": 50
-      }
-    },
-    {
-      "channel": "TUDN",
-      "source": "football-na-tvpassport",
-      "fetched": 48,
-      "parsed": 16,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "unparsed": 17,
-        "notFootball": 15,
-        "untracked": 32
-      }
-    },
-    {
-      "channel": "Teledeporte",
-      "source": "football-es-elpais",
-      "fetched": 48,
-      "parsed": 0,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 41,
-        "unparsed": 7
-      }
-    },
-    {
-      "channel": "TNT Sports Argentina",
-      "source": "football-sa-directv-ar",
-      "fetched": 47,
-      "parsed": 33,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 14,
-        "untracked": 66
-      }
-    },
-    {
-      "channel": "beIN Sports en Español",
-      "source": "football-na-tvpassport",
-      "fetched": 46,
-      "parsed": 12,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "unparsed": 4,
-        "notFootball": 30,
-        "untracked": 24
-      }
-    },
-    {
-      "channel": "Sport1",
+      "channel": "Sky Sport Austria",
       "source": "football-de-tvinfo",
-      "fetched": 46,
-      "parsed": 3,
+      "fetched": 65,
+      "parsed": 38,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "notFootball": 43,
-        "untracked": 6
+        "notFootball": 10,
+        "unparsed": 17,
+        "untracked": 76
       }
     },
     {
       "channel": "US & Canada (English)",
       "source": "football-global-footyontv",
-      "fetched": 46,
-      "parsed": 46,
+      "fetched": 64,
+      "parsed": 64,
       "attributed": 0,
       "supplemented": 0,
       "drops": {}
     },
     {
-      "channel": "Sportdigital1+",
-      "source": "football-de-tvinfo",
-      "fetched": 45,
-      "parsed": 29,
+      "channel": "Germany",
+      "source": "football-global-footyontv",
+      "fetched": 63,
+      "parsed": 63,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {}
+    },
+    {
+      "channel": "Teledeporte",
+      "source": "football-es-elpais",
+      "fetched": 62,
+      "parsed": 10,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "notFootball": 13,
-        "unparsed": 3,
-        "untracked": 51,
-        "live": 3,
-        "archive": 2
+        "unparsed": 21,
+        "notFootball": 31,
+        "untracked": 20
       }
     },
     {
-      "channel": "DAZN Deutschland",
-      "source": "football-de-tvinfo",
-      "fetched": 41,
-      "parsed": 18,
+      "channel": "Sky Sport Football",
+      "source": "football-it-superguidatv",
+      "fetched": 62,
+      "parsed": 5,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "notFootball": 19,
-        "unparsed": 4,
-        "untracked": 36
+        "notFootball": 51,
+        "unparsed": 6,
+        "untracked": 10
       }
     },
     {
-      "channel": "Fox Sports Argentina",
-      "source": "football-sa-directv-ar",
-      "fetched": 40,
+      "channel": "Premier Sports 1",
+      "source": "football-uk-tvguide",
+      "fetched": 58,
+      "parsed": 16,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "notFootball": 42,
+        "untracked": 32
+      }
+    },
+    {
+      "channel": "SPORT TV 4",
+      "source": "football-pt-sporttv",
+      "fetched": 57,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "notFootball": 57
+      }
+    },
+    {
+      "channel": "SPORT TV 2",
+      "source": "football-pt-sporttv",
+      "fetched": 56,
       "parsed": 17,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "notFootball": 23,
+        "notFootball": 39,
         "untracked": 34
       }
     },
     {
       "channel": "Brazil",
       "source": "football-global-footyontv",
-      "fetched": 40,
-      "parsed": 40,
+      "fetched": 56,
+      "parsed": 56,
       "attributed": 0,
       "supplemented": 0,
       "drops": {}
     },
     {
-      "channel": "beIN Sports Canada",
-      "source": "football-na-tvpassport",
-      "fetched": 39,
-      "parsed": 7,
+      "channel": "Premier Sports 2",
+      "source": "football-uk-tvguide",
+      "fetched": 52,
+      "parsed": 4,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "notFootball": 32,
-        "untracked": 14
+        "notFootball": 47,
+        "unparsed": 1,
+        "untracked": 8
+      }
+    },
+    {
+      "channel": "Sportdigital1+",
+      "source": "football-de-tvinfo",
+      "fetched": 52,
+      "parsed": 29,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "notFootball": 17,
+        "unparsed": 6,
+        "untracked": 51,
+        "live": 3,
+        "archive": 2
+      }
+    },
+    {
+      "channel": "beIN Sports España",
+      "source": "football-es-elpais",
+      "fetched": 51,
+      "parsed": 26,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "unparsed": 17,
+        "notFootball": 8,
+        "untracked": 52
+      }
+    },
+    {
+      "channel": "Fox Deportes",
+      "source": "football-na-tvpassport",
+      "fetched": 49,
+      "parsed": 6,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "notFootball": 42,
+        "unparsed": 1,
+        "untracked": 12
+      }
+    },
+    {
+      "channel": "SPORT TV 1",
+      "source": "football-pt-sporttv",
+      "fetched": 49,
+      "parsed": 12,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "notFootball": 36,
+        "unparsed": 1,
+        "untracked": 21,
+        "live": 3
+      }
+    },
+    {
+      "channel": "TUDN",
+      "source": "football-na-tvpassport",
+      "fetched": 48,
+      "parsed": 17,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "notFootball": 15,
+        "unparsed": 16,
+        "untracked": 34
+      }
+    },
+    {
+      "channel": "DAZN Deutschland",
+      "source": "football-de-tvinfo",
+      "fetched": 47,
+      "parsed": 23,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "notFootball": 18,
+        "unparsed": 6,
+        "untracked": 46
+      }
+    },
+    {
+      "channel": "beIN Sports",
+      "source": "football-na-tvpassport",
+      "fetched": 46,
+      "parsed": 8,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "notFootball": 38,
+        "untracked": 16
       }
     },
     {
       "channel": "ESPN 2 México",
       "source": "football-na-tvpassport",
-      "fetched": 38,
-      "parsed": 4,
+      "fetched": 46,
+      "parsed": 7,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "unparsed": 25,
-        "notFootball": 9,
-        "live": 4,
-        "untracked": 4
+        "unparsed": 23,
+        "notFootball": 16,
+        "live": 7,
+        "untracked": 7
       }
     },
     {
-      "channel": "ESPN México",
+      "channel": "beIN Sports en Español",
       "source": "football-na-tvpassport",
-      "fetched": 37,
+      "fetched": 43,
+      "parsed": 16,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "notFootball": 25,
+        "unparsed": 2,
+        "untracked": 32
+      }
+    },
+    {
+      "channel": "Sport1",
+      "source": "football-de-tvinfo",
+      "fetched": 43,
       "parsed": 3,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "unparsed": 5,
-        "notFootball": 29,
-        "live": 2,
-        "untracked": 4
+        "notFootball": 40,
+        "untracked": 6
       }
     },
     {
-      "channel": "Germany",
-      "source": "football-global-footyontv",
-      "fetched": 36,
-      "parsed": 36,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {}
-    },
-    {
-      "channel": "SPORT TV 3",
-      "source": "football-pt-sporttv",
-      "fetched": 35,
-      "parsed": 1,
+      "channel": "TNT Sports 1",
+      "source": "football-uk-tvguide",
+      "fetched": 41,
+      "parsed": 2,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "notFootball": 34,
-        "live": 1,
-        "untracked": 1
+        "notFootball": 35,
+        "unparsed": 4,
+        "untracked": 7,
+        "live": 3
       }
     },
     {
-      "channel": "Univision",
+      "channel": "CBS Sports Network",
       "source": "football-na-tvpassport",
-      "fetched": 27,
-      "parsed": 0,
+      "fetched": 41,
+      "parsed": 4,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "notFootball": 27
+        "notFootball": 36,
+        "unparsed": 1,
+        "live": 8,
+        "untracked": 8
       }
     },
     {
-      "channel": "DSports 3",
-      "source": "football-sa-directv-ar",
-      "fetched": 25,
-      "parsed": 0,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "notFootball": 25
-      }
-    },
-    {
-      "channel": "UniMás",
+      "channel": "beIN Sports Canada",
       "source": "football-na-tvpassport",
-      "fetched": 24,
-      "parsed": 0,
+      "fetched": 40,
+      "parsed": 7,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "notFootball": 24
+        "notFootball": 33,
+        "untracked": 14
+      }
+    },
+    {
+      "channel": "Sky Sports Main Event",
+      "source": "football-uk-tvguide",
+      "fetched": 39,
+      "parsed": 7,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "notFootball": 28,
+        "unparsed": 4,
+        "untracked": 18,
+        "live": 4
       }
     },
     {
       "channel": "USA Network",
       "source": "football-na-tvpassport",
-      "fetched": 23,
+      "fetched": 38,
+      "parsed": 2,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "notFootball": 33,
+        "unparsed": 3,
+        "live": 6,
+        "untracked": 6
+      }
+    },
+    {
+      "channel": "SPORT TV 3",
+      "source": "football-pt-sporttv",
+      "fetched": 38,
+      "parsed": 1,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "notFootball": 37,
+        "live": 1,
+        "untracked": 1
+      }
+    },
+    {
+      "channel": "ESPN México",
+      "source": "football-na-tvpassport",
+      "fetched": 36,
+      "parsed": 3,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "notFootball": 28,
+        "unparsed": 5,
+        "live": 2,
+        "untracked": 4
+      }
+    },
+    {
+      "channel": "Univision",
+      "source": "football-na-tvpassport",
+      "fetched": 36,
       "parsed": 0,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "notFootball": 23,
-        "live": 2,
-        "untracked": 2
+        "notFootball": 36
       }
     },
     {
       "channel": "Spain",
       "source": "football-global-footyontv",
-      "fetched": 22,
-      "parsed": 22,
+      "fetched": 31,
+      "parsed": 31,
       "attributed": 0,
       "supplemented": 0,
       "drops": {}
+    },
+    {
+      "channel": "UniMás",
+      "source": "football-na-tvpassport",
+      "fetched": 26,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "notFootball": 26
+      }
+    },
+    {
+      "channel": "TyC Sports",
+      "source": "football-na-tvpassport",
+      "fetched": 23,
+      "parsed": 14,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "notFootball": 8,
+        "unparsed": 1,
+        "untracked": 28
+      }
     },
     {
       "channel": "LaLiga API",
       "source": "football-es-laliga-api",
       "fetched": 20,
       "parsed": 20,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {}
+    },
+    {
+      "channel": "Portugal",
+      "source": "football-global-footyontv",
+      "fetched": 17,
+      "parsed": 17,
       "attributed": 0,
       "supplemented": 0,
       "drops": {}
@@ -1454,17 +1367,26 @@
     {
       "channel": "France",
       "source": "football-global-footyontv",
-      "fetched": 8,
-      "parsed": 8,
+      "fetched": 11,
+      "parsed": 11,
       "attributed": 0,
       "supplemented": 0,
       "drops": {}
     },
     {
-      "channel": "Portugal",
+      "channel": "Argentina",
       "source": "football-global-footyontv",
-      "fetched": 4,
-      "parsed": 4,
+      "fetched": 2,
+      "parsed": 2,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {}
+    },
+    {
+      "channel": "Mexico",
+      "source": "football-global-footyontv",
+      "fetched": 2,
+      "parsed": 2,
       "attributed": 0,
       "supplemented": 0,
       "drops": {}
@@ -1477,8 +1399,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 20,
-        "untracked": 20
+        "live": 21,
+        "untracked": 21
       }
     },
     {
@@ -1489,8 +1411,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 824,
-        "untracked": 824
+        "live": 830,
+        "untracked": 830
       }
     },
     {
@@ -1513,8 +1435,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 11,
-        "untracked": 11
+        "live": 10,
+        "untracked": 10
       }
     },
     {
@@ -1525,8 +1447,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 4,
-        "untracked": 4
+        "live": 5,
+        "untracked": 5
       }
     },
     {
@@ -1878,7 +1800,55 @@
       }
     },
     {
+      "channel": "ESPN Argentina",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 1,
+        "untracked": 1
+      }
+    },
+    {
+      "channel": "TNT Sports",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 2,
+        "untracked": 2
+      }
+    },
+    {
       "channel": "DAZN Brasil",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 14,
+        "untracked": 14
+      }
+    },
+    {
+      "channel": "Disney+",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 13,
+        "untracked": 13
+      }
+    },
+    {
+      "channel": "Disney+ Brazil",
       "source": null,
       "fetched": 0,
       "parsed": 0,
@@ -1890,30 +1860,6 @@
       }
     },
     {
-      "channel": "Disney+",
-      "source": null,
-      "fetched": 0,
-      "parsed": 0,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "live": 9,
-        "untracked": 9
-      }
-    },
-    {
-      "channel": "Disney+ Brazil",
-      "source": null,
-      "fetched": 0,
-      "parsed": 0,
-      "attributed": 0,
-      "supplemented": 0,
-      "drops": {
-        "live": 9,
-        "untracked": 9
-      }
-    },
-    {
       "channel": "ESPN",
       "source": null,
       "fetched": 0,
@@ -1921,8 +1867,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 4,
-        "untracked": 4
+        "live": 6,
+        "untracked": 6
       }
     },
     {
@@ -1957,12 +1903,60 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 2,
-        "untracked": 2
+        "live": 3,
+        "untracked": 3
+      }
+    },
+    {
+      "channel": "ESPN Brasil (YouTube)",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 1,
+        "untracked": 1
+      }
+    },
+    {
+      "channel": "SportyNet",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 1,
+        "untracked": 1
+      }
+    },
+    {
+      "channel": "SportyNet Youtube",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 1,
+        "untracked": 1
       }
     },
     {
       "channel": "YouTube - ESPN Brasil",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 1,
+        "untracked": 1
+      }
+    },
+    {
+      "channel": "CazéTV",
       "source": null,
       "fetched": 0,
       "parsed": 0,
@@ -1981,8 +1975,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 2,
-        "untracked": 2
+        "live": 4,
+        "untracked": 4
       }
     },
     {
@@ -1993,8 +1987,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 2,
-        "untracked": 2
+        "live": 4,
+        "untracked": 4
       }
     },
     {
@@ -2005,8 +1999,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 3,
-        "untracked": 3
+        "live": 9,
+        "untracked": 9
       }
     },
     {
@@ -2017,8 +2011,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 3,
-        "untracked": 3
+        "live": 6,
+        "untracked": 6
       }
     },
     {
@@ -2029,8 +2023,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 3,
-        "untracked": 3
+        "live": 5,
+        "untracked": 5
       }
     },
     {
@@ -2046,15 +2040,15 @@
       }
     },
     {
-      "channel": "WOW",
+      "channel": "Sky Sport HD 2",
       "source": null,
       "fetched": 0,
       "parsed": 0,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 4,
-        "untracked": 4
+        "live": 1,
+        "untracked": 1
       }
     },
     {
@@ -2082,7 +2076,31 @@
       }
     },
     {
+      "channel": "WOW",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 2,
+        "untracked": 2
+      }
+    },
+    {
       "channel": "Sky Sport 3",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 1,
+        "untracked": 1
+      }
+    },
+    {
+      "channel": "Sky Sport HD 3",
       "source": null,
       "fetched": 0,
       "parsed": 0,
@@ -2113,6 +2131,18 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
+        "live": 10,
+        "untracked": 10
+      }
+    },
+    {
+      "channel": "RTL+",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
         "live": 1,
         "untracked": 1
       }
@@ -2125,20 +2155,20 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 20,
-        "untracked": 20
+        "live": 25,
+        "untracked": 25
       }
     },
     {
-      "channel": "Movistar+ Liga de Campeones",
+      "channel": "DAZN1 Spain",
       "source": null,
       "fetched": 0,
       "parsed": 0,
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 1,
-        "untracked": 1
+        "live": 3,
+        "untracked": 3
       }
     },
     {
@@ -2185,8 +2215,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 3,
-        "untracked": 3
+        "live": 6,
+        "untracked": 6
       }
     },
     {
@@ -2197,12 +2227,24 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 43,
-        "untracked": 43
+        "live": 47,
+        "untracked": 47
       }
     },
     {
       "channel": "LaB Channel - Prime Video",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 10,
+        "untracked": 10
+      }
+    },
+    {
+      "channel": "FOX+",
       "source": null,
       "fetched": 0,
       "parsed": 0,
@@ -2214,6 +2256,18 @@
       }
     },
     {
+      "channel": "DAZN1 Portugal",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 4,
+        "untracked": 4
+      }
+    },
+    {
       "channel": "Sport TV1",
       "source": null,
       "fetched": 0,
@@ -2221,8 +2275,44 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 3,
-        "untracked": 3
+        "live": 6,
+        "untracked": 6
+      }
+    },
+    {
+      "channel": "DAZN3 Portugal",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 1,
+        "untracked": 1
+      }
+    },
+    {
+      "channel": "DAZN2 Portugal",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 1,
+        "untracked": 1
+      }
+    },
+    {
+      "channel": "DAZN4 Portugal",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 1,
+        "untracked": 1
       }
     },
     {
@@ -2238,7 +2328,19 @@
       }
     },
     {
-      "channel": "HBO Max (UK)",
+      "channel": "Sport TV3",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 1,
+        "untracked": 1
+      }
+    },
+    {
+      "channel": "Sport TV2",
       "source": null,
       "fetched": 0,
       "parsed": 0,
@@ -2250,6 +2352,18 @@
       }
     },
     {
+      "channel": "HBO Max (UK)",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 4,
+        "untracked": 4
+      }
+    },
+    {
       "channel": "DAZN UK",
       "source": null,
       "fetched": 0,
@@ -2257,8 +2371,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 13,
-        "untracked": 13
+        "live": 15,
+        "untracked": 15
       }
     },
     {
@@ -2281,8 +2395,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 38,
-        "untracked": 38
+        "live": 42,
+        "untracked": 42
       }
     },
     {
@@ -2317,8 +2431,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 3,
-        "untracked": 3
+        "live": 6,
+        "untracked": 6
       }
     },
     {
@@ -2365,8 +2479,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 1,
-        "untracked": 1
+        "live": 3,
+        "untracked": 3
       }
     },
     {
@@ -2377,8 +2491,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 1,
-        "untracked": 1
+        "live": 3,
+        "untracked": 3
       }
     },
     {
@@ -2389,8 +2503,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 13,
-        "untracked": 13
+        "live": 15,
+        "untracked": 15
       }
     },
     {
@@ -2413,8 +2527,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 10,
-        "untracked": 10
+        "live": 11,
+        "untracked": 11
       }
     },
     {
@@ -2449,8 +2563,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 4,
-        "untracked": 4
+        "live": 5,
+        "untracked": 5
       }
     },
     {
@@ -2485,8 +2599,8 @@
       "attributed": 0,
       "supplemented": 0,
       "drops": {
-        "live": 2,
-        "untracked": 2
+        "live": 3,
+        "untracked": 3
       }
     },
     {
@@ -2499,6 +2613,30 @@
       "drops": {
         "live": 1,
         "untracked": 1
+      }
+    },
+    {
+      "channel": "Fox Soccer Plus",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 3,
+        "untracked": 3
+      }
+    },
+    {
+      "channel": "Telemundo",
+      "source": null,
+      "fetched": 0,
+      "parsed": 0,
+      "attributed": 0,
+      "supplemented": 0,
+      "drops": {
+        "live": 3,
+        "untracked": 3
       }
     }
   ]
