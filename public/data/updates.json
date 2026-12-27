@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-26T17:02:50.810Z",
+  "generatedAt": "2026-12-27T17:34:54.871Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-27T17:33:44.875Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-26T17:01:40.332Z",
         "totalEvents": 0,
@@ -168,25 +176,16 @@
           "Cruz Azul vs Chivas Guadalajara (Liga MX) — Thu 10 Dec, 20:00: [Azteca 7, Azteca Deportes App, Azteca Deportes Network, Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium, aztecadeportes.com]"
         ],
         "total": 4
-      },
-      {
-        "timestamp": "2026-12-08T00:49:59.465Z",
-        "totalEvents": 3,
-        "added": [
-          "Cruz Azul vs Chivas Guadalajara (Liga MX) — Thu 10 Dec, 20:00",
-          "River Plate vs Rosario Central (Liga Profesional de Fútbol) — Sat 12 Dec, 18:00",
-          "Chivas Guadalajara vs Cruz Azul (Liga MX) — Sun 13 Dec, 20:07"
-        ],
-        "removed": [
-          "River Plate vs Independiente (Liga Profesional de Fútbol) — Sun 06 Dec, 19:00",
-          "Rosario Central vs Boca Juniors (Liga Profesional de Fútbol) — Sun 06 Dec, 22:00",
-          "Chivas Guadalajara vs Monterrey (Liga MX) — Sun 06 Dec, 20:07"
-        ],
-        "channelsChanged": [],
-        "total": 3
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-27T17:34:21.647Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-26T17:02:17.423Z",
         "total": 0,
@@ -319,16 +318,21 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-08T00:50:30.994Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-27T17:34:54.870Z",
+        "total": 28,
+        "added": [
+          "UFC Fight Night: Japan (2027-03-27)"
+        ],
+        "removed": [
+          "Deep: Osaka Impact 2026 6th Round (2026-12-26)",
+          "Deep: Osaka Impact 2026 7th Round (2026-12-26)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-26T17:02:50.810Z",
         "total": 29,
@@ -529,16 +533,6 @@
         "total": 38,
         "added": [],
         "removed": [],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-08T00:52:53.239Z",
-        "total": 38,
-        "added": [],
-        "removed": [
-          "Shooto: Torao 41 (2026-12-06)",
-          "Fury Fighting Championship 126 (2026-12-06)"
-        ],
         "channelsChanged": []
       }
     ]

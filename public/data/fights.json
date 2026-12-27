@@ -1,252 +1,6 @@
 {
-  "generatedAt": "2026-12-26T17:02:50.809Z",
+  "generatedAt": "2026-12-27T17:34:54.870Z",
   "upcoming": [
-    {
-      "org": "MMA",
-      "eventName": "Deep: Osaka Impact 2026 6th Round",
-      "eventTag": "Deep · Sumiyoshi Kumin Center, Osaka, Osaka, Japan",
-      "homeTeam": "Takuto Hashimoto",
-      "awayTeam": "Ryuki Kirishima",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Doteki Ogawa v Sora Enmei",
-          "weightClass": null
-        },
-        {
-          "title": "Sora Fujita v Daisuke Tatsumi",
-          "weightClass": null
-        },
-        {
-          "title": "Daiki Yahiro v Takashi Matsuba",
-          "weightClass": null
-        },
-        {
-          "title": "Shuto Kosaka v Mitsuru Konegawa",
-          "weightClass": null
-        },
-        {
-          "title": "Atsuki Okuno v Shuichiro Nakai",
-          "weightClass": null
-        },
-        {
-          "title": "Ruri Ueyama v Haruka Suzuki",
-          "weightClass": null
-        },
-        {
-          "title": "Marin Yamabuki v Mao Watanabe",
-          "weightClass": null
-        },
-        {
-          "title": "Tatsumi Sawada v Yutaro Gondo",
-          "weightClass": null
-        },
-        {
-          "title": "Taiga Koyanagi v Rikuto Urata",
-          "weightClass": null
-        },
-        {
-          "title": "Daigo Gondo v Fernando Inafuku",
-          "weightClass": null
-        },
-        {
-          "title": "Takuto Takamatsu v Takuma Mori",
-          "weightClass": null
-        },
-        {
-          "title": "Nobuaki Osawa v Ietatsu Ohara",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-26T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-26",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-Deep-Osaka-Impact-2026-6th-Round-115300",
-        "name": "Deep: Osaka Impact 2026 6th Round",
-        "dateUTC": null,
-        "dateOnly": "2026-12-26",
-        "venue": "Sumiyoshi Kumin Center",
-        "city": "Osaka, Osaka, Japan",
-        "href": "/events/Deep-Osaka-Impact-2026-6th-Round-115300",
-        "mainEventFighters": [
-          "Takuto Hashimoto",
-          "Ryuki Kirishima"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Doteki Ogawa",
-            "b": "Sora Enmei"
-          },
-          {
-            "a": "Sora Fujita",
-            "b": "Daisuke Tatsumi"
-          },
-          {
-            "a": "Daiki Yahiro",
-            "b": "Takashi Matsuba"
-          },
-          {
-            "a": "Shuto Kosaka",
-            "b": "Mitsuru Konegawa"
-          },
-          {
-            "a": "Atsuki Okuno",
-            "b": "Shuichiro Nakai"
-          },
-          {
-            "a": "Ruri Ueyama",
-            "b": "Haruka Suzuki"
-          },
-          {
-            "a": "Marin Yamabuki",
-            "b": "Mao Watanabe"
-          },
-          {
-            "a": "Tatsumi Sawada",
-            "b": "Yutaro Gondo"
-          },
-          {
-            "a": "Taiga Koyanagi",
-            "b": "Rikuto Urata"
-          },
-          {
-            "a": "Daigo Gondo",
-            "b": "Fernando Inafuku"
-          },
-          {
-            "a": "Takuto Takamatsu",
-            "b": "Takuma Mori"
-          },
-          {
-            "a": "Nobuaki Osawa",
-            "b": "Ietatsu Ohara"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Takuto Hashimoto|Ryuki Kirishima|2026-12-26"
-    },
-    {
-      "org": "MMA",
-      "eventName": "Deep: Osaka Impact 2026 7th Round",
-      "eventTag": "Deep · Sumiyoshi Kumin Center, Osaka, Osaka, Japan",
-      "homeTeam": "Kiichi Kunimoto",
-      "awayTeam": "Amiru Mano",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Yu Dozono v Musashi Yano",
-          "weightClass": null
-        },
-        {
-          "title": "Masashi Osawa v Yudai Tanaka",
-          "weightClass": null
-        },
-        {
-          "title": "Yuri Suda v Shinnosuke Hatsuda",
-          "weightClass": null
-        },
-        {
-          "title": "Stephane Coignon v Masaki Nishikawa",
-          "weightClass": null
-        },
-        {
-          "title": "Taisei Mizusugi v Tom Tom",
-          "weightClass": null
-        },
-        {
-          "title": "Yuuki Tanioka v Sumito Konishi",
-          "weightClass": null
-        },
-        {
-          "title": "Ken Morris v Satoki Saimon",
-          "weightClass": null
-        },
-        {
-          "title": "Ruku Nakamura v Ryoma Kinoshita",
-          "weightClass": null
-        },
-        {
-          "title": "Reito Kato v Mitsuki Hosokawa",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-26T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-26",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-Deep-Osaka-Impact-2026-7th-Round-115301",
-        "name": "Deep: Osaka Impact 2026 7th Round",
-        "dateUTC": null,
-        "dateOnly": "2026-12-26",
-        "venue": "Sumiyoshi Kumin Center",
-        "city": "Osaka, Osaka, Japan",
-        "href": "/events/Deep-Osaka-Impact-2026-7th-Round-115301",
-        "mainEventFighters": [
-          "Kiichi Kunimoto",
-          "Amiru Mano"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Yu Dozono",
-            "b": "Musashi Yano"
-          },
-          {
-            "a": "Masashi Osawa",
-            "b": "Yudai Tanaka"
-          },
-          {
-            "a": "Yuri Suda",
-            "b": "Shinnosuke Hatsuda"
-          },
-          {
-            "a": "Stephane Coignon",
-            "b": "Masaki Nishikawa"
-          },
-          {
-            "a": "Taisei Mizusugi",
-            "b": "Tom Tom"
-          },
-          {
-            "a": "Yuuki Tanioka",
-            "b": "Sumito Konishi"
-          },
-          {
-            "a": "Ken Morris",
-            "b": "Satoki Saimon"
-          },
-          {
-            "a": "Ruku Nakamura",
-            "b": "Ryoma Kinoshita"
-          },
-          {
-            "a": "Reito Kato",
-            "b": "Mitsuki Hosokawa"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Kiichi Kunimoto|Amiru Mano|2026-12-26"
-    },
     {
       "org": "MMA",
       "eventName": "Oktagon 100: Jotko vs. Muradov",
@@ -260,10 +14,6 @@
       "orgLogo": null,
       "undercard": [
         {
-          "title": "Ivan Buchinger v Gokhan Aksu",
-          "weightClass": null
-        },
-        {
           "title": "Karlos Vemola v Tomasz Narkun",
           "weightClass": null
         },
@@ -272,11 +22,15 @@
           "weightClass": null
         },
         {
-          "title": "Marc Doussis v Pawel Biernat",
+          "title": "Marco Novak v Firas Daud",
           "weightClass": null
         },
         {
-          "title": "Marco Novak v Firas Daud",
+          "title": "Ivan Buchinger v Gokhan Aksu",
+          "weightClass": null
+        },
+        {
+          "title": "Marc Doussis v Pawel Biernat",
           "weightClass": null
         },
         {
@@ -288,7 +42,7 @@
           "weightClass": null
         },
         {
-          "title": "Michael Obodozie v Vaclav Zemla",
+          "title": "Simon Seiler v Vaclav Zemla",
           "weightClass": null
         }
       ],
@@ -315,10 +69,6 @@
         "broadcasts": [],
         "bouts": [
           {
-            "a": "Ivan Buchinger",
-            "b": "Gokhan Aksu"
-          },
-          {
             "a": "Karlos Vemola",
             "b": "Tomasz Narkun"
           },
@@ -327,12 +77,16 @@
             "b": "Daniel Skvor"
           },
           {
-            "a": "Marc Doussis",
-            "b": "Pawel Biernat"
-          },
-          {
             "a": "Marco Novak",
             "b": "Firas Daud"
+          },
+          {
+            "a": "Ivan Buchinger",
+            "b": "Gokhan Aksu"
+          },
+          {
+            "a": "Marc Doussis",
+            "b": "Pawel Biernat"
           },
           {
             "a": "Robin Chaloupka",
@@ -343,7 +97,7 @@
             "b": "Eva Erdelyiova"
           },
           {
-            "a": "Michael Obodozie",
+            "a": "Simon Seiler",
             "b": "Vaclav Zemla"
           }
         ]
@@ -397,14 +151,6 @@
       "orgLogo": null,
       "undercard": [
         {
-          "title": "Luiz Gustavo v Mikuru Asakura",
-          "weightClass": null
-        },
-        {
-          "title": "Shinya Aoki v Taisei Sakuraba",
-          "weightClass": null
-        },
-        {
           "title": "Danny Sabatello v Yrysbek Tilenov",
           "weightClass": null
         },
@@ -413,7 +159,7 @@
           "weightClass": null
         },
         {
-          "title": "Saori Oshima v Natalia Kuziutina",
+          "title": "Shinya Aoki v Taisei Sakuraba",
           "weightClass": null
         },
         {
@@ -421,11 +167,15 @@
           "weightClass": null
         },
         {
-          "title": "Vugar Karamov v Shunki Mitsui",
+          "title": "Saori Oshima v Natalia Kuziutina",
           "weightClass": null
         },
         {
           "title": "Kleber Koike Erbst v Hyuma Yasui",
+          "weightClass": null
+        },
+        {
+          "title": "Vugar Karamov v Shunki Mitsui",
           "weightClass": null
         },
         {
@@ -437,7 +187,7 @@
           "weightClass": null
         },
         {
-          "title": "Kyohei Takagi v Tatsuki Shinotsuka",
+          "title": "Daichi Tomizawa v Ryo Kawabata",
           "weightClass": null
         },
         {
@@ -445,11 +195,19 @@
           "weightClass": null
         },
         {
-          "title": "Daichi Tomizawa v Ryo Kawabata",
+          "title": "Kyohei Takagi v Tatsuki Shinotsuka",
           "weightClass": null
         },
         {
           "title": "Genji Umeno v Ryotaro Ihara",
+          "weightClass": null
+        },
+        {
+          "title": "Christian Akira Matsuo v Sora Kaneko",
+          "weightClass": null
+        },
+        {
+          "title": "Masashi Inada v Kousuke Kindaichi",
           "weightClass": null
         },
         {
@@ -458,14 +216,6 @@
         },
         {
           "title": "Souru Hamaguchi v Daisuke Kobayashi",
-          "weightClass": null
-        },
-        {
-          "title": "Masashi Inada v Kousuke Kindaichi",
-          "weightClass": null
-        },
-        {
-          "title": "Christian Akira Matsuo v Sora Kaneko",
           "weightClass": null
         }
       ],
@@ -492,14 +242,6 @@
         "broadcasts": [],
         "bouts": [
           {
-            "a": "Luiz Gustavo",
-            "b": "Mikuru Asakura"
-          },
-          {
-            "a": "Shinya Aoki",
-            "b": "Taisei Sakuraba"
-          },
-          {
             "a": "Danny Sabatello",
             "b": "Yrysbek Tilenov"
           },
@@ -508,20 +250,24 @@
             "b": "Ren Sugiyama"
           },
           {
-            "a": "Saori Oshima",
-            "b": "Natalia Kuziutina"
+            "a": "Shinya Aoki",
+            "b": "Taisei Sakuraba"
           },
           {
             "a": "Tsuyoshi Kamiyama",
             "b": "King Edokpolo"
           },
           {
-            "a": "Vugar Karamov",
-            "b": "Shunki Mitsui"
+            "a": "Saori Oshima",
+            "b": "Natalia Kuziutina"
           },
           {
             "a": "Kleber Koike Erbst",
             "b": "Hyuma Yasui"
+          },
+          {
+            "a": "Vugar Karamov",
+            "b": "Shunki Mitsui"
           },
           {
             "a": "Jose Torres",
@@ -532,20 +278,28 @@
             "b": "Joe Hiramoto"
           },
           {
-            "a": "Kyohei Takagi",
-            "b": "Tatsuki Shinotsuka"
+            "a": "Daichi Tomizawa",
+            "b": "Ryo Kawabata"
           },
           {
             "a": "Yutaro Muramoto",
             "b": "Erson Yamamoto"
           },
           {
-            "a": "Daichi Tomizawa",
-            "b": "Ryo Kawabata"
+            "a": "Kyohei Takagi",
+            "b": "Tatsuki Shinotsuka"
           },
           {
             "a": "Genji Umeno",
             "b": "Ryotaro Ihara"
+          },
+          {
+            "a": "Christian Akira Matsuo",
+            "b": "Sora Kaneko"
+          },
+          {
+            "a": "Masashi Inada",
+            "b": "Kousuke Kindaichi"
           },
           {
             "a": "Alan Yamaniha",
@@ -554,14 +308,6 @@
           {
             "a": "Souru Hamaguchi",
             "b": "Daisuke Kobayashi"
-          },
-          {
-            "a": "Masashi Inada",
-            "b": "Kousuke Kindaichi"
-          },
-          {
-            "a": "Christian Akira Matsuo",
-            "b": "Sora Kaneko"
           }
         ]
       },
@@ -845,7 +591,7 @@
     {
       "org": "UFC",
       "eventName": "UFC Fight Night: Rodriguez vs. Garcia",
-      "eventTag": "UFC Fight Night · American Airlines Center, Dallas · 13-fight card · main card Sun 17 Jan, 01:00 UK",
+      "eventTag": "UFC Fight Night · American Airlines Center, Dallas · 14-fight card · main card Sun 17 Jan, 01:00 UK",
       "homeTeam": "Steve Garcia",
       "awayTeam": "Yair Rodriguez",
       "cardTitle": null,
@@ -854,6 +600,10 @@
       "orgName": "UFC",
       "orgLogo": "/logos/orgs/ufc.png",
       "undercard": [
+        {
+          "title": "Jackson McVey v Douglas da Lapa",
+          "weightClass": "Middleweight"
+        },
         {
           "title": "Toshiomi Kazama v John Garza",
           "weightClass": "Bantamweight"
@@ -950,6 +700,11 @@
         ],
         "bouts": [
           {
+            "a": "Jackson McVey",
+            "b": "Douglas da Lapa",
+            "weightClass": "Middleweight"
+          },
+          {
             "a": "Toshiomi Kazama",
             "b": "John Garza",
             "weightClass": "Bantamweight"
@@ -1016,7 +771,7 @@
           }
         ],
         "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
-        "boutCount": 13,
+        "boutCount": 14,
         "broadcasts": [
           "Paramount+"
         ]
@@ -1040,7 +795,7 @@
           "weightClass": null
         },
         {
-          "title": "Emilio Quissua v Mick Stanton",
+          "title": "Emilio Quissua v Marek Mazuch",
           "weightClass": null
         },
         {
@@ -1061,6 +816,10 @@
         },
         {
           "title": "Dilara Kocak v Songul Karatorak",
+          "weightClass": null
+        },
+        {
+          "title": "Sarah Kobeissi v Michaela Hlavacikova",
           "weightClass": null
         },
         {
@@ -1096,7 +855,7 @@
           },
           {
             "a": "Emilio Quissua",
-            "b": "Mick Stanton"
+            "b": "Marek Mazuch"
           },
           {
             "a": "Arijan Topallaj",
@@ -1117,6 +876,10 @@
           {
             "a": "Dilara Kocak",
             "b": "Songul Karatorak"
+          },
+          {
+            "a": "Sarah Kobeissi",
+            "b": "Michaela Hlavacikova"
           },
           {
             "a": "Furkan Yalcin",
@@ -1371,7 +1134,7 @@
     {
       "org": "UFC",
       "eventName": "UFC Fight Night: Brady vs. Bonfim",
-      "eventTag": "UFC Fight Night · Meta APEX, Las Vegas · 12-fight card · main card Sun 24 Jan, 01:00 UK",
+      "eventTag": "UFC Fight Night · Meta APEX, Las Vegas · 13-fight card · main card Sun 24 Jan, 01:00 UK",
       "homeTeam": "Sean Brady",
       "awayTeam": "Gabriel Bonfim",
       "cardTitle": null,
@@ -1415,6 +1178,10 @@
         {
           "title": "Eric McConico v Azamat Bekoev",
           "weightClass": "Middleweight"
+        },
+        {
+          "title": "Curtis Blaydes v Tyrell Fortune",
+          "weightClass": "Heavyweight"
         },
         {
           "title": "Neil Magny v Daniil Donchenko",
@@ -1517,6 +1284,11 @@
             "weightClass": "Middleweight"
           },
           {
+            "a": "Curtis Blaydes",
+            "b": "Tyrell Fortune",
+            "weightClass": "Heavyweight"
+          },
+          {
             "a": "Neil Magny",
             "b": "Daniil Donchenko",
             "weightClass": "Welterweight"
@@ -1533,7 +1305,7 @@
           }
         ],
         "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
-        "boutCount": 12,
+        "boutCount": 13,
         "broadcasts": [
           "Paramount+"
         ]
@@ -2997,9 +2769,332 @@
         ]
       },
       "watchKey": "fights:UFC|TBA|Opponent TBA|2027-03-20"
+    },
+    {
+      "org": "UFC",
+      "eventName": "UFC Fight Night: Japan",
+      "eventTag": "UFC Fight Night · IG Arena, Nagoya · 2-fight card · main card Sat 27 Mar, 15:00 UK",
+      "homeTeam": "TBA",
+      "awayTeam": "Opponent TBA",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "UFC",
+      "orgLogo": "/logos/orgs/ufc.png",
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2027-03-27T12:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": "Sat 27 Mar, 12:00",
+      "localDate": "2027-03-27",
+      "channels": [],
+      "broadcastGroups": [
+        {
+          "label": "US",
+          "channels": [
+            {
+              "name": "Paramount+",
+              "url": "https://www.paramountplus.com/",
+              "logo": "/logos/channels/paramountplus.com.png"
+            }
+          ]
+        },
+        {
+          "label": "UK",
+          "channels": [
+            {
+              "name": "TNT Sports",
+              "url": "https://www.tntsports.co.uk/boxing/",
+              "logo": "/logos/channels/tntsports.co.uk.png"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "org": "UFC",
+        "espnId": "600063640",
+        "name": "UFC Fight Night: Japan",
+        "dateUTC": "2027-03-27T12:00Z",
+        "mainCardUTC": "2027-03-27T15:00Z",
+        "venue": "IG Arena",
+        "city": "Nagoya",
+        "country": "Japan",
+        "mainEventFighters": [
+          "TBA",
+          "Opponent TBA"
+        ],
+        "mainEventFlagUrls": [
+          null,
+          null
+        ],
+        "bouts": [
+          {
+            "a": "TBA",
+            "b": "Opponent TBA",
+            "weightClass": null
+          },
+          {
+            "a": "TBA",
+            "b": "Opponent TBA",
+            "weightClass": null
+          }
+        ],
+        "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
+        "boutCount": 2,
+        "broadcasts": [
+          "Paramount+"
+        ]
+      },
+      "watchKey": "fights:UFC|TBA|Opponent TBA|2027-03-27"
     }
   ],
   "recent": [
+    {
+      "org": "MMA",
+      "eventName": "Deep: Osaka Impact 2026 7th Round",
+      "eventTag": "Deep · Sumiyoshi Kumin Center, Osaka, Osaka, Japan",
+      "homeTeam": "Kiichi Kunimoto",
+      "awayTeam": "Amiru Mano",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Yu Dozono v Musashi Yano",
+          "weightClass": null
+        },
+        {
+          "title": "Masashi Osawa v Yudai Tanaka",
+          "weightClass": null
+        },
+        {
+          "title": "Yuri Suda v Shinnosuke Hatsuda",
+          "weightClass": null
+        },
+        {
+          "title": "Stephane Coignon v Masaki Nishikawa",
+          "weightClass": null
+        },
+        {
+          "title": "Taisei Mizusugi v Tom Tom",
+          "weightClass": null
+        },
+        {
+          "title": "Yuuki Tanioka v Sumito Konishi",
+          "weightClass": null
+        },
+        {
+          "title": "Ken Morris v Satoki Saimon",
+          "weightClass": null
+        },
+        {
+          "title": "Ruku Nakamura v Ryoma Kinoshita",
+          "weightClass": null
+        },
+        {
+          "title": "Reito Kato v Mitsuki Hosokawa",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-26T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-26",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Deep-Osaka-Impact-2026-7th-Round-115301",
+        "name": "Deep: Osaka Impact 2026 7th Round",
+        "dateUTC": null,
+        "dateOnly": "2026-12-26",
+        "venue": "Sumiyoshi Kumin Center",
+        "city": "Osaka, Osaka, Japan",
+        "href": "/events/Deep-Osaka-Impact-2026-7th-Round-115301",
+        "mainEventFighters": [
+          "Kiichi Kunimoto",
+          "Amiru Mano"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Yu Dozono",
+            "b": "Musashi Yano"
+          },
+          {
+            "a": "Masashi Osawa",
+            "b": "Yudai Tanaka"
+          },
+          {
+            "a": "Yuri Suda",
+            "b": "Shinnosuke Hatsuda"
+          },
+          {
+            "a": "Stephane Coignon",
+            "b": "Masaki Nishikawa"
+          },
+          {
+            "a": "Taisei Mizusugi",
+            "b": "Tom Tom"
+          },
+          {
+            "a": "Yuuki Tanioka",
+            "b": "Sumito Konishi"
+          },
+          {
+            "a": "Ken Morris",
+            "b": "Satoki Saimon"
+          },
+          {
+            "a": "Ruku Nakamura",
+            "b": "Ryoma Kinoshita"
+          },
+          {
+            "a": "Reito Kato",
+            "b": "Mitsuki Hosokawa"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Kiichi Kunimoto|Amiru Mano|2026-12-26"
+    },
+    {
+      "org": "MMA",
+      "eventName": "Deep: Osaka Impact 2026 6th Round",
+      "eventTag": "Deep · Sumiyoshi Kumin Center, Osaka, Osaka, Japan",
+      "homeTeam": "Takuto Hashimoto",
+      "awayTeam": "Ryuki Kirishima",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Doteki Ogawa v Sora Enmei",
+          "weightClass": null
+        },
+        {
+          "title": "Sora Fujita v Daisuke Tatsumi",
+          "weightClass": null
+        },
+        {
+          "title": "Daiki Yahiro v Takashi Matsuba",
+          "weightClass": null
+        },
+        {
+          "title": "Shuto Kosaka v Mitsuru Konegawa",
+          "weightClass": null
+        },
+        {
+          "title": "Atsuki Okuno v Shuichiro Nakai",
+          "weightClass": null
+        },
+        {
+          "title": "Ruri Ueyama v Haruka Suzuki",
+          "weightClass": null
+        },
+        {
+          "title": "Marin Yamabuki v Mao Watanabe",
+          "weightClass": null
+        },
+        {
+          "title": "Tatsumi Sawada v Yutaro Gondo",
+          "weightClass": null
+        },
+        {
+          "title": "Taiga Koyanagi v Rikuto Urata",
+          "weightClass": null
+        },
+        {
+          "title": "Daigo Gondo v Fernando Inafuku",
+          "weightClass": null
+        },
+        {
+          "title": "Takuto Takamatsu v Takuma Mori",
+          "weightClass": null
+        },
+        {
+          "title": "Nobuaki Osawa v Ietatsu Ohara",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-26T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-26",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Deep-Osaka-Impact-2026-6th-Round-115300",
+        "name": "Deep: Osaka Impact 2026 6th Round",
+        "dateUTC": null,
+        "dateOnly": "2026-12-26",
+        "venue": "Sumiyoshi Kumin Center",
+        "city": "Osaka, Osaka, Japan",
+        "href": "/events/Deep-Osaka-Impact-2026-6th-Round-115300",
+        "mainEventFighters": [
+          "Takuto Hashimoto",
+          "Ryuki Kirishima"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Doteki Ogawa",
+            "b": "Sora Enmei"
+          },
+          {
+            "a": "Sora Fujita",
+            "b": "Daisuke Tatsumi"
+          },
+          {
+            "a": "Daiki Yahiro",
+            "b": "Takashi Matsuba"
+          },
+          {
+            "a": "Shuto Kosaka",
+            "b": "Mitsuru Konegawa"
+          },
+          {
+            "a": "Atsuki Okuno",
+            "b": "Shuichiro Nakai"
+          },
+          {
+            "a": "Ruri Ueyama",
+            "b": "Haruka Suzuki"
+          },
+          {
+            "a": "Marin Yamabuki",
+            "b": "Mao Watanabe"
+          },
+          {
+            "a": "Tatsumi Sawada",
+            "b": "Yutaro Gondo"
+          },
+          {
+            "a": "Taiga Koyanagi",
+            "b": "Rikuto Urata"
+          },
+          {
+            "a": "Daigo Gondo",
+            "b": "Fernando Inafuku"
+          },
+          {
+            "a": "Takuto Takamatsu",
+            "b": "Takuma Mori"
+          },
+          {
+            "a": "Nobuaki Osawa",
+            "b": "Ietatsu Ohara"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Takuto Hashimoto|Ryuki Kirishima|2026-12-26"
+    },
     {
       "org": "MMA",
       "eventName": "ACA 211: Tumenov vs. Vartanyan",
@@ -4673,365 +4768,21 @@
         ]
       },
       "watchKey": "fights:MMA|Taiyo Nakatsukasa|Kushi Ishizaka|2026-12-13"
-    },
-    {
-      "org": "Boxing",
-      "eventName": "Dmitry Bivol-Callum Smith",
-      "eventTag": "Boxing",
-      "homeTeam": "Dmitry Bivol",
-      "awayTeam": "Callum Smith",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": {
-        "src": "/logos/posters/2a92dc281a4204ea9da2.webp",
-        "attribution": "DAZN"
-      },
-      "kickoffUTC": "2026-12-12T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-12",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "Listed by source",
-          "channels": [
-            {
-              "name": "DAZN",
-              "url": "https://www.dazn.com/",
-              "logo": "/logos/channels/dazn.com.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "dmitry-bivol-callum-smith",
-        "name": "Dmitry Bivol-Callum Smith",
-        "dateUTC": null,
-        "dateOnly": "2026-12-12",
-        "venue": null,
-        "city": null,
-        "posterUrl": "https://photo.boxingscene.com/thumbnails/300x225/dmitriibivolcallusmithartwork.webp",
-        "posterAttribution": "DAZN",
-        "mainEventFighters": [
-          "Dmitry Bivol",
-          "Callum Smith"
-        ],
-        "bouts": [
-          {
-            "a": "Dmitry Bivol",
-            "b": "Callum Smith"
-          }
-        ],
-        "broadcasts": [
-          "DAZN"
-        ]
-      },
-      "watchKey": "fights:Boxing|Dmitry Bivol|Callum Smith|2026-12-12"
-    },
-    {
-      "org": "UFC",
-      "eventName": "UFC 335: Oliveira vs. Lopes",
-      "eventTag": "UFC 335 · T-Mobile Arena, Las Vegas · 13-fight card · main card Sun 13 Dec, 02:00 UK",
-      "homeTeam": "Charles Oliveira",
-      "awayTeam": "Diego Lopes",
-      "cardTitle": null,
-      "homeLogo": "/logos/flags/bra.png",
-      "awayLogo": "/logos/flags/bra.png",
-      "orgName": "UFC",
-      "orgLogo": "/logos/orgs/ufc.png",
-      "undercard": [
-        {
-          "title": "Roque Conceição v Nilson Rojas",
-          "weightClass": "Flyweight"
-        },
-        {
-          "title": "Angela Hill v Shanelle Dyer",
-          "weightClass": "W Strawweight"
-        },
-        {
-          "title": "John Yannis v Malcolm Wellmaker",
-          "weightClass": "Featherweight"
-        },
-        {
-          "title": "Jacqueline Cavalcanti v Michelle Montague",
-          "weightClass": "W Bantamweight"
-        },
-        {
-          "title": "Junior Tafa v Quentin Pasley",
-          "weightClass": "Catch Weight"
-        },
-        {
-          "title": "Chris Gutierrez v Cody Haddon",
-          "weightClass": "Bantamweight"
-        },
-        {
-          "title": "Chris Padilla v Chase Hooper",
-          "weightClass": "Lightweight"
-        },
-        {
-          "title": "Kyler Phillips v Ethyn Ewing",
-          "weightClass": "Bantamweight"
-        },
-        {
-          "title": "Chris Ewert v Damian Pinas",
-          "weightClass": "Light Heavyweight"
-        },
-        {
-          "title": "King Green v Jared Gordon",
-          "weightClass": "Catch Weight"
-        },
-        {
-          "title": "Brandon Moreno v Charles Johnson",
-          "weightClass": "Flyweight"
-        },
-        {
-          "title": "Sergei Pavlovich v Alex Pereira",
-          "weightClass": "Heavyweight"
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-12T22:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sat 12 Dec, 22:00",
-      "localDate": "2026-12-12",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "US",
-          "channels": [
-            {
-              "name": "Paramount+",
-              "url": "https://www.paramountplus.com/",
-              "logo": "/logos/channels/paramountplus.com.png"
-            }
-          ]
-        },
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "TNT Sports",
-              "url": "https://www.tntsports.co.uk/boxing/",
-              "logo": "/logos/channels/tntsports.co.uk.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "UFC",
-        "espnId": "600061401",
-        "name": "UFC 335: Oliveira vs. Lopes",
-        "dateUTC": "2026-12-12T22:00Z",
-        "mainCardUTC": "2026-12-13T02:00Z",
-        "venue": "T-Mobile Arena",
-        "city": "Las Vegas",
-        "country": "USA",
-        "mainEventFighters": [
-          "Charles Oliveira",
-          "Diego Lopes"
-        ],
-        "mainEventFlagUrls": [
-          "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-          "https://a.espncdn.com/i/teamlogos/countries/500/bra.png"
-        ],
-        "bouts": [
-          {
-            "a": "Roque Conceição",
-            "b": "Nilson Rojas",
-            "weightClass": "Flyweight"
-          },
-          {
-            "a": "Angela Hill",
-            "b": "Shanelle Dyer",
-            "weightClass": "W Strawweight"
-          },
-          {
-            "a": "John Yannis",
-            "b": "Malcolm Wellmaker",
-            "weightClass": "Featherweight"
-          },
-          {
-            "a": "Jacqueline Cavalcanti",
-            "b": "Michelle Montague",
-            "weightClass": "W Bantamweight"
-          },
-          {
-            "a": "Junior Tafa",
-            "b": "Quentin Pasley",
-            "weightClass": "Catch Weight"
-          },
-          {
-            "a": "Chris Gutierrez",
-            "b": "Cody Haddon",
-            "weightClass": "Bantamweight"
-          },
-          {
-            "a": "Chris Padilla",
-            "b": "Chase Hooper",
-            "weightClass": "Lightweight"
-          },
-          {
-            "a": "Kyler Phillips",
-            "b": "Ethyn Ewing",
-            "weightClass": "Bantamweight"
-          },
-          {
-            "a": "Chris Ewert",
-            "b": "Damian Pinas",
-            "weightClass": "Light Heavyweight"
-          },
-          {
-            "a": "King Green",
-            "b": "Jared Gordon",
-            "weightClass": "Catch Weight"
-          },
-          {
-            "a": "Brandon Moreno",
-            "b": "Charles Johnson",
-            "weightClass": "Flyweight"
-          },
-          {
-            "a": "Sergei Pavlovich",
-            "b": "Alex Pereira",
-            "weightClass": "Heavyweight"
-          },
-          {
-            "a": "Charles Oliveira",
-            "b": "Diego Lopes",
-            "weightClass": "Lightweight"
-          }
-        ],
-        "orgLogoUrl": "https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png",
-        "boutCount": 13,
-        "broadcasts": [
-          "Paramount+"
-        ]
-      },
-      "watchKey": "fights:UFC|Charles Oliveira|Diego Lopes|2026-12-12"
-    },
-    {
-      "org": "Boxing",
-      "eventName": "Michel Soro vs George Liddard",
-      "eventTag": "Boxing · Monte Carlo",
-      "homeTeam": "Michel Soro",
-      "awayTeam": "George Liddard",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2026-12-12T20:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sat 12 Dec, 20:00",
-      "localDate": "2026-12-12",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "DAZN",
-              "url": "https://www.dazn.com/en-GB/",
-              "logo": "/logos/channels/dazn.com.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "gbn-michel-soro-vs-george-liddard-2026-12-12",
-        "name": "Michel Soro vs George Liddard",
-        "dateUTC": "2026-12-12T20:00:00.000Z",
-        "dateOnly": "2026-12-12",
-        "venue": null,
-        "city": "Monte Carlo",
-        "mainEventFighters": [
-          "Michel Soro",
-          "George Liddard"
-        ],
-        "bouts": [],
-        "broadcasts": [
-          "DAZN"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "UK",
-            "name": "DAZN",
-            "url": "https://www.dazn.com/en-GB/",
-            "sourceUrl": "https://globalboxingnews.co.uk/events/michel-soro-vs-george-liddard-2026-12-12"
-          }
-        ],
-        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/michel-soro-vs-george-liddard-2026-12-12"
-      },
-      "watchKey": "fights:Boxing|Michel Soro|George Liddard|2026-12-12"
-    },
-    {
-      "org": "Boxing",
-      "eventName": "Erislandy Lara vs Tim Tszyu",
-      "eventTag": "Boxing · Gold Coast",
-      "homeTeam": "Erislandy Lara",
-      "awayTeam": "Tim Tszyu",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2026-12-12T20:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sat 12 Dec, 20:00",
-      "localDate": "2026-12-12",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "DAZN",
-              "url": "https://www.dazn.com/en-GB/",
-              "logo": "/logos/channels/dazn.com.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "gbn-erislandy-lara-vs-tim-tszyu-2026-12-12",
-        "name": "Erislandy Lara vs Tim Tszyu",
-        "dateUTC": "2026-12-12T20:00:00.000Z",
-        "dateOnly": "2026-12-12",
-        "venue": null,
-        "city": "Gold Coast",
-        "mainEventFighters": [
-          "Erislandy Lara",
-          "Tim Tszyu"
-        ],
-        "bouts": [],
-        "broadcasts": [
-          "DAZN"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "UK",
-            "name": "DAZN",
-            "url": "https://www.dazn.com/en-GB/",
-            "sourceUrl": "https://globalboxingnews.co.uk/events/erislandy-lara-vs-tim-tszyu-2026-12-12"
-          }
-        ],
-        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/erislandy-lara-vs-tim-tszyu-2026-12-12"
-      },
-      "watchKey": "fights:Boxing|Erislandy Lara|Tim Tszyu|2026-12-12"
     }
   ],
   "replaySchedule": [
+    {
+      "airTimeUTC": "2026-12-29T06:00:00.000Z",
+      "endsAtUTC": "2026-12-29T09:00:00.000Z",
+      "timeUK": "Tue 29 Dec, 06:00",
+      "channel": {
+        "name": "Fight Network",
+        "logo": "/logos/channels/fightnetwork.com.jpg"
+      },
+      "market": "Canada",
+      "label": "Henry v Collard",
+      "sublabel": "BKFC 97 Hollywood: Henry vs. Collard"
+    },
     {
       "airTimeUTC": "2026-12-31T18:00:00.000Z",
       "endsAtUTC": "2026-12-31T22:00:00.000Z",
@@ -5043,6 +4794,42 @@
       "market": "UK",
       "label": "Elif Turhan v Alycia Baumgardner",
       "sublabel": "MVP Boxing"
+    },
+    {
+      "airTimeUTC": "2027-01-01T22:00:00.000Z",
+      "endsAtUTC": "2027-01-02T02:00:00.000Z",
+      "timeUK": "Fri 01 Jan, 22:00",
+      "channel": {
+        "name": "TNT Sports 2",
+        "logo": "/logos/channels/tntsports.co.uk.png"
+      },
+      "market": "UK",
+      "label": "Stipe Miocic v Junior Dos Santos",
+      "sublabel": "UFC Reloaded"
+    },
+    {
+      "airTimeUTC": "2027-01-02T00:30:00.000Z",
+      "endsAtUTC": "2027-01-02T04:30:00.000Z",
+      "timeUK": "Sat 02 Jan, 00:30",
+      "channel": {
+        "name": "TNT Sports 2",
+        "logo": "/logos/channels/tntsports.co.uk.png"
+      },
+      "market": "UK",
+      "label": "Max Holloway v Jose Aldo",
+      "sublabel": "UFC Reloaded"
+    },
+    {
+      "airTimeUTC": "2027-01-02T03:00:00.000Z",
+      "endsAtUTC": "2027-01-02T07:00:00.000Z",
+      "timeUK": "Sat 02 Jan, 03:00",
+      "channel": {
+        "name": "TNT Sports 2",
+        "logo": "/logos/channels/tntsports.co.uk.png"
+      },
+      "market": "UK",
+      "label": "Yoel Romero v Robert Whittaker at UFC 213",
+      "sublabel": "UFC Reloaded"
     }
   ]
 }
