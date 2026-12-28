@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-27T17:34:54.871Z",
+  "generatedAt": "2026-12-28T21:46:24.842Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-28T21:45:03.807Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-27T17:33:44.875Z",
         "totalEvents": 0,
@@ -164,21 +172,16 @@
           "Rosario Central vs River Plate (Liga Profesional de Fútbol) — Sat 12 Dec, 19:00: [Disney+ Premium, ESPN 2, ESPN Premium, TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]"
         ],
         "total": 4
-      },
-      {
-        "timestamp": "2026-12-08T22:41:36.046Z",
-        "totalEvents": 4,
-        "added": [
-          "Rosario Central vs River Plate (Liga Profesional de Fútbol) — Sat 12 Dec, 19:00"
-        ],
-        "removed": [],
-        "channelsChanged": [
-          "Cruz Azul vs Chivas Guadalajara (Liga MX) — Thu 10 Dec, 20:00: [Azteca 7, Azteca Deportes App, Azteca Deportes Network, Canal 5, Layvtime, Layvtime YouTube, TUDN, ViX Premium, aztecadeportes.com]"
-        ],
-        "total": 4
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-28T21:45:39.696Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-27T17:34:21.647Z",
         "total": 0,
@@ -311,16 +314,21 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-08T22:42:11.955Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-28T21:46:24.842Z",
+        "total": 29,
+        "added": [
+          "LFA 249: Gennrich vs. Smith (2027-01-15)",
+          "UFC Fight Night: Fiziev vs. Ribovics (2027-02-27)"
+        ],
+        "removed": [
+          "UFC Fight Night: Vegas (2027-02-27)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-27T17:34:54.870Z",
         "total": 28,
@@ -523,13 +531,6 @@
       },
       {
         "timestamp": "2026-12-10T01:49:36.201Z",
-        "total": 38,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-08T22:43:10.629Z",
         "total": 38,
         "added": [],
         "removed": [],
