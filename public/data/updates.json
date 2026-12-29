@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-28T21:46:24.842Z",
+  "generatedAt": "2026-12-29T19:14:18.834Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-29T19:12:52.844Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-28T21:45:03.807Z",
         "totalEvents": 0,
@@ -162,19 +170,16 @@
         ],
         "channelsChanged": [],
         "total": 3
-      },
-      {
-        "timestamp": "2026-12-10T01:48:11.919Z",
-        "totalEvents": 4,
-        "added": [],
-        "removed": [],
-        "channelsChanged": [
-          "Rosario Central vs River Plate (Liga Profesional de Fútbol) — Sat 12 Dec, 19:00: [Disney+ Premium, ESPN 2, ESPN Premium, TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]"
-        ],
-        "total": 4
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-29T19:13:40.284Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-28T21:45:39.696Z",
         "total": 0,
@@ -307,16 +312,18 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-10T01:48:47.009Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-29T19:14:18.833Z",
+        "total": 30,
+        "added": [
+          "One Friday Fights 185 (2027-01-29)"
+        ],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-28T21:46:24.842Z",
         "total": 29,
@@ -526,13 +533,6 @@
         "added": [
           "Ryan Garcia vs Teofimo Lopez (2027-02-06)"
         ],
-        "removed": [],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-10T01:49:36.201Z",
-        "total": 38,
-        "added": [],
         "removed": [],
         "channelsChanged": []
       }

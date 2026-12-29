@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:46:24.842Z",
+  "generatedAt": "2026-12-29T19:14:18.833Z",
   "upcoming": [
     {
       "org": "MMA",
@@ -22,7 +22,7 @@
           "weightClass": null
         },
         {
-          "title": "Marco Novak v Firas Daud",
+          "title": "Valdrin Istrefi v Pawel Biernat",
           "weightClass": null
         },
         {
@@ -30,7 +30,7 @@
           "weightClass": null
         },
         {
-          "title": "Marc Doussis v Pawel Biernat",
+          "title": "Firas Daud v Marco Novak",
           "weightClass": null
         },
         {
@@ -42,7 +42,7 @@
           "weightClass": null
         },
         {
-          "title": "Simon Seiler v Vaclav Zemla",
+          "title": "Vaclav Zemla v Simon Seiler",
           "weightClass": null
         }
       ],
@@ -77,16 +77,16 @@
             "b": "Daniel Skvor"
           },
           {
-            "a": "Marco Novak",
-            "b": "Firas Daud"
+            "a": "Valdrin Istrefi",
+            "b": "Pawel Biernat"
           },
           {
             "a": "Ivan Buchinger",
             "b": "Gokhan Aksu"
           },
           {
-            "a": "Marc Doussis",
-            "b": "Pawel Biernat"
+            "a": "Firas Daud",
+            "b": "Marco Novak"
           },
           {
             "a": "Robin Chaloupka",
@@ -97,8 +97,8 @@
             "b": "Eva Erdelyiova"
           },
           {
-            "a": "Simon Seiler",
-            "b": "Vaclav Zemla"
+            "a": "Vaclav Zemla",
+            "b": "Simon Seiler"
           }
         ]
       },
@@ -1805,6 +1805,43 @@
       "watchKey": "fights:MMA|Nick Piccininni|Colton Loud|2027-01-24"
     },
     {
+      "org": "MMA",
+      "eventName": "One Friday Fights 185",
+      "eventTag": "One Friday Fights 185 · Lumpinee Boxing Stadium, Bangkok, Thailand",
+      "homeTeam": "Elbek Alyshov",
+      "awayTeam": "Carlo Bumina-ang",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2027-01-29T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2027-01-29",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-One-Championship-One-Friday-Fights-185-115278",
+        "name": "One Friday Fights 185",
+        "dateUTC": null,
+        "dateOnly": "2027-01-29",
+        "venue": "Lumpinee Boxing Stadium",
+        "city": "Bangkok, Thailand",
+        "href": "/events/One-Championship-One-Friday-Fights-185-115278",
+        "mainEventFighters": [
+          "Elbek Alyshov",
+          "Carlo Bumina-ang"
+        ],
+        "broadcasts": [],
+        "bouts": []
+      },
+      "watchKey": "fights:MMA|Elbek Alyshov|Carlo Bumina-ang|2027-01-29"
+    },
+    {
       "org": "Boxing",
       "eventName": "Daniel Dubois vs Joseph Parker",
       "eventTag": "Boxing · Manchester",
@@ -1865,7 +1902,7 @@
     {
       "org": "UFC",
       "eventName": "UFC 336: Van vs. Kape",
-      "eventTag": "UFC 336 · Scotiabank Arena, Toronto · 9-fight card · main card Sun 31 Jan, 02:00 UK",
+      "eventTag": "UFC 336 · Scotiabank Arena, Toronto · 9-fight card · main card Sun 31 Jan, 01:00 UK",
       "homeTeam": "Manel Kape",
       "awayTeam": "Joshua Van",
       "cardTitle": null,
@@ -1875,12 +1912,12 @@
       "orgLogo": "/logos/orgs/ufc.png",
       "undercard": [
         {
-          "title": "Julien LeBlanc v Vlasto Čepo",
-          "weightClass": "Middleweight"
-        },
-        {
           "title": "Tanner Boser v José Montanha",
           "weightClass": "Heavyweight"
+        },
+        {
+          "title": "Julien LeBlanc v Vlasto Čepo",
+          "weightClass": "Middleweight"
         },
         {
           "title": "Sean Clancy Jr. v Cam Nelson",
@@ -1940,7 +1977,7 @@
         "espnId": "600062191",
         "name": "UFC 336: Van vs. Kape",
         "dateUTC": "2027-01-30T21:00Z",
-        "mainCardUTC": "2027-01-31T02:00Z",
+        "mainCardUTC": "2027-01-31T01:00Z",
         "venue": "Scotiabank Arena",
         "city": "Toronto",
         "country": "Canada",
@@ -1954,14 +1991,14 @@
         ],
         "bouts": [
           {
-            "a": "Julien LeBlanc",
-            "b": "Vlasto Čepo",
-            "weightClass": "Middleweight"
-          },
-          {
             "a": "Tanner Boser",
             "b": "José Montanha",
             "weightClass": "Heavyweight"
+          },
+          {
+            "a": "Julien LeBlanc",
+            "b": "Vlasto Čepo",
+            "weightClass": "Middleweight"
           },
           {
             "a": "Sean Clancy Jr.",
@@ -2452,7 +2489,7 @@
     {
       "org": "UFC",
       "eventName": "UFC 337: Strickland vs. Imavov 2",
-      "eventTag": "UFC 337 · Kia Center, Orlando · 11-fight card · main card Sun 21 Feb, 02:00 UK",
+      "eventTag": "UFC 337 · Kia Center, Orlando · 11-fight card · main card Sun 21 Feb, 01:00 UK",
       "homeTeam": "Sean Strickland",
       "awayTeam": "Nassourdine Imavov",
       "cardTitle": null,
@@ -2463,6 +2500,10 @@
       "undercard": [
         {
           "title": "Mike Davis v Richie Miranda",
+          "weightClass": "Lightweight"
+        },
+        {
+          "title": "Billy Quarantillo v Adam Livingston",
           "weightClass": "Lightweight"
         },
         {
@@ -2478,16 +2519,12 @@
           "weightClass": "Middleweight"
         },
         {
-          "title": "Billy Quarantillo v Adam Livingston",
-          "weightClass": "Lightweight"
+          "title": "Maycee Barber v Carli Judice",
+          "weightClass": "W Flyweight"
         },
         {
           "title": "Anthony Wint v Allen Frye Jr.",
           "weightClass": "Heavyweight"
-        },
-        {
-          "title": "Maycee Barber v Carli Judice",
-          "weightClass": "W Flyweight"
         },
         {
           "title": "Gregory Rodrigues v Caio Borralho",
@@ -2503,9 +2540,9 @@
         }
       ],
       "poster": null,
-      "kickoffUTC": "2027-02-20T22:00Z",
+      "kickoffUTC": "2027-02-20T21:00Z",
       "kickoffLocal": null,
-      "kickoffUK": "Sat 20 Feb, 22:00",
+      "kickoffUK": "Sat 20 Feb, 21:00",
       "localDate": "2027-02-20",
       "channels": [],
       "broadcastGroups": [
@@ -2534,8 +2571,8 @@
         "org": "UFC",
         "espnId": "600062902",
         "name": "UFC 337: Strickland vs. Imavov 2",
-        "dateUTC": "2027-02-20T22:00Z",
-        "mainCardUTC": "2027-02-21T02:00Z",
+        "dateUTC": "2027-02-20T21:00Z",
+        "mainCardUTC": "2027-02-21T01:00Z",
         "venue": "Kia Center",
         "city": "Orlando",
         "country": "USA",
@@ -2554,6 +2591,11 @@
             "weightClass": "Lightweight"
           },
           {
+            "a": "Billy Quarantillo",
+            "b": "Adam Livingston",
+            "weightClass": "Lightweight"
+          },
+          {
             "a": "Mickey Gall",
             "b": "Luis Hernandez",
             "weightClass": "Middleweight"
@@ -2569,19 +2611,14 @@
             "weightClass": "Middleweight"
           },
           {
-            "a": "Billy Quarantillo",
-            "b": "Adam Livingston",
-            "weightClass": "Lightweight"
+            "a": "Maycee Barber",
+            "b": "Carli Judice",
+            "weightClass": "W Flyweight"
           },
           {
             "a": "Anthony Wint",
             "b": "Allen Frye Jr.",
             "weightClass": "Heavyweight"
-          },
-          {
-            "a": "Maycee Barber",
-            "b": "Carli Judice",
-            "weightClass": "W Flyweight"
           },
           {
             "a": "Gregory Rodrigues",
@@ -4584,75 +4621,9 @@
         ]
       },
       "watchKey": "fights:MMA|Aslan Kazaraev|Maxim Kozhevnikov|2026-12-17"
-    },
-    {
-      "org": "Boxing",
-      "eventName": "IBA Bare Knuckle 7: Diego Brandao vs John Lineker from Miami",
-      "eventTag": "Boxing",
-      "homeTeam": "Diego Brandao",
-      "awayTeam": "John Lineker from Miami",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2026-12-15T00:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Tue 15 Dec, 00:00",
-      "localDate": "2026-12-15",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "Canada",
-          "channels": [
-            {
-              "name": "Fight Network",
-              "url": "https://www.fightnetwork.com/",
-              "logo": "/logos/channels/fightnetwork.com.jpg"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "epg-brandao|miami-2026-12-15",
-        "name": "IBA Bare Knuckle 7: Diego Brandao vs John Lineker from Miami",
-        "dateUTC": "2026-12-15T00:00:00.000Z",
-        "dateOnly": "2026-12-15",
-        "venue": null,
-        "city": null,
-        "mainEventFighters": [
-          "Diego Brandao",
-          "John Lineker from Miami"
-        ],
-        "broadcasts": [
-          "Fight Network"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "Canada",
-            "name": "Fight Network"
-          }
-        ]
-      },
-      "watchKey": "fights:Boxing|Diego Brandao|John Lineker from Miami|2026-12-15"
     }
   ],
   "replaySchedule": [
-    {
-      "airTimeUTC": "2026-12-29T06:00:00.000Z",
-      "endsAtUTC": "2026-12-29T09:00:00.000Z",
-      "timeUK": "Tue 29 Dec, 06:00",
-      "channel": {
-        "name": "Fight Network",
-        "logo": "/logos/channels/fightnetwork.com.jpg"
-      },
-      "market": "Canada",
-      "label": "Henry v Collard",
-      "sublabel": "BKFC 97 Hollywood: Henry vs. Collard"
-    },
     {
       "airTimeUTC": "2026-12-31T18:00:00.000Z",
       "endsAtUTC": "2026-12-31T22:00:00.000Z",
@@ -4700,6 +4671,30 @@
       "market": "UK",
       "label": "Yoel Romero v Robert Whittaker at UFC 213",
       "sublabel": "UFC Reloaded"
+    },
+    {
+      "airTimeUTC": "2027-01-04T00:30:00.000Z",
+      "endsAtUTC": "2027-01-04T04:30:00.000Z",
+      "timeUK": "Mon 04 Jan, 00:30",
+      "channel": {
+        "name": "Sky Sports Mix",
+        "logo": null
+      },
+      "market": "UK",
+      "label": "Chris Billam-Smith v Chev Clarke",
+      "sublabel": "Zuffa Boxing"
+    },
+    {
+      "airTimeUTC": "2027-01-04T01:30:00.000Z",
+      "endsAtUTC": "2027-01-04T05:30:00.000Z",
+      "timeUK": "Mon 04 Jan, 01:30",
+      "channel": {
+        "name": "Sky Sports Mix",
+        "logo": null
+      },
+      "market": "UK",
+      "label": "Elif Turhan v Alycia Baumgardner",
+      "sublabel": "MVP Boxing"
     }
   ]
 }
