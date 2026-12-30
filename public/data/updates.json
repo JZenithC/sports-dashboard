@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-29T19:14:18.834Z",
+  "generatedAt": "2026-12-30T23:22:48.614Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-30T23:21:29.716Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-29T19:12:52.844Z",
         "totalEvents": 0,
@@ -160,19 +168,16 @@
           "Rosario Central vs River Plate (Liga Profesional de Fútbol) — Sat 12 Dec, 19:00: [Disney+ Premium, ESPN 2, ESPN Premium, Fanatiz (Míralo en vivo), TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]"
         ],
         "total": 3
-      },
-      {
-        "timestamp": "2026-12-11T04:49:05.472Z",
-        "totalEvents": 3,
-        "added": [],
-        "removed": [
-          "Cruz Azul vs Chivas Guadalajara (Liga MX) — Thu 10 Dec, 20:00"
-        ],
-        "channelsChanged": [],
-        "total": 3
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-30T23:22:05.629Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-29T19:13:40.284Z",
         "total": 0,
@@ -305,16 +310,24 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-11T04:49:40.955Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-30T23:22:48.614Z",
+        "total": 32,
+        "added": [
+          "One on Prime Video 51 (2027-01-29)",
+          "Oktagon 102: Smolkova vs. Menezes (2027-01-30)",
+          "ACA 212: Magomedov vs. Batalov (2027-01-30)",
+          "Pancrase USA: Neo-Blood Tournament USA: Road to Japan (2027-01-30)"
+        ],
+        "removed": [
+          "Oktagon 100: Jotko vs. Muradov (2026-12-29)",
+          "CFFC: BJJ 18 (2026-12-29)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-29T19:14:18.833Z",
         "total": 30,
@@ -525,15 +538,6 @@
           "ARES 46: Barboza vs. Bakhouche-Chareuf (2026-12-11)",
           "One Friday Fights 182 (2026-12-11)"
         ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-11T04:50:22.372Z",
-        "total": 39,
-        "added": [
-          "Ryan Garcia vs Teofimo Lopez (2027-02-06)"
-        ],
-        "removed": [],
         "channelsChanged": []
       }
     ]

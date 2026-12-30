@@ -1,143 +1,6 @@
 {
-  "generatedAt": "2026-12-29T19:14:18.833Z",
+  "generatedAt": "2026-12-30T23:22:48.613Z",
   "upcoming": [
-    {
-      "org": "MMA",
-      "eventName": "Oktagon 100: Jotko vs. Muradov",
-      "eventTag": "Oktagon 100 · O2 Arena, Prague, Czech Republic",
-      "homeTeam": "Jotko",
-      "awayTeam": "Muradov",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Karlos Vemola v Tomasz Narkun",
-          "weightClass": null
-        },
-        {
-          "title": "Will Fleury v Daniel Skvor",
-          "weightClass": null
-        },
-        {
-          "title": "Valdrin Istrefi v Pawel Biernat",
-          "weightClass": null
-        },
-        {
-          "title": "Ivan Buchinger v Gokhan Aksu",
-          "weightClass": null
-        },
-        {
-          "title": "Firas Daud v Marco Novak",
-          "weightClass": null
-        },
-        {
-          "title": "Robin Chaloupka v Jan Holzer",
-          "weightClass": null
-        },
-        {
-          "title": "Jana Lamacova v Eva Erdelyiova",
-          "weightClass": null
-        },
-        {
-          "title": "Vaclav Zemla v Simon Seiler",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-29T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-29",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-Oktagon-MMA-Oktagon-100-Jotko-vs-Muradov-114300",
-        "name": "Oktagon 100: Jotko vs. Muradov",
-        "dateUTC": null,
-        "dateOnly": "2026-12-29",
-        "venue": "O2 Arena",
-        "city": "Prague, Czech Republic",
-        "href": "/events/Oktagon-MMA-Oktagon-100-Jotko-vs-Muradov-114300",
-        "mainEventFighters": [
-          "Jotko",
-          "Muradov"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Karlos Vemola",
-            "b": "Tomasz Narkun"
-          },
-          {
-            "a": "Will Fleury",
-            "b": "Daniel Skvor"
-          },
-          {
-            "a": "Valdrin Istrefi",
-            "b": "Pawel Biernat"
-          },
-          {
-            "a": "Ivan Buchinger",
-            "b": "Gokhan Aksu"
-          },
-          {
-            "a": "Firas Daud",
-            "b": "Marco Novak"
-          },
-          {
-            "a": "Robin Chaloupka",
-            "b": "Jan Holzer"
-          },
-          {
-            "a": "Jana Lamacova",
-            "b": "Eva Erdelyiova"
-          },
-          {
-            "a": "Vaclav Zemla",
-            "b": "Simon Seiler"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Jotko|Muradov|2026-12-29"
-    },
-    {
-      "org": "MMA",
-      "eventName": "CFFC: BJJ 18",
-      "eventTag": "CFFC · 2300 Arena, Phildelphia, Pennsylvania, United States",
-      "homeTeam": null,
-      "awayTeam": null,
-      "cardTitle": "CFFC: BJJ 18",
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2026-12-29T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-29",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-CFFC-BJJ-18-115618",
-        "name": "CFFC: BJJ 18",
-        "dateUTC": null,
-        "dateOnly": "2026-12-29",
-        "venue": "2300 Arena",
-        "city": "Phildelphia, Pennsylvania, United States",
-        "href": "/events/CFFC-BJJ-18-115618",
-        "mainEventFighters": [],
-        "broadcasts": [],
-        "bouts": []
-      },
-      "watchKey": "fights:MMA|null|null|2026-12-29"
-    },
     {
       "org": "MMA",
       "eventName": "Super Rizin 6: Shiwasu no Owarinagoya Gekokujo Matsuri",
@@ -1842,6 +1705,61 @@
       "watchKey": "fights:MMA|Elbek Alyshov|Carlo Bumina-ang|2027-01-29"
     },
     {
+      "org": "MMA",
+      "eventName": "One on Prime Video 51",
+      "eventTag": "One on Prime Video 51 · Lumpinee Boxing Stadium, Bangkok, Thailand",
+      "homeTeam": "Ben Tynan",
+      "awayTeam": "Marlon Godoy",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Chase Mann v Lipeng Zhang",
+          "weightClass": null
+        },
+        {
+          "title": "Gilbert Nakatani v Karen Ghazaryan",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2027-01-29T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2027-01-29",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-One-Championship-One-on-Prime-Video-51-115922",
+        "name": "One on Prime Video 51",
+        "dateUTC": null,
+        "dateOnly": "2027-01-29",
+        "venue": "Lumpinee Boxing Stadium",
+        "city": "Bangkok, Thailand",
+        "href": "/events/One-Championship-One-on-Prime-Video-51-115922",
+        "mainEventFighters": [
+          "Ben Tynan",
+          "Marlon Godoy"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Chase Mann",
+            "b": "Lipeng Zhang"
+          },
+          {
+            "a": "Gilbert Nakatani",
+            "b": "Karen Ghazaryan"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Ben Tynan|Marlon Godoy|2027-01-29"
+    },
+    {
       "org": "Boxing",
       "eventName": "Daniel Dubois vs Joseph Parker",
       "eventTag": "Boxing · Manchester",
@@ -2045,9 +1963,299 @@
       "watchKey": "fights:UFC|Manel Kape|Joshua Van|2027-01-30"
     },
     {
+      "org": "MMA",
+      "eventName": "Oktagon 102: Smolkova vs. Menezes",
+      "eventTag": "Oktagon 102 · Home Credit Arena, Liberec, Czech Republic",
+      "homeTeam": "Smolkova",
+      "awayTeam": "Menezes",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Patrik Kincl v Dominik Humburger",
+          "weightClass": null
+        },
+        {
+          "title": "Andrej Kalasnik v Cihad Akipa",
+          "weightClass": null
+        },
+        {
+          "title": "Marc Diakiese v Dawid Smielowski",
+          "weightClass": null
+        },
+        {
+          "title": "Matus Juracek v Tyrone Pfeifer",
+          "weightClass": null
+        },
+        {
+          "title": "Viktor Cervinsky v Erhan Kartal",
+          "weightClass": null
+        },
+        {
+          "title": "David Hosek v Brian Manning",
+          "weightClass": null
+        },
+        {
+          "title": "Jakub Dohnal v Lukasz Rajewski",
+          "weightClass": null
+        },
+        {
+          "title": "Lukas Chotenovsky v Roman Paulus",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2027-01-30T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2027-01-30",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Oktagon-MMA-Oktagon-102-Smolkova-vs-Menezes-115083",
+        "name": "Oktagon 102: Smolkova vs. Menezes",
+        "dateUTC": null,
+        "dateOnly": "2027-01-30",
+        "venue": "Home Credit Arena",
+        "city": "Liberec, Czech Republic",
+        "href": "/events/Oktagon-MMA-Oktagon-102-Smolkova-vs-Menezes-115083",
+        "mainEventFighters": [
+          "Smolkova",
+          "Menezes"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Patrik Kincl",
+            "b": "Dominik Humburger"
+          },
+          {
+            "a": "Andrej Kalasnik",
+            "b": "Cihad Akipa"
+          },
+          {
+            "a": "Marc Diakiese",
+            "b": "Dawid Smielowski"
+          },
+          {
+            "a": "Matus Juracek",
+            "b": "Tyrone Pfeifer"
+          },
+          {
+            "a": "Viktor Cervinsky",
+            "b": "Erhan Kartal"
+          },
+          {
+            "a": "David Hosek",
+            "b": "Brian Manning"
+          },
+          {
+            "a": "Jakub Dohnal",
+            "b": "Lukasz Rajewski"
+          },
+          {
+            "a": "Lukas Chotenovsky",
+            "b": "Roman Paulus"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Smolkova|Menezes|2027-01-30"
+    },
+    {
+      "org": "MMA",
+      "eventName": "ACA 212: Magomedov vs. Batalov",
+      "eventTag": "ACA 212 · Basket Hall, Krasnodar, Krasnodar Krai, Russia",
+      "homeTeam": "Magomedov",
+      "awayTeam": "Batalov",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Alikhan Suleymanov v Zhora Ayvazyan",
+          "weightClass": null
+        },
+        {
+          "title": "Ali Bagov v Ali Abdulkhalikov",
+          "weightClass": null
+        },
+        {
+          "title": "Sidney Outlaw v Abdisalam Kubanychbek",
+          "weightClass": null
+        },
+        {
+          "title": "Pavel Vitruk v Goga Shamatava",
+          "weightClass": null
+        },
+        {
+          "title": "Zumso Zuraev v Mohammed Usman",
+          "weightClass": null
+        },
+        {
+          "title": "Shamil Boraev v Vicente Vargas",
+          "weightClass": null
+        },
+        {
+          "title": "Anton Vinnikov v Magomed Churchaev",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2027-01-30T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2027-01-30",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-ACA-212-Magomedov-vs-Batalov-115459",
+        "name": "ACA 212: Magomedov vs. Batalov",
+        "dateUTC": null,
+        "dateOnly": "2027-01-30",
+        "venue": "Basket Hall",
+        "city": "Krasnodar, Krasnodar Krai, Russia",
+        "href": "/events/ACA-212-Magomedov-vs-Batalov-115459",
+        "mainEventFighters": [
+          "Magomedov",
+          "Batalov"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Alikhan Suleymanov",
+            "b": "Zhora Ayvazyan"
+          },
+          {
+            "a": "Ali Bagov",
+            "b": "Ali Abdulkhalikov"
+          },
+          {
+            "a": "Sidney Outlaw",
+            "b": "Abdisalam Kubanychbek"
+          },
+          {
+            "a": "Pavel Vitruk",
+            "b": "Goga Shamatava"
+          },
+          {
+            "a": "Zumso Zuraev",
+            "b": "Mohammed Usman"
+          },
+          {
+            "a": "Shamil Boraev",
+            "b": "Vicente Vargas"
+          },
+          {
+            "a": "Anton Vinnikov",
+            "b": "Magomed Churchaev"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Magomedov|Batalov|2027-01-30"
+    },
+    {
+      "org": "MMA",
+      "eventName": "Pancrase USA: Neo-Blood Tournament USA: Road to Japan",
+      "eventTag": "Pancrase USA · Arkansas, United States",
+      "homeTeam": null,
+      "awayTeam": null,
+      "cardTitle": "Pancrase USA: Neo-Blood Tournament USA: Road to Japan",
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2027-01-30T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2027-01-30",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Pancrase-USA-NeoBlood-Tournament-USA-Road-to-Japan-115920",
+        "name": "Pancrase USA: Neo-Blood Tournament USA: Road to Japan",
+        "dateUTC": null,
+        "dateOnly": "2027-01-30",
+        "venue": "Arkansas",
+        "city": "United States",
+        "href": "/events/Pancrase-USA-NeoBlood-Tournament-USA-Road-to-Japan-115920",
+        "mainEventFighters": [],
+        "broadcasts": [],
+        "bouts": []
+      },
+      "watchKey": "fights:MMA|null|null|2027-01-30"
+    },
+    {
+      "org": "Boxing",
+      "eventName": "Ryan Garcia vs Teofimo Lopez",
+      "eventTag": "Boxing · Las Vegas",
+      "homeTeam": "Ryan Garcia",
+      "awayTeam": "Teofimo Lopez",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "Boxing",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2027-02-06T20:00:00.000Z",
+      "kickoffLocal": null,
+      "kickoffUK": "Sat 06 Feb, 20:00",
+      "localDate": "2027-02-06",
+      "channels": [],
+      "broadcastGroups": [
+        {
+          "label": "UK",
+          "channels": [
+            {
+              "name": "DAZN",
+              "url": "https://www.dazn.com/en-GB/",
+              "logo": "/logos/channels/dazn.com.png"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "org": "Boxing",
+        "slug": "gbn-ryan-garcia-vs-teofimo-lopez-2027-02-06",
+        "name": "Ryan Garcia vs Teofimo Lopez",
+        "dateUTC": "2027-02-06T20:00:00.000Z",
+        "dateOnly": "2027-02-06",
+        "venue": null,
+        "city": "Las Vegas",
+        "mainEventFighters": [
+          "Ryan Garcia",
+          "Teofimo Lopez"
+        ],
+        "bouts": [],
+        "broadcasts": [
+          "DAZN"
+        ],
+        "broadcastMarkets": [
+          {
+            "market": "UK",
+            "name": "DAZN",
+            "url": "https://www.dazn.com/en-GB/",
+            "sourceUrl": "https://globalboxingnews.co.uk/events/ryan-garcia-vs-teofimo-lopez-2027-02-06"
+          }
+        ],
+        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/ryan-garcia-vs-teofimo-lopez-2027-02-06"
+      },
+      "watchKey": "fights:Boxing|Ryan Garcia|Teofimo Lopez|2027-02-06"
+    },
+    {
       "org": "UFC",
       "eventName": "UFC Fight Night: Salkilld vs. Saint Denis",
-      "eventTag": "UFC Fight Night · Afterpay Arena, Sydney · 13-fight card · main card Sat 06 Feb, 22:00 UK",
+      "eventTag": "UFC Fight Night · Afterpay Arena, Sydney · 13-fight card · main card Sun 07 Feb, 01:00 UK",
       "homeTeam": "Benoît Saint Denis",
       "awayTeam": "Quillan Salkilld",
       "cardTitle": null,
@@ -2106,9 +2314,9 @@
         }
       ],
       "poster": null,
-      "kickoffUTC": "2027-02-06T19:00Z",
+      "kickoffUTC": "2027-02-06T22:00Z",
       "kickoffLocal": null,
-      "kickoffUK": "Sat 06 Feb, 19:00",
+      "kickoffUK": "Sat 06 Feb, 22:00",
       "localDate": "2027-02-06",
       "channels": [],
       "broadcastGroups": [
@@ -2137,8 +2345,8 @@
         "org": "UFC",
         "espnId": "600062420",
         "name": "UFC Fight Night: Salkilld vs. Saint Denis",
-        "dateUTC": "2027-02-06T19:00Z",
-        "mainCardUTC": "2027-02-06T22:00Z",
+        "dateUTC": "2027-02-06T22:00Z",
+        "mainCardUTC": "2027-02-07T01:00Z",
         "venue": "Afterpay Arena",
         "city": "Sydney",
         "country": "Australia",
@@ -2224,64 +2432,6 @@
         ]
       },
       "watchKey": "fights:UFC|Benoît Saint Denis|Quillan Salkilld|2027-02-06"
-    },
-    {
-      "org": "Boxing",
-      "eventName": "Ryan Garcia vs Teofimo Lopez",
-      "eventTag": "Boxing · Las Vegas",
-      "homeTeam": "Ryan Garcia",
-      "awayTeam": "Teofimo Lopez",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "Boxing",
-      "orgLogo": null,
-      "undercard": [],
-      "poster": null,
-      "kickoffUTC": "2027-02-06T20:00:00.000Z",
-      "kickoffLocal": null,
-      "kickoffUK": "Sat 06 Feb, 20:00",
-      "localDate": "2027-02-06",
-      "channels": [],
-      "broadcastGroups": [
-        {
-          "label": "UK",
-          "channels": [
-            {
-              "name": "DAZN",
-              "url": "https://www.dazn.com/en-GB/",
-              "logo": "/logos/channels/dazn.com.png"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "org": "Boxing",
-        "slug": "gbn-ryan-garcia-vs-teofimo-lopez-2027-02-06",
-        "name": "Ryan Garcia vs Teofimo Lopez",
-        "dateUTC": "2027-02-06T20:00:00.000Z",
-        "dateOnly": "2027-02-06",
-        "venue": null,
-        "city": "Las Vegas",
-        "mainEventFighters": [
-          "Ryan Garcia",
-          "Teofimo Lopez"
-        ],
-        "bouts": [],
-        "broadcasts": [
-          "DAZN"
-        ],
-        "broadcastMarkets": [
-          {
-            "market": "UK",
-            "name": "DAZN",
-            "url": "https://www.dazn.com/en-GB/",
-            "sourceUrl": "https://globalboxingnews.co.uk/events/ryan-garcia-vs-teofimo-lopez-2027-02-06"
-          }
-        ],
-        "broadcastSourceUrl": "https://globalboxingnews.co.uk/events/ryan-garcia-vs-teofimo-lopez-2027-02-06"
-      },
-      "watchKey": "fights:Boxing|Ryan Garcia|Teofimo Lopez|2027-02-06"
     },
     {
       "org": "UFC",
@@ -2958,7 +3108,7 @@
     {
       "org": "UFC",
       "eventName": "UFC Fight Night: Japan",
-      "eventTag": "UFC Fight Night · IG Arena, Nagoya · 2-fight card · main card Sat 27 Mar, 15:00 UK",
+      "eventTag": "UFC Fight Night · IG Arena, Nagoya · 2-fight card · main card Sun 28 Mar, 03:00 UK",
       "homeTeam": "TBA",
       "awayTeam": "Opponent TBA",
       "cardTitle": null,
@@ -2968,9 +3118,9 @@
       "orgLogo": "/logos/orgs/ufc.png",
       "undercard": [],
       "poster": null,
-      "kickoffUTC": "2027-03-27T12:00Z",
+      "kickoffUTC": "2027-03-27T23:00Z",
       "kickoffLocal": null,
-      "kickoffUK": "Sat 27 Mar, 12:00",
+      "kickoffUK": "Sat 27 Mar, 23:00",
       "localDate": "2027-03-27",
       "channels": [],
       "broadcastGroups": [
@@ -2999,8 +3149,8 @@
         "org": "UFC",
         "espnId": "600063640",
         "name": "UFC Fight Night: Japan",
-        "dateUTC": "2027-03-27T12:00Z",
-        "mainCardUTC": "2027-03-27T15:00Z",
+        "dateUTC": "2027-03-27T23:00Z",
+        "mainCardUTC": "2027-03-28T02:00Z",
         "venue": "IG Arena",
         "city": "Nagoya",
         "country": "Japan",
@@ -3034,6 +3184,143 @@
     }
   ],
   "recent": [
+    {
+      "org": "MMA",
+      "eventName": "CFFC: BJJ 18",
+      "eventTag": "CFFC · 2300 Arena, Phildelphia, Pennsylvania, United States",
+      "homeTeam": null,
+      "awayTeam": null,
+      "cardTitle": "CFFC: BJJ 18",
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [],
+      "poster": null,
+      "kickoffUTC": "2026-12-29T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-29",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-CFFC-BJJ-18-115618",
+        "name": "CFFC: BJJ 18",
+        "dateUTC": null,
+        "dateOnly": "2026-12-29",
+        "venue": "2300 Arena",
+        "city": "Phildelphia, Pennsylvania, United States",
+        "href": "/events/CFFC-BJJ-18-115618",
+        "mainEventFighters": [],
+        "broadcasts": [],
+        "bouts": []
+      },
+      "watchKey": "fights:MMA|null|null|2026-12-29"
+    },
+    {
+      "org": "MMA",
+      "eventName": "Oktagon 100: Jotko vs. Muradov",
+      "eventTag": "Oktagon 100 · O2 Arena, Prague, Czech Republic",
+      "homeTeam": "Jotko",
+      "awayTeam": "Muradov",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Tomasz Narkun v Karlos Vemola",
+          "weightClass": null
+        },
+        {
+          "title": "Will Fleury v Daniel Skvor",
+          "weightClass": null
+        },
+        {
+          "title": "Valdrin Istrefi v Pawel Biernat",
+          "weightClass": null
+        },
+        {
+          "title": "Ivan Buchinger v Gokhan Aksu",
+          "weightClass": null
+        },
+        {
+          "title": "Firas Daud v Marco Novak",
+          "weightClass": null
+        },
+        {
+          "title": "Robin Chaloupka v Jan Holzer",
+          "weightClass": null
+        },
+        {
+          "title": "Jana Lamacova v Eva Erdelyiova",
+          "weightClass": null
+        },
+        {
+          "title": "Vaclav Zemla v Simon Seiler",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-29T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-29",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Oktagon-MMA-Oktagon-100-Jotko-vs-Muradov-114300",
+        "name": "Oktagon 100: Jotko vs. Muradov",
+        "dateUTC": null,
+        "dateOnly": "2026-12-29",
+        "venue": "O2 Arena",
+        "city": "Prague, Czech Republic",
+        "href": "/events/Oktagon-MMA-Oktagon-100-Jotko-vs-Muradov-114300",
+        "mainEventFighters": [
+          "Jotko",
+          "Muradov"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Tomasz Narkun",
+            "b": "Karlos Vemola"
+          },
+          {
+            "a": "Will Fleury",
+            "b": "Daniel Skvor"
+          },
+          {
+            "a": "Valdrin Istrefi",
+            "b": "Pawel Biernat"
+          },
+          {
+            "a": "Ivan Buchinger",
+            "b": "Gokhan Aksu"
+          },
+          {
+            "a": "Firas Daud",
+            "b": "Marco Novak"
+          },
+          {
+            "a": "Robin Chaloupka",
+            "b": "Jan Holzer"
+          },
+          {
+            "a": "Jana Lamacova",
+            "b": "Eva Erdelyiova"
+          },
+          {
+            "a": "Vaclav Zemla",
+            "b": "Simon Seiler"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Jotko|Muradov|2026-12-29"
+    },
     {
       "org": "MMA",
       "eventName": "Deep: Osaka Impact 2026 7th Round",
@@ -4635,6 +4922,18 @@
       "market": "UK",
       "label": "Elif Turhan v Alycia Baumgardner",
       "sublabel": "MVP Boxing"
+    },
+    {
+      "airTimeUTC": "2026-12-31T19:00:00.000Z",
+      "endsAtUTC": "2026-12-31T20:30:00.000Z",
+      "timeUK": "Thu 31 Dec, 19:00",
+      "channel": {
+        "name": "Fight Network",
+        "logo": "/logos/channels/fightnetwork.com.jpg"
+      },
+      "market": "Canada",
+      "label": "252: Pitbull v Carvalho",
+      "sublabel": "Bellator MMA"
     },
     {
       "airTimeUTC": "2027-01-01T22:00:00.000Z",
