@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-30T23:22:48.614Z",
+  "generatedAt": "2026-12-31T19:04:40.716Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2026-12-31T19:03:30.355Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-30T23:21:29.716Z",
         "totalEvents": 0,
@@ -158,19 +166,16 @@
         ],
         "channelsChanged": [],
         "total": 1
-      },
-      {
-        "timestamp": "2026-12-12T04:33:37.234Z",
-        "totalEvents": 3,
-        "added": [],
-        "removed": [],
-        "channelsChanged": [
-          "Rosario Central vs River Plate (Liga Profesional de Fútbol) — Sat 12 Dec, 19:00: [Disney+ Premium, ESPN 2, ESPN Premium, Fanatiz (Míralo en vivo), TNT Sports Premium, TNT Sports en HBO MAX (Suscripción Pack fútbol)]"
-        ],
-        "total": 3
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2026-12-31T19:04:05.032Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-30T23:22:05.629Z",
         "total": 0,
@@ -303,16 +308,19 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-12T04:34:18.878Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2026-12-31T19:04:40.716Z",
+        "total": 34,
+        "added": [
+          "Fury FC: Amateur Series 63 (2027-01-31)",
+          "Professional Shooto 2027 Vol. 1 (2027-01-31)"
+        ],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-30T23:22:48.614Z",
         "total": 32,
@@ -526,17 +534,6 @@
           "Erislandy Lara vs Tim Tszyu (2026-12-12)",
           "UFC 335: Oliveira vs. Lopes (2026-12-12)",
           "Dmitry Bivol-Callum Smith (2026-12-12)"
-        ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-12T04:35:14.497Z",
-        "total": 36,
-        "added": [],
-        "removed": [
-          "Tyson Fury-Anthony Joshua (2026-12-11)",
-          "ARES 46: Barboza vs. Bakhouche-Chareuf (2026-12-11)",
-          "One Friday Fights 182 (2026-12-11)"
         ],
         "channelsChanged": []
       }

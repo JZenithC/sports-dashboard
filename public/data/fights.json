@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:22:48.613Z",
+  "generatedAt": "2026-12-31T19:04:40.715Z",
   "upcoming": [
     {
       "org": "MMA",
@@ -30,7 +30,7 @@
           "weightClass": null
         },
         {
-          "title": "Saori Oshima v Natalia Kuziutina",
+          "title": "Natalia Kuziutina v Saori Oshima",
           "weightClass": null
         },
         {
@@ -42,7 +42,7 @@
           "weightClass": null
         },
         {
-          "title": "Jose Torres v Enzo Massami Iamazato",
+          "title": "Enzo Massami Iamazato v Jose Torres",
           "weightClass": null
         },
         {
@@ -50,7 +50,7 @@
           "weightClass": null
         },
         {
-          "title": "Daichi Tomizawa v Ryo Kawabata",
+          "title": "Ryo Kawabata v Daichi Tomizawa",
           "weightClass": null
         },
         {
@@ -62,11 +62,11 @@
           "weightClass": null
         },
         {
-          "title": "Genji Umeno v Ryotaro Ihara",
+          "title": "Ryotaro Ihara v Genji Umeno",
           "weightClass": null
         },
         {
-          "title": "Christian Akira Matsuo v Sora Kaneko",
+          "title": "Sora Kaneko v Christian Akira Matsuo",
           "weightClass": null
         },
         {
@@ -121,8 +121,8 @@
             "b": "King Edokpolo"
           },
           {
-            "a": "Saori Oshima",
-            "b": "Natalia Kuziutina"
+            "a": "Natalia Kuziutina",
+            "b": "Saori Oshima"
           },
           {
             "a": "Kleber Koike Erbst",
@@ -133,16 +133,16 @@
             "b": "Shunki Mitsui"
           },
           {
-            "a": "Jose Torres",
-            "b": "Enzo Massami Iamazato"
+            "a": "Enzo Massami Iamazato",
+            "b": "Jose Torres"
           },
           {
             "a": "Hiroya Kondo",
             "b": "Joe Hiramoto"
           },
           {
-            "a": "Daichi Tomizawa",
-            "b": "Ryo Kawabata"
+            "a": "Ryo Kawabata",
+            "b": "Daichi Tomizawa"
           },
           {
             "a": "Yutaro Muramoto",
@@ -153,12 +153,12 @@
             "b": "Tatsuki Shinotsuka"
           },
           {
-            "a": "Genji Umeno",
-            "b": "Ryotaro Ihara"
+            "a": "Ryotaro Ihara",
+            "b": "Genji Umeno"
           },
           {
-            "a": "Christian Akira Matsuo",
-            "b": "Sora Kaneko"
+            "a": "Sora Kaneko",
+            "b": "Christian Akira Matsuo"
           },
           {
             "a": "Masashi Inada",
@@ -2104,6 +2104,10 @@
         {
           "title": "Anton Vinnikov v Magomed Churchaev",
           "weightClass": null
+        },
+        {
+          "title": "Felipe Froes v Imam Vitakhanov",
+          "weightClass": null
         }
       ],
       "poster": null,
@@ -2155,6 +2159,10 @@
           {
             "a": "Anton Vinnikov",
             "b": "Magomed Churchaev"
+          },
+          {
+            "a": "Felipe Froes",
+            "b": "Imam Vitakhanov"
           }
         ]
       },
@@ -2193,6 +2201,156 @@
         "bouts": []
       },
       "watchKey": "fights:MMA|null|null|2027-01-30"
+    },
+    {
+      "org": "MMA",
+      "eventName": "Fury FC: Amateur Series 63",
+      "eventTag": "Fury FC · Imagen Venues Escapade 2001, Houston, Texas, United States",
+      "homeTeam": "Jaden Nguyen",
+      "awayTeam": "Mohammed Al Aboodi",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Israel Ortega v Edgar Vasquez",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2027-01-31T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2027-01-31",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Fury-FC-Amateur-Series-63-115675",
+        "name": "Fury FC: Amateur Series 63",
+        "dateUTC": null,
+        "dateOnly": "2027-01-31",
+        "venue": "Imagen Venues Escapade 2001",
+        "city": "Houston, Texas, United States",
+        "href": "/events/Fury-FC-Amateur-Series-63-115675",
+        "mainEventFighters": [
+          "Jaden Nguyen",
+          "Mohammed Al Aboodi"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Israel Ortega",
+            "b": "Edgar Vasquez"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Jaden Nguyen|Mohammed Al Aboodi|2027-01-31"
+    },
+    {
+      "org": "MMA",
+      "eventName": "Professional Shooto 2027 Vol. 1",
+      "eventTag": "Professional Shooto 2027 Vol. 1 · New Pier Hall, Minato, Tokyo, Japan",
+      "homeTeam": "Hikaru Omori",
+      "awayTeam": "Tateo Iida",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Erika Gibo v Chiyo Takamoto",
+          "weightClass": null
+        },
+        {
+          "title": "Reo Hitomi v Takumi Yoshimura",
+          "weightClass": null
+        },
+        {
+          "title": "Rui Sekine v Shunya Uesugi",
+          "weightClass": null
+        },
+        {
+          "title": "Teruo Waki v Minato Dei",
+          "weightClass": null
+        },
+        {
+          "title": "Kotetsu Fukami v Yuki Fukushima",
+          "weightClass": null
+        },
+        {
+          "title": "Yushi Fukuda v Kotaro Tanaka",
+          "weightClass": null
+        },
+        {
+          "title": "Ryo Nakagawa v Sho Tanigawa",
+          "weightClass": null
+        },
+        {
+          "title": "Yamato Hirao v Riki Kakemizu",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2027-01-31T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2027-01-31",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Shooto-Professional-Shooto-2027-Vol-1-115986",
+        "name": "Professional Shooto 2027 Vol. 1",
+        "dateUTC": null,
+        "dateOnly": "2027-01-31",
+        "venue": "New Pier Hall",
+        "city": "Minato, Tokyo, Japan",
+        "href": "/events/Shooto-Professional-Shooto-2027-Vol-1-115986",
+        "mainEventFighters": [
+          "Hikaru Omori",
+          "Tateo Iida"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Erika Gibo",
+            "b": "Chiyo Takamoto"
+          },
+          {
+            "a": "Reo Hitomi",
+            "b": "Takumi Yoshimura"
+          },
+          {
+            "a": "Rui Sekine",
+            "b": "Shunya Uesugi"
+          },
+          {
+            "a": "Teruo Waki",
+            "b": "Minato Dei"
+          },
+          {
+            "a": "Kotetsu Fukami",
+            "b": "Yuki Fukushima"
+          },
+          {
+            "a": "Yushi Fukuda",
+            "b": "Kotaro Tanaka"
+          },
+          {
+            "a": "Ryo Nakagawa",
+            "b": "Sho Tanigawa"
+          },
+          {
+            "a": "Yamato Hirao",
+            "b": "Riki Kakemizu"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Hikaru Omori|Tateo Iida|2027-01-31"
     },
     {
       "org": "Boxing",
@@ -4937,6 +5095,18 @@
     },
     {
       "airTimeUTC": "2027-01-01T22:00:00.000Z",
+      "endsAtUTC": "2027-01-02T01:00:00.000Z",
+      "timeUK": "Fri 01 Jan, 22:00",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "UFC 302: Makhachev v Poirier",
+      "sublabel": "UFC Reloaded"
+    },
+    {
+      "airTimeUTC": "2027-01-01T22:00:00.000Z",
       "endsAtUTC": "2027-01-02T02:00:00.000Z",
       "timeUK": "Fri 01 Jan, 22:00",
       "channel": {
@@ -4946,6 +5116,18 @@
       "market": "UK",
       "label": "Stipe Miocic v Junior Dos Santos",
       "sublabel": "UFC Reloaded"
+    },
+    {
+      "airTimeUTC": "2027-01-02T00:00:00.000Z",
+      "endsAtUTC": "2027-01-02T01:30:00.000Z",
+      "timeUK": "Sat 02 Jan, 00:00",
+      "channel": {
+        "name": "Fight Network",
+        "logo": "/logos/channels/fightnetwork.com.jpg"
+      },
+      "market": "Canada",
+      "label": "Bellator 178: Patricio Pitbull v Daniel Straus",
+      "sublabel": "Bellator MMA"
     },
     {
       "airTimeUTC": "2027-01-02T00:30:00.000Z",
@@ -4960,6 +5142,18 @@
       "sublabel": "UFC Reloaded"
     },
     {
+      "airTimeUTC": "2027-01-02T01:00:00.000Z",
+      "endsAtUTC": "2027-01-02T04:00:00.000Z",
+      "timeUK": "Sat 02 Jan, 01:00",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "UFC 284: Makhachev v Volkanovski",
+      "sublabel": "UFC Reloaded"
+    },
+    {
       "airTimeUTC": "2027-01-02T03:00:00.000Z",
       "endsAtUTC": "2027-01-02T07:00:00.000Z",
       "timeUK": "Sat 02 Jan, 03:00",
@@ -4970,6 +5164,18 @@
       "market": "UK",
       "label": "Yoel Romero v Robert Whittaker at UFC 213",
       "sublabel": "UFC Reloaded"
+    },
+    {
+      "airTimeUTC": "2027-01-02T04:00:00.000Z",
+      "endsAtUTC": "2027-01-02T05:00:00.000Z",
+      "timeUK": "Sat 02 Jan, 04:00",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "Ferguson v Gaethje",
+      "sublabel": "UFC Main Events"
     },
     {
       "airTimeUTC": "2027-01-04T00:30:00.000Z",
