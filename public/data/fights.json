@@ -1,181 +1,6 @@
 {
-  "generatedAt": "2026-12-31T19:04:40.715Z",
+  "generatedAt": "2027-01-01T19:07:22.860Z",
   "upcoming": [
-    {
-      "org": "MMA",
-      "eventName": "Super Rizin 6: Shiwasu no Owarinagoya Gekokujo Matsuri",
-      "eventTag": "Super Rizin 6 · Vantelin Dome Nagoya, Nagoya, Aichi, Japan",
-      "homeTeam": "Rajabali Shaidullaev",
-      "awayTeam": "Kyoma Akimoto",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Danny Sabatello v Yrysbek Tilenov",
-          "weightClass": null
-        },
-        {
-          "title": "Chihiro Suzuki v Ren Sugiyama",
-          "weightClass": null
-        },
-        {
-          "title": "Shinya Aoki v Taisei Sakuraba",
-          "weightClass": null
-        },
-        {
-          "title": "Tsuyoshi Kamiyama v King Edokpolo",
-          "weightClass": null
-        },
-        {
-          "title": "Natalia Kuziutina v Saori Oshima",
-          "weightClass": null
-        },
-        {
-          "title": "Kleber Koike Erbst v Hyuma Yasui",
-          "weightClass": null
-        },
-        {
-          "title": "Vugar Karamov v Shunki Mitsui",
-          "weightClass": null
-        },
-        {
-          "title": "Enzo Massami Iamazato v Jose Torres",
-          "weightClass": null
-        },
-        {
-          "title": "Hiroya Kondo v Joe Hiramoto",
-          "weightClass": null
-        },
-        {
-          "title": "Ryo Kawabata v Daichi Tomizawa",
-          "weightClass": null
-        },
-        {
-          "title": "Yutaro Muramoto v Erson Yamamoto",
-          "weightClass": null
-        },
-        {
-          "title": "Kyohei Takagi v Tatsuki Shinotsuka",
-          "weightClass": null
-        },
-        {
-          "title": "Ryotaro Ihara v Genji Umeno",
-          "weightClass": null
-        },
-        {
-          "title": "Sora Kaneko v Christian Akira Matsuo",
-          "weightClass": null
-        },
-        {
-          "title": "Masashi Inada v Kousuke Kindaichi",
-          "weightClass": null
-        },
-        {
-          "title": "Alan Yamaniha v Arihito Yamamoto",
-          "weightClass": null
-        },
-        {
-          "title": "Souru Hamaguchi v Daisuke Kobayashi",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-31T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-31",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-Rizin-FF-Super-Rizin-6-Shiwasu-no-Owarinagoya-Gekokujo-Matsuri-113795",
-        "name": "Super Rizin 6: Shiwasu no Owarinagoya Gekokujo Matsuri",
-        "dateUTC": null,
-        "dateOnly": "2026-12-31",
-        "venue": "Vantelin Dome Nagoya",
-        "city": "Nagoya, Aichi, Japan",
-        "href": "/events/Rizin-FF-Super-Rizin-6-Shiwasu-no-Owarinagoya-Gekokujo-Matsuri-113795",
-        "mainEventFighters": [
-          "Rajabali Shaidullaev",
-          "Kyoma Akimoto"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Danny Sabatello",
-            "b": "Yrysbek Tilenov"
-          },
-          {
-            "a": "Chihiro Suzuki",
-            "b": "Ren Sugiyama"
-          },
-          {
-            "a": "Shinya Aoki",
-            "b": "Taisei Sakuraba"
-          },
-          {
-            "a": "Tsuyoshi Kamiyama",
-            "b": "King Edokpolo"
-          },
-          {
-            "a": "Natalia Kuziutina",
-            "b": "Saori Oshima"
-          },
-          {
-            "a": "Kleber Koike Erbst",
-            "b": "Hyuma Yasui"
-          },
-          {
-            "a": "Vugar Karamov",
-            "b": "Shunki Mitsui"
-          },
-          {
-            "a": "Enzo Massami Iamazato",
-            "b": "Jose Torres"
-          },
-          {
-            "a": "Hiroya Kondo",
-            "b": "Joe Hiramoto"
-          },
-          {
-            "a": "Ryo Kawabata",
-            "b": "Daichi Tomizawa"
-          },
-          {
-            "a": "Yutaro Muramoto",
-            "b": "Erson Yamamoto"
-          },
-          {
-            "a": "Kyohei Takagi",
-            "b": "Tatsuki Shinotsuka"
-          },
-          {
-            "a": "Ryotaro Ihara",
-            "b": "Genji Umeno"
-          },
-          {
-            "a": "Sora Kaneko",
-            "b": "Christian Akira Matsuo"
-          },
-          {
-            "a": "Masashi Inada",
-            "b": "Kousuke Kindaichi"
-          },
-          {
-            "a": "Alan Yamaniha",
-            "b": "Arihito Yamamoto"
-          },
-          {
-            "a": "Souru Hamaguchi",
-            "b": "Daisuke Kobayashi"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Rajabali Shaidullaev|Kyoma Akimoto|2026-12-31"
-    },
     {
       "org": "Boxing",
       "eventName": "Ryan Garner vs James Dickens",
@@ -2068,7 +1893,7 @@
     {
       "org": "MMA",
       "eventName": "ACA 212: Magomedov vs. Batalov",
-      "eventTag": "ACA 212 · Basket Hall, Krasnodar, Krasnodar Krai, Russia",
+      "eventTag": "ACA 212 · Basket Hall, Krasnodar, Russia",
       "homeTeam": "Magomedov",
       "awayTeam": "Batalov",
       "cardTitle": null,
@@ -2124,7 +1949,7 @@
         "dateUTC": null,
         "dateOnly": "2027-01-30",
         "venue": "Basket Hall",
-        "city": "Krasnodar, Krasnodar Krai, Russia",
+        "city": "Krasnodar, Russia",
         "href": "/events/ACA-212-Magomedov-vs-Batalov-115459",
         "mainEventFighters": [
           "Magomedov",
@@ -3342,6 +3167,181 @@
     }
   ],
   "recent": [
+    {
+      "org": "MMA",
+      "eventName": "Super Rizin 6: Shiwasu no Owarinagoya Gekokujo Matsuri",
+      "eventTag": "Super Rizin 6 · Vantelin Dome Nagoya, Nagoya, Aichi, Japan",
+      "homeTeam": "Rajabali Shaidullaev",
+      "awayTeam": "Kyoma Akimoto",
+      "cardTitle": null,
+      "homeLogo": null,
+      "awayLogo": null,
+      "orgName": "MMA",
+      "orgLogo": null,
+      "undercard": [
+        {
+          "title": "Danny Sabatello v Yrysbek Tilenov",
+          "weightClass": null
+        },
+        {
+          "title": "Chihiro Suzuki v Ren Sugiyama",
+          "weightClass": null
+        },
+        {
+          "title": "Shinya Aoki v Taisei Sakuraba",
+          "weightClass": null
+        },
+        {
+          "title": "Tsuyoshi Kamiyama v King Edokpolo",
+          "weightClass": null
+        },
+        {
+          "title": "Natalia Kuziutina v Saori Oshima",
+          "weightClass": null
+        },
+        {
+          "title": "Kleber Koike Erbst v Hyuma Yasui",
+          "weightClass": null
+        },
+        {
+          "title": "Vugar Karamov v Shunki Mitsui",
+          "weightClass": null
+        },
+        {
+          "title": "Enzo Massami Iamazato v Jose Torres",
+          "weightClass": null
+        },
+        {
+          "title": "Hiroya Kondo v Joe Hiramoto",
+          "weightClass": null
+        },
+        {
+          "title": "Ryo Kawabata v Daichi Tomizawa",
+          "weightClass": null
+        },
+        {
+          "title": "Yutaro Muramoto v Erson Yamamoto",
+          "weightClass": null
+        },
+        {
+          "title": "Kyohei Takagi v Tatsuki Shinotsuka",
+          "weightClass": null
+        },
+        {
+          "title": "Ryotaro Ihara v Genji Umeno",
+          "weightClass": null
+        },
+        {
+          "title": "Sora Kaneko v Christian Akira Matsuo",
+          "weightClass": null
+        },
+        {
+          "title": "Masashi Inada v Kousuke Kindaichi",
+          "weightClass": null
+        },
+        {
+          "title": "Alan Yamaniha v Arihito Yamamoto",
+          "weightClass": null
+        },
+        {
+          "title": "Souru Hamaguchi v Daisuke Kobayashi",
+          "weightClass": null
+        }
+      ],
+      "poster": null,
+      "kickoffUTC": "2026-12-31T23:59:00Z",
+      "kickoffLocal": null,
+      "kickoffUK": null,
+      "localDate": "2026-12-31",
+      "channels": [],
+      "broadcastGroups": null,
+      "source": {
+        "org": "MMA",
+        "slug": "sherdog-Rizin-FF-Super-Rizin-6-Shiwasu-no-Owarinagoya-Gekokujo-Matsuri-113795",
+        "name": "Super Rizin 6: Shiwasu no Owarinagoya Gekokujo Matsuri",
+        "dateUTC": null,
+        "dateOnly": "2026-12-31",
+        "venue": "Vantelin Dome Nagoya",
+        "city": "Nagoya, Aichi, Japan",
+        "href": "/events/Rizin-FF-Super-Rizin-6-Shiwasu-no-Owarinagoya-Gekokujo-Matsuri-113795",
+        "mainEventFighters": [
+          "Rajabali Shaidullaev",
+          "Kyoma Akimoto"
+        ],
+        "broadcasts": [],
+        "bouts": [
+          {
+            "a": "Danny Sabatello",
+            "b": "Yrysbek Tilenov"
+          },
+          {
+            "a": "Chihiro Suzuki",
+            "b": "Ren Sugiyama"
+          },
+          {
+            "a": "Shinya Aoki",
+            "b": "Taisei Sakuraba"
+          },
+          {
+            "a": "Tsuyoshi Kamiyama",
+            "b": "King Edokpolo"
+          },
+          {
+            "a": "Natalia Kuziutina",
+            "b": "Saori Oshima"
+          },
+          {
+            "a": "Kleber Koike Erbst",
+            "b": "Hyuma Yasui"
+          },
+          {
+            "a": "Vugar Karamov",
+            "b": "Shunki Mitsui"
+          },
+          {
+            "a": "Enzo Massami Iamazato",
+            "b": "Jose Torres"
+          },
+          {
+            "a": "Hiroya Kondo",
+            "b": "Joe Hiramoto"
+          },
+          {
+            "a": "Ryo Kawabata",
+            "b": "Daichi Tomizawa"
+          },
+          {
+            "a": "Yutaro Muramoto",
+            "b": "Erson Yamamoto"
+          },
+          {
+            "a": "Kyohei Takagi",
+            "b": "Tatsuki Shinotsuka"
+          },
+          {
+            "a": "Ryotaro Ihara",
+            "b": "Genji Umeno"
+          },
+          {
+            "a": "Sora Kaneko",
+            "b": "Christian Akira Matsuo"
+          },
+          {
+            "a": "Masashi Inada",
+            "b": "Kousuke Kindaichi"
+          },
+          {
+            "a": "Alan Yamaniha",
+            "b": "Arihito Yamamoto"
+          },
+          {
+            "a": "Souru Hamaguchi",
+            "b": "Daisuke Kobayashi"
+          }
+        ]
+      },
+      "watchKey": "fights:MMA|Rajabali Shaidullaev|Kyoma Akimoto|2026-12-31"
+    },
     {
       "org": "MMA",
       "eventName": "CFFC: BJJ 18",
@@ -4931,168 +4931,9 @@
         ]
       },
       "watchKey": "fights:MMA|Costa|Hartshorn|2026-12-18"
-    },
-    {
-      "org": "MMA",
-      "eventName": "ACA Young Eagles 71",
-      "eventTag": "ACA Young Eagles 71 · Sport Hall Colloseum, Grozny, Chechnya, Russia",
-      "homeTeam": "Aslan Kazaraev",
-      "awayTeam": "Maxim Kozhevnikov",
-      "cardTitle": null,
-      "homeLogo": null,
-      "awayLogo": null,
-      "orgName": "MMA",
-      "orgLogo": null,
-      "undercard": [
-        {
-          "title": "Arbi Akhmadov v Kazbek Kalabekov",
-          "weightClass": null
-        },
-        {
-          "title": "Magomed Abdusalamov v Zelimkhan Yashurkaev",
-          "weightClass": null
-        },
-        {
-          "title": "Muslim Shotaev v Maksatbek uulu Rysbek",
-          "weightClass": null
-        },
-        {
-          "title": "Saidbek Albastov v Rasim Isaev",
-          "weightClass": null
-        },
-        {
-          "title": "Magomed Abdulkhalidov v Dmitriy Kurtugashev",
-          "weightClass": null
-        },
-        {
-          "title": "Magomed Gadzhiev v Akraman Alaev",
-          "weightClass": null
-        },
-        {
-          "title": "Ramazan Musaev v Avturkhan Zakriev",
-          "weightClass": null
-        },
-        {
-          "title": "Khamzat Khachukaev v Nizor Sarfazorov",
-          "weightClass": null
-        },
-        {
-          "title": "Baysangur Israilov v Mikhail Tsyganov",
-          "weightClass": null
-        },
-        {
-          "title": "Marat Abdullabekov v Akhmed Baskhanov",
-          "weightClass": null
-        },
-        {
-          "title": "Anzor Dzhabrailov v Rakhim Matuev",
-          "weightClass": null
-        },
-        {
-          "title": "Dzhambulat Kantayev v Shamil Ampukaev",
-          "weightClass": null
-        }
-      ],
-      "poster": null,
-      "kickoffUTC": "2026-12-17T23:59:00Z",
-      "kickoffLocal": null,
-      "kickoffUK": null,
-      "localDate": "2026-12-17",
-      "channels": [],
-      "broadcastGroups": null,
-      "source": {
-        "org": "MMA",
-        "slug": "sherdog-ACA-YE-71-ACA-Young-Eagles-71-115812",
-        "name": "ACA Young Eagles 71",
-        "dateUTC": null,
-        "dateOnly": "2026-12-17",
-        "venue": "Sport Hall Colloseum",
-        "city": "Grozny, Chechnya, Russia",
-        "href": "/events/ACA-YE-71-ACA-Young-Eagles-71-115812",
-        "mainEventFighters": [
-          "Aslan Kazaraev",
-          "Maxim Kozhevnikov"
-        ],
-        "broadcasts": [],
-        "bouts": [
-          {
-            "a": "Arbi Akhmadov",
-            "b": "Kazbek Kalabekov"
-          },
-          {
-            "a": "Magomed Abdusalamov",
-            "b": "Zelimkhan Yashurkaev"
-          },
-          {
-            "a": "Muslim Shotaev",
-            "b": "Maksatbek uulu Rysbek"
-          },
-          {
-            "a": "Saidbek Albastov",
-            "b": "Rasim Isaev"
-          },
-          {
-            "a": "Magomed Abdulkhalidov",
-            "b": "Dmitriy Kurtugashev"
-          },
-          {
-            "a": "Magomed Gadzhiev",
-            "b": "Akraman Alaev"
-          },
-          {
-            "a": "Ramazan Musaev",
-            "b": "Avturkhan Zakriev"
-          },
-          {
-            "a": "Khamzat Khachukaev",
-            "b": "Nizor Sarfazorov"
-          },
-          {
-            "a": "Baysangur Israilov",
-            "b": "Mikhail Tsyganov"
-          },
-          {
-            "a": "Marat Abdullabekov",
-            "b": "Akhmed Baskhanov"
-          },
-          {
-            "a": "Anzor Dzhabrailov",
-            "b": "Rakhim Matuev"
-          },
-          {
-            "a": "Dzhambulat Kantayev",
-            "b": "Shamil Ampukaev"
-          }
-        ]
-      },
-      "watchKey": "fights:MMA|Aslan Kazaraev|Maxim Kozhevnikov|2026-12-17"
     }
   ],
   "replaySchedule": [
-    {
-      "airTimeUTC": "2026-12-31T18:00:00.000Z",
-      "endsAtUTC": "2026-12-31T22:00:00.000Z",
-      "timeUK": "Thu 31 Dec, 18:00",
-      "channel": {
-        "name": "Sky Sports Mix",
-        "logo": null
-      },
-      "market": "UK",
-      "label": "Elif Turhan v Alycia Baumgardner",
-      "sublabel": "MVP Boxing"
-    },
-    {
-      "airTimeUTC": "2026-12-31T19:00:00.000Z",
-      "endsAtUTC": "2026-12-31T20:30:00.000Z",
-      "timeUK": "Thu 31 Dec, 19:00",
-      "channel": {
-        "name": "Fight Network",
-        "logo": "/logos/channels/fightnetwork.com.jpg"
-      },
-      "market": "Canada",
-      "label": "252: Pitbull v Carvalho",
-      "sublabel": "Bellator MMA"
-    },
     {
       "airTimeUTC": "2027-01-01T22:00:00.000Z",
       "endsAtUTC": "2027-01-02T01:00:00.000Z",
@@ -5175,6 +5016,30 @@
       },
       "market": "United States",
       "label": "Ferguson v Gaethje",
+      "sublabel": "UFC Main Events"
+    },
+    {
+      "airTimeUTC": "2027-01-02T09:00:00.000Z",
+      "endsAtUTC": "2027-01-02T10:00:00.000Z",
+      "timeUK": "Sat 02 Jan, 09:00",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "Ferguson v Gaethje",
+      "sublabel": "UFC Main Events"
+    },
+    {
+      "airTimeUTC": "2027-01-02T10:00:00.000Z",
+      "endsAtUTC": "2027-01-02T11:00:00.000Z",
+      "timeUK": "Sat 02 Jan, 10:00",
+      "channel": {
+        "name": "CBS Sports Network",
+        "logo": "/logos/channels/cbssports.com.png"
+      },
+      "market": "United States",
+      "label": "Volkanovski v Holloway 3",
       "sublabel": "UFC Main Events"
     },
     {

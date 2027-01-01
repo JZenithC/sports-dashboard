@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-31T19:04:40.716Z",
+  "generatedAt": "2027-01-01T19:07:22.861Z",
   "sports": {
     "football": [
+      {
+        "timestamp": "2027-01-01T19:06:11.459Z",
+        "totalEvents": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": [],
+        "total": 0
+      },
       {
         "timestamp": "2026-12-31T19:03:30.355Z",
         "totalEvents": 0,
@@ -155,20 +163,16 @@
         ],
         "channelsChanged": [],
         "total": 0
-      },
-      {
-        "timestamp": "2026-12-13T03:20:47.465Z",
-        "totalEvents": 1,
-        "added": [],
-        "removed": [
-          "River Plate vs Rosario Central (Liga Profesional de Fútbol) — Sat 12 Dec, 18:00",
-          "Rosario Central vs River Plate (Liga Profesional de Fútbol) — Sat 12 Dec, 19:00"
-        ],
-        "channelsChanged": [],
-        "total": 1
       }
     ],
     "mlb": [
+      {
+        "timestamp": "2027-01-01T19:06:45.239Z",
+        "total": 0,
+        "added": [],
+        "removed": [],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-31T19:04:05.032Z",
         "total": 0,
@@ -301,16 +305,18 @@
         "added": [],
         "removed": [],
         "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-13T03:21:16.758Z",
-        "total": 0,
-        "added": [],
-        "removed": [],
-        "channelsChanged": []
       }
     ],
     "fights": [
+      {
+        "timestamp": "2027-01-01T19:07:22.861Z",
+        "total": 33,
+        "added": [],
+        "removed": [
+          "Super Rizin 6: Shiwasu no Owarinagoya Gekokujo Matsuri (2026-12-31)"
+        ],
+        "channelsChanged": []
+      },
       {
         "timestamp": "2026-12-31T19:04:40.716Z",
         "total": 34,
@@ -522,18 +528,6 @@
           "Deep: Tokyo Impact 2026 6th Round (2026-12-13)",
           "Deep: 135 Impact (2026-12-13)",
           "UFC 337 (2027-02-20)"
-        ],
-        "channelsChanged": []
-      },
-      {
-        "timestamp": "2026-12-13T03:21:54.890Z",
-        "total": 32,
-        "added": [],
-        "removed": [
-          "Michel Soro vs George Liddard (2026-12-12)",
-          "Erislandy Lara vs Tim Tszyu (2026-12-12)",
-          "UFC 335: Oliveira vs. Lopes (2026-12-12)",
-          "Dmitry Bivol-Callum Smith (2026-12-12)"
         ],
         "channelsChanged": []
       }
